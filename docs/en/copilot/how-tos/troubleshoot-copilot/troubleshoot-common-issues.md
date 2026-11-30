@@ -49,7 +49,7 @@ For more information, see [Excluding content from GitHub Copilot](/en/copilot/ho
 
 Content exclusion can be configured at the repository and organization level. The scope of the exclusion is determined by the level at which the rule is set:
 
-* **Repository administrators** can exclude content for their own repositories. This affects any Copilot users in the enterprise working within those specific repositories.
+* **Repository administrators** can exclude content for any organization-owned repositories that they administer. This affects any Copilot users working within those specific repositories.
 * **Organization owners** can exclude content for users assigned a Copilot seat through their organization.
 
 After you add or change content exclusions, it can take up to 30 minutes to take effect in IDEs where the settings are already loaded. You can apply changes to your own IDE, forcing it to reload the content exclusion settings. For more information, see [Excluding content from GitHub Copilot](/en/copilot/how-tos/configure-content-exclusion/exclude-content-from-copilot#propagate-content-exclusion-changes-to-your-ide).

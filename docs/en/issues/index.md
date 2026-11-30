@@ -69,6 +69,10 @@ Learn how you can use GitHub Issues to plan and track your work.
 
   Learn how you can use GitHub Issues to track ideas, feedback, tasks, or bugs.
 
+* [About issue statuses](/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses)
+
+  Issue statuses show where each issue is in your work, from Backlog to Done, and GitHub updates them as people assign issues and link pull requests.
+
 * [Quickstart for GitHub Issues](/en/issues/tracking-your-work-with-issues/learning-about-issues/quickstart)
 
   Follow this brief interactive guide to learn about GitHub Issues.

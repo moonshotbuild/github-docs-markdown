@@ -217,10 +217,13 @@ You can configure how Copilot code review completes code reviews in repositories
 
 7. To choose how AI credits usage associated with members who have paid Copilot licenses is billed, next to **Choose how members with a Copilot license are billed**, select an option.
 
-   * **Member**: Use the member's Copilot entitlement. If the member's quota is exhausted, the code review fails. This is the default.
-   * **Organization**: Bill the organization.
+   * **Default**: Bill the organization that owns the repository. This option appears when an administrator has not saved a billing choice.
+   * **Member**: Use the member's Copilot entitlement. If the member's quota is exhausted, the code review fails.
+   * **Organization**: Bill the organization that owns the repository.
 
-   This choice applies to both manually requested and automatic code reviews, and changes billing only. It does not grant access to Copilot code review. To use **Organization**, AI credits paid usage must be enabled for the organization. Setting a budget is optional. See [Usage-based billing for organizations and enterprises](/en/copilot/concepts/billing/organizations-and-enterprises/usage-based-billing#what-happens-if-i-exceed-my-included-ai-credits).
+   If your enterprise enforces a billing choice, you cannot override it at the organization level.
+
+   This choice applies to both manually requested and automatic code reviews, and changes billing only. It does not grant access to Copilot code review or enable reviews for members without a license. To use **Organization**, AI credits paid usage must be enabled for the organization. Setting a budget is optional. See [Usage-based billing for organizations and enterprises](/en/copilot/concepts/billing/organizations-and-enterprises/usage-based-billing#what-happens-if-i-exceed-my-included-ai-credits).
 
 8. To choose whether Copilot can approve pull requests in your repositories, select an option under "Approvals," next to "Count Copilot approvals toward merge requirements."
    * **Enabled everywhere**: Copilot approvals can count toward merge requirements in every repository in the organization.
@@ -257,9 +260,12 @@ You can configure how Copilot code review completes code reviews for your enterp
    If Adaptive is the default, Copilot won't select a review effort level above the configured maximum.
 8. To choose who is billed for Copilot code review usage by members with a paid Copilot license, next to "Choose how members with a Copilot license are billed," select a policy.
 
+   * **Default**: Bill the organization that owns the repository. This option appears when an administrator has not saved a billing choice.
    * **Member**: Use the member's Copilot entitlement for organizations in the enterprise.
    * **Organization**: Bill the organization that owns the repository.
    * **Let organizations decide**: Organization owners can choose how to bill usage associated with members who have paid Copilot licenses.
+
+   This policy changes billing only and does not enable reviews for members without a license.
 
    Organizations billed must have AI credits paid usage enabled. Setting a budget is optional.
 9. To choose whether Copilot can approve pull requests in your organizations, next to "Allow Copilot to approve pull requests," select a policy.

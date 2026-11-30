@@ -1,7 +1,7 @@
 ---
 source_path: "/en/rest/repos/planning-statuses"
 title: "REST API endpoints for planning statuses"
-intro: "Use the REST API to list the planning statuses that issues in a repository can have. Issue statuses are in preview and only available to accounts enrolled in the preview."
+intro: "Use the REST API to list the planning statuses that issues in a repository can have. Issue statuses are in public preview and subject to change."
 product: "REST API"
 document_type: "article"
 breadcrumbs:
@@ -15,7 +15,7 @@ breadcrumbs:
 
 # REST API endpoints for planning statuses
 
-Use the REST API to list the planning statuses that issues in a repository can have. Issue statuses are in preview and only available to accounts enrolled in the preview.
+Use the REST API to list the planning statuses that issues in a repository can have. Issue statuses are in public preview and subject to change.
 
 > [!NOTE]
 > Most endpoints use `Authorization: Bearer <YOUR-TOKEN>` and `Accept: application/vnd.github+json` headers, plus `X-GitHub-Api-Version: 2026-03-10`. Curl examples below omit these standard headers for brevity.

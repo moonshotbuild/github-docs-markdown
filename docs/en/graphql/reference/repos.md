@@ -2213,6 +2213,7 @@ request and required workflow checks to pass before they can be merged.
 * `SECRET_SCANNING`: Secret scanning.
 * `TAG`: Tag.
 * `TAG_NAME_PATTERN`: Tag name pattern.
+* `UNKNOWN`: The rule type is unavailable in the current schema. This value cannot be used to create or update a rule.
 * `UPDATE`: Only allow users with bypass permission to update matching refs.
 * `WORKFLOWS`: Require all changes made to a targeted branch to pass the specified workflows before they can be merged.
 * `WORKFLOW_UPDATES`: Workflow files cannot be modified.

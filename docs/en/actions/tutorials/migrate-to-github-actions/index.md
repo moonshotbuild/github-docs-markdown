@@ -19,6 +19,10 @@ Learn how to migrate your existing CI/CD workflows to GitHub Actions.
 
 ## Links
 
+* [Migrating your enterprise to GitHub Actions](/en/actions/tutorials/migrate-to-github-actions/migrate-an-enterprise)
+
+  Plan and run an AI-assisted migration from your existing CI/CD system to GitHub Actions, moving repositories in waves without disrupting delivery.
+
 * [Using GitHub Actions Importer to automate migrations](/en/actions/tutorials/migrate-to-github-actions/automated-migrations)
 
   Learn how to use GitHub Actions Importer to migrate your CI/CD workflows to GitHub Actions.

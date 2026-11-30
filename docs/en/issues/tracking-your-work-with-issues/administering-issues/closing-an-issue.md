@@ -22,6 +22,8 @@ You can close an issue when bugs are fixed, feedback is acted on, or to show tha
 > [!NOTE]
 > You can also close issues automatically with keywords in pull requests and commit messages. For more information, see [Linking a pull request to an issue](/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword).
 
+Closing an issue also sets its status to Done, Not planned, or Duplicate, depending on the reason you choose. You can also close an issue by choosing one of these statuses. For more information, see [About issue statuses](/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses).
+
 1. On GitHub, navigate to the main page of the repository.
 2. Under your repository name, click **<svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-issue-opened" aria-label="issue-opened" role="img"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"></path></svg> Issues**.
 

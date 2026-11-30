@@ -43,7 +43,7 @@ Use the REST API to create, manage and control the workflow of public and privat
 
 * [REST API endpoints for planning statuses](/en/rest/repos/planning-statuses)
 
-  Use the REST API to list the planning statuses that issues in a repository can have. Issue statuses are in preview and only available to accounts enrolled in the preview.
+  Use the REST API to list the planning statuses that issues in a repository can have. Issue statuses are in public preview and subject to change.
 
 * [REST API endpoints for repositories](/en/rest/repos/repos)
 

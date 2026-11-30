@@ -122,13 +122,21 @@ Each time Copilot reviews a pull request or reviews code in your IDE, the intera
 
 Code reviews have two cost components: AI credits for the model interaction (the review itself), and GitHub Actions minutes for the agentic capabilities (context gathering and tool use). For more information on GitHub Actions usage, see [Usage of GitHub Actions runners for agentic capabilities in code review](#usage-of-github-actions-runners-for-agentic-capabilities-in-code-review).
 
-By default, when a repository automatically requests a code review, AI credits consumption is attributed to the pull request author. If another user manually requests a review, consumption is attributed to that user instead.
+When a repository automatically requests a review billed to a member, AI credits consumption is attributed to the pull request author. If another user manually requests a review, consumption is attributed to that user instead.
 
 For pull requests authored by Copilot cloud agent, usage is attributed first to the human co-author associated with the change. If the co-author cannot be billed, usage is billed directly to the organization.
 
 For pull requests authored by other bots, or when a bot requests the review, usage is billed directly to the organization. These pull requests are eligible for agentic review.
 
-For requests associated with organization members who have paid Copilot licenses, the member's entitlement is billed by default. An enterprise or organization owner can instead choose to bill the organization. Billing the organization requires AI credits paid usage, but a budget is optional. This choice applies to both manually requested and automatic code reviews, and changes billing only. On its own, it does not grant access to Copilot code review.
+Enterprise or organization owners can choose the billing source for requests associated with organization members who have paid Copilot licenses. They can bill the member's entitlement or the organization that owns the repository. Billing the organization requires AI credits paid usage, but a budget is optional. This choice applies to both manually requested and automatic code reviews, and changes billing only. On its own, it does not grant access to Copilot code review.
+
+### Default billing for licensed members
+
+If an administrator has not saved a billing choice, eligible reviews associated with members who have paid Copilot licenses are billed to the organization that owns the repository. Organization settings respect inherited enterprise policies.
+
+To bill members' entitlements instead, select **Member** in your enterprise or organization settings. Organization-funded reviews can increase your organization's spending.
+
+The separate setting for members without a Copilot license is off by default. Choosing a billing source for licensed members does not enable access for members without a license or change GitHub Actions billing.
 
 ### Users without a Copilot license or plan that includes Copilot code review
 

@@ -825,6 +825,10 @@ Automate, customize, and execute your software development workflows right in yo
 
   You can use service containers to create a Redis client in your workflow. This guide shows examples of creating a Redis service for jobs that run in containers or directly on the runner machine.
 
+* [Migrating your enterprise to GitHub Actions](/en/actions/tutorials/migrate-to-github-actions/migrate-an-enterprise)
+
+  Plan and run an AI-assisted migration from your existing CI/CD system to GitHub Actions, moving repositories in waves without disrupting delivery.
+
 * [Automating migration with GitHub Actions Importer](/en/actions/tutorials/migrate-to-github-actions/automated-migrations/use-github-actions-importer)
 
   Use GitHub Actions Importer to plan and automate your migration to GitHub Actions.

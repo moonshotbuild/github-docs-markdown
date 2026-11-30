@@ -21,6 +21,12 @@ Breaking changes include changes that will break existing queries or could affec
 
 **2026** · [2025](/en/graphql/overview/changelog/2025) · [2024](/en/graphql/overview/changelog/2024) · [2023](/en/graphql/overview/changelog/2023) · [2022](/en/graphql/overview/changelog/2022) · [2021](/en/graphql/overview/changelog/2021) · [2020](/en/graphql/overview/changelog/2020) · [2019](/en/graphql/overview/changelog/2019) · [2018](/en/graphql/overview/changelog/2018) · [2017](/en/graphql/overview/changelog/2017)
 
+## Schema changes for 2026-11-25
+
+### The GraphQL schema includes these changes:
+
+* Enum value UNKNOWN was added to enum RepositoryRuleType
+
 ## Schema changes for 2026-11-20
 
 ### The GraphQL schema includes these changes:
