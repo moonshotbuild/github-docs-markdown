@@ -42,6 +42,12 @@ If you already know what kind of project you want to find, search can help you n
 
 For more information about using search, see [About searching on GitHub](/en/search-github/getting-started-with-searching-on-github/about-searching-on-github).
 
+### Finding a specific person
+
+If you're looking for a particular person, such as a colleague or a maintainer whose work you know, search for their username or name. On the search results page, filter the results to show users. For more information, see [Searching users](/en/search-github/searching-on-github/searching-users).
+
+After you find their profile, you can follow them to see their activity.
+
 ### Learning from people and organizations
 
 Projects are often easier to discover when you follow the people and organizations behind them. Following activity can help you notice new repositories, see what others are building, and find related communities.
@@ -59,7 +65,9 @@ For more information, see [Saving repositories with stars](/en/get-started/explo
 
 ## Going from discovery to contribution
 
-After you find a project that interests you, you may want to contribute to it. Some people begin by looking for projects they already use, while others look for repositories that welcome first-time contributors.
+After you find a project that interests you, you can get a copy of its files to learn from. For more information, see [Downloading files from GitHub](/en/repositories/working-with-files/using-files/downloading-files-from-github).
+
+You may also want to contribute to the project. Some people begin by looking for projects they already use, while others look for repositories that welcome first-time contributors.
 
 For more information, see:
 

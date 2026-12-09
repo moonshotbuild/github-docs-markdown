@@ -42,7 +42,7 @@ You can send a prompt immediately with the default settings, or configure the se
 1. In the prompt box, describe what you want Copilot to do. Include the outcome you want and any constraints.
 
    > [!TIP]
-   > You can also use slash commands in your prompt to perform specific actions, such as `/rubber-duck` to get an second opinion, `/security-review` to review a repository for vulnerabilities, or `/usage` to display usage information for your session.
+   > You can also use slash commands in your prompt to perform specific actions, such as `/rubber-duck` to get a second opinion, `/security-review` to review a repository for vulnerabilities, or `/usage` to display usage information for your session.
 
 2. Optionally, click **<svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-plus" aria-label="plus" role="img"><path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path></svg> Attach** to give Copilot references for your request.
 

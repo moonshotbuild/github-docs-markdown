@@ -29,6 +29,8 @@ You can register a GitHub App in a few different ways.
 
 A user or organization can register up to 100 GitHub Apps, but there is no limit to how many GitHub Apps can be installed on an account.
 
+Starting January 5, 2027, newly registered GitHub Apps and OAuth apps on GitHub.com will only support expiring user access tokens. For these apps, you can't disable token expiration during registration.
+
 ## Registering a GitHub App
 
 1. In the upper-right corner of any page on GitHub, click your profile picture.
@@ -61,7 +63,7 @@ A user or organization can register up to 100 GitHub Apps, but there is no limit
 
    For more information about the callback URL, see [About the user authorization callback URL](/en/apps/creating-github-apps/registering-a-github-app/about-the-user-authorization-callback-url). For more information about generating a user access token to act on behalf of a user, see [Authenticating with a GitHub App on behalf of a user](/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-with-a-github-app-on-behalf-of-a-user) and [Generating a user access token for a GitHub App](/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-user-access-token-for-a-github-app).
 
-10. Optionally, to prevent user access tokens from expiring, deselect **Expire user authorization tokens**. GitHub strongly recommends that you leave this option selected. For more information about refreshing expired tokens and the benefits of user access tokens that expire, see [Refreshing user access tokens](/en/apps/creating-github-apps/authenticating-with-a-github-app/refreshing-user-access-tokens). If your app does not need to generate a user access token, this field will be ignored.
+10. If **Expire user authorization tokens** is available, you can optionally deselect it to prevent user access tokens from expiring. GitHub strongly recommends that you leave this option selected. For more information about refreshing expired tokens and the benefits of user access tokens that expire, see [Refreshing user access tokens](/en/apps/creating-github-apps/authenticating-with-a-github-app/refreshing-user-access-tokens). If your app does not need to generate a user access token, this field will be ignored.
 
 11. Optionally, to prompt users to authorize your app when they install it, select **Request user authorization (OAuth) during installation**. If a user authorizes your app, your app can generate a user access token to make API requests on the user's behalf and attribute app activity to the user. For more information, see [Authenticating with a GitHub App on behalf of a user](/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-with-a-github-app-on-behalf-of-a-user) and [Generating a user access token for a GitHub App](/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-user-access-token-for-a-github-app).
 

@@ -33,7 +33,7 @@ Clients should expect new keys to be added.
 Returns 404 Not Found when issue statuses aren't available in the repository.
 Note
 
-Issue statuses are in preview and subject to change. They're only available to accounts enrolled in the preview.
+Issue statuses are in public preview and subject to change.
 
 You need read access to the repository's issues to use this endpoint.
 OAuth app tokens and personal access tokens (classic) need the repo scope

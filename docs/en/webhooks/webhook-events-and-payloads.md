@@ -1574,7 +1574,7 @@ A closed issue was reopened.
 
 The status of an issue was changed. When the change also closes or reopens the issue, the closed or reopened action is sent too.
 
-Issue statuses are in preview and subject to change. They're only available to accounts enrolled in the preview.
+Issue statuses are in public preview and subject to change.
 
 ##### Webhook payload object parameters
 
@@ -3604,6 +3604,30 @@ A new instance of a previously detected secret was detected in a repository, and
 | ---------- | -------- | ------------- |
 | `alert`    | `object` | **Required.** |
 | `location` | `object` | **Required.** |
+
+## secret\_scanning\_custom\_pattern
+
+This event occurs when there is activity relating to secret scanning custom patterns.
+For more information on custom patterns, see "Defining custom patterns for secret scanning." For information about the API to manage custom patterns, see "Custom patterns" in the REST API documentation.
+To subscribe to this event, a GitHub App must have at least read-level access for the "Administration" permission.
+To receive this event, select Let me select individual events, then select Secret scanning custom patterns.
+
+### Availability
+
+* `business`
+* `repository`
+* `organization`
+* `app`
+
+### Webhook payload object
+
+A bulk dry run of secret scanning custom patterns completed.
+
+#### Webhook payload object parameters
+
+| Name      | Type     | Description                                                                                                  |
+| --------- | -------- | ------------------------------------------------------------------------------------------------------------ |
+| `dry_run` | `object` | **Required.** The status of a bulk dry run, including the dry run result for each custom pattern in the run. |
 
 ## secret\_scanning\_scan
 

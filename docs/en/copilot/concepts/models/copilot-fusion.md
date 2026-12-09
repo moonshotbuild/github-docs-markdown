@@ -106,10 +106,12 @@ Explore the [Local Coding plugin in Awesome Copilot](https://github.com/github/a
 Copilot Fusion is generally available in:
 
 * Visual Studio Code
+* Visual Studio
 * Copilot CLI
 * GitHub Copilot app
 * JetBrains IDEs
 * Copilot in the cloud on GitHub.com
+* GitHub Mobile
 
 ### Copilot Fusion effort level availability by Copilot plan
 

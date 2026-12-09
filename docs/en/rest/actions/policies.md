@@ -98,6 +98,8 @@ curl -L \
         * `type`: required, string, enum: `restrict_action_events`
         * `parameters`: object:
           * `allowed_events`: required, array of string, enum: `branch_protection_rule`, `check_run`, `check_suite`, `create`, `delete`, `deployment`, `deployment_status`, `discussion`, `discussion_comment`, `fork`, `gollum`, `image_version`, `issue_comment`, `issues`, `label`, `merge_group`, `milestone`, `page_build`, `project`, `project_card`, `project_column`, `public`, `pull_request`, `pull_request_review`, `pull_request_review_comment`, `pull_request_target`, `push`, `registry_package`, `release`, `repository_dispatch`, `schedule`, `status`, `watch`, `workflow_call`, `workflow_dispatch`, `workflow_run`
+      * **require_lockfile**
+        * `type`: required, string, enum: `require_lockfile`
   * `node_id`: string
   * `_links`: object:
     * `self`: object:
@@ -222,6 +224,10 @@ Omitting workflow_path targets all workflows without storing an explicit conditi
       - **`allowed_events`** (array of strings) (required)
         Select the events that can trigger Actions workflows.
         Supported values are: branch_protection_rule, check_run, check_suite, create, delete, deployment, deployment_status, discussion, discussion_comment, fork, gollum, image_version, issue_comment, issues, label, merge_group, milestone, page_build, project, project_card, project_column, public, pull_request, pull_request_review, pull_request_review_comment, pull_request_target, push, registry_package, release, repository_dispatch, schedule, status, watch, workflow_call, workflow_dispatch, workflow_run
+  - **`require_lockfile`** (object)
+    Require workflows to use a lockfile.
+    - **`type`** (string) (required)
+      Can be one of: `require_lockfile`
 
 ### HTTP response status codes
 
@@ -286,6 +292,8 @@ curl -L \
       * `type`: required, string, enum: `restrict_action_events`
       * `parameters`: object:
         * `allowed_events`: required, array of string, enum: `branch_protection_rule`, `check_run`, `check_suite`, `create`, `delete`, `deployment`, `deployment_status`, `discussion`, `discussion_comment`, `fork`, `gollum`, `image_version`, `issue_comment`, `issues`, `label`, `merge_group`, `milestone`, `page_build`, `project`, `project_card`, `project_column`, `public`, `pull_request`, `pull_request_review`, `pull_request_review_comment`, `pull_request_target`, `push`, `registry_package`, `release`, `repository_dispatch`, `schedule`, `status`, `watch`, `workflow_call`, `workflow_dispatch`, `workflow_run`
+    * **require_lockfile**
+      * `type`: required, string, enum: `require_lockfile`
 * `node_id`: string
 * `_links`: object:
   * `self`: object:
@@ -460,6 +468,10 @@ Omitting workflow_path preserves the policy's existing workflow targeting.
       - **`allowed_events`** (array of strings) (required)
         Select the events that can trigger Actions workflows.
         Supported values are: branch_protection_rule, check_run, check_suite, create, delete, deployment, deployment_status, discussion, discussion_comment, fork, gollum, image_version, issue_comment, issues, label, merge_group, milestone, page_build, project, project_card, project_column, public, pull_request, pull_request_review, pull_request_review_comment, pull_request_target, push, registry_package, release, repository_dispatch, schedule, status, watch, workflow_call, workflow_dispatch, workflow_run
+  - **`require_lockfile`** (object)
+    Require workflows to use a lockfile.
+    - **`type`** (string) (required)
+      Can be one of: `require_lockfile`
 
 ### HTTP response status codes
 
@@ -669,6 +681,10 @@ Omitting workflow_path targets all workflows without storing an explicit conditi
       - **`allowed_events`** (array of strings) (required)
         Select the events that can trigger Actions workflows.
         Supported values are: branch_protection_rule, check_run, check_suite, create, delete, deployment, deployment_status, discussion, discussion_comment, fork, gollum, image_version, issue_comment, issues, label, merge_group, milestone, page_build, project, project_card, project_column, public, pull_request, pull_request_review, pull_request_review_comment, pull_request_target, push, registry_package, release, repository_dispatch, schedule, status, watch, workflow_call, workflow_dispatch, workflow_run
+  - **`require_lockfile`** (object)
+    Require workflows to use a lockfile.
+    - **`type`** (string) (required)
+      Can be one of: `require_lockfile`
 
 ### HTTP response status codes
 
@@ -840,6 +856,10 @@ Omitting workflow_path preserves the policy's existing workflow targeting.
       - **`allowed_events`** (array of strings) (required)
         Select the events that can trigger Actions workflows.
         Supported values are: branch_protection_rule, check_run, check_suite, create, delete, deployment, deployment_status, discussion, discussion_comment, fork, gollum, image_version, issue_comment, issues, label, merge_group, milestone, page_build, project, project_card, project_column, public, pull_request, pull_request_review, pull_request_review_comment, pull_request_target, push, registry_package, release, repository_dispatch, schedule, status, watch, workflow_call, workflow_dispatch, workflow_run
+  - **`require_lockfile`** (object)
+    Require workflows to use a lockfile.
+    - **`type`** (string) (required)
+      Can be one of: `require_lockfile`
 
 ### HTTP response status codes
 

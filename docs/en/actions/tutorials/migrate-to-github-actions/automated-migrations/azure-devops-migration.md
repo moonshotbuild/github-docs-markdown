@@ -577,7 +577,7 @@ variables:
 - template: 'templates/vars.yml'
 
 steps:
-- template: "./templates/$"
+- template: "./templates/${{ variables.one }}"
 ```
 
 ```yaml
@@ -609,7 +609,7 @@ parameters:
   - release_step
 steps:
 - ${{ each step in parameters.steps }}:
-    - template: "$-variables.yml"
+    - template: "${{ step }}-variables.yml"
 ```
 
 #### Template parameters

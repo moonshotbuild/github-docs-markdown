@@ -811,6 +811,10 @@ Array of objects:
     * `end_line`: required, number
     * `start_column`: required, number
     * `end_column`: required, number
+    * `commit_sha`: string or null
+    * `workflow_run_id`: integer or null, format: int64
+    * `job_id`: integer, format: int64
+    * `html_url`: string or null, format: uri
 
 ## Create a push protection bypass
 

@@ -28,7 +28,7 @@ The dashboard shows aggregated code generation activity, including:
 * **Agent-initiated code changes**. Lines automatically added or deleted by agents across edit, agent, and custom modes.
 * **Activity by model and language**. User-initiated and agent-initiated activity grouped by model and language.
 
-For a detailed list of available metrics and definitions, see [Data available in Copilot usage metrics](/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics#code-generation-dashboard-metrics).
+For a detailed list of available metrics and definitions, see [Copilot dashboard metrics](/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics#code-generation-dashboard-metrics).
 
 ## Prerequisite
 

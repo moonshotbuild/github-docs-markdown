@@ -65,10 +65,6 @@ Learn how to start building, shipping, and maintaining software with GitHub. Exp
 
   GitHub is a platform that supports your entire software development process, from planning work to deploying and operating software.
 
-* [Git and GitHub learning resources](/en/get-started/start-your-journey/git-and-github-learning-resources)
-
-  Discover essential Git and GitHub resources, including tutorials, online courses, and community support to enhance your skills.
-
 * [Creating a repository for your project on GitHub](/en/get-started/start-your-journey/creating-a-repository-for-your-project-on-github)
 
   Create a repository on GitHub to store your code, track its history, and build a software project you can share.
@@ -92,6 +88,10 @@ Learn how to start building, shipping, and maintaining software with GitHub. Exp
 * [Deploying your website automatically](/en/get-started/start-your-journey/deploying-your-website-automatically)
 
   Automate your code deployment with GitHub Actions and GitHub Pages to publish updates to a live site with every push to the main branch.
+
+* [Git and GitHub learning resources](/en/get-started/start-your-journey/git-and-github-learning-resources)
+
+  Discover essential Git and GitHub resources, including tutorials, online courses, and community support to enhance your skills.
 
 * [Getting started with your GitHub account](/en/get-started/onboarding/getting-started-with-your-github-account)
 

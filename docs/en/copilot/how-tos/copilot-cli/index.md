@@ -183,7 +183,7 @@ Use Copilot directly from your terminal to answer questions, write and debug cod
 
 * [Changing settings with the `/settings` command](/en/copilot/how-tos/copilot-cli/customize-copilot/change-settings)
 
-  View and change your personal settings for GitHub Copilot CLI with the `/settings` slash command.
+  Customize the interface and behavior of GitHub Copilot CLI to suit your workflow and repositories.
 
 * [Using hooks with GitHub Copilot CLI](/en/copilot/how-tos/copilot-cli/customize-copilot/use-hooks)
 

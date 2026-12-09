@@ -45,6 +45,16 @@ In order to see the security_and_analysis block for a repository you must have a
 
 - **`type`** (string)
   Specifies the types of repositories you want returned.
+
+  all: All repositories the caller can access in the organization.
+  public: Public repositories.
+  private: Private repositories.
+  forks: Repositories that are forks of another repository.
+  sources: Repositories that are not forks.
+  member: Repositories that the authenticated user has access to through direct collaboration or organization permissions, such as team membership or organization ownership.
+
+  These filters can overlap. For example, a fork can be public or private, and either a fork or a source repository can be returned by member. Only one type value can be specified per request. All results are subject to the caller's access permissions.
+  For more information, see "Repository terminology."
   Default: `all`
   Can be one of: `all`, `public`, `private`, `forks`, `sources`, `member`
 
@@ -362,6 +372,17 @@ OAuth app tokens and personal access tokens (classic) need the public_repo or re
   PR_BODY - default to the pull request's body.
   BLANK - default to a blank commit message.
   Can be one of: `PR_BODY`, `PR_TITLE`, `BLANK`
+
+- **`hash_algorithm`** (string)
+  The hash algorithm to be used for this repository.  This value cannot be changed after repository creation.
+
+  sha1 - Use the SHA-1 hash algorithm.
+  sha256 - Use the SHA-256 hash algorithm, which requires Git 2.30 or newer.
+
+  Note
+
+  Repositories with the SHA-256 hash algorithm are in preview and subject to change.
+  Can be one of: `sha1`, `sha256`
 
 - **`custom_properties`** (object)
   The custom properties for the new repository. The keys are the custom property names, and the values are the corresponding custom property values.
@@ -2352,11 +2373,25 @@ Enables dependency alerts and the dependency graph for a repository. The authent
 
 ### HTTP response status codes
 
+- **202** - Accepted. Dependabot alerts are being restored asynchronously.
+
 - **204** - No Content
 
 ### Code examples
 
-#### Example
+#### Example 1: Status Code 202
+
+**Request:**
+
+```curl
+curl -L \
+  -X PUT \
+  https://api.github.com/repos/OWNER/REPO/vulnerability-alerts
+```
+
+**Response schema (Status: 202):**
+
+#### Example 2: Status Code 204
 
 **Request:**
 
@@ -2453,6 +2488,10 @@ OAuth app tokens and personal access tokens (classic) need the public_repo or re
 - **`private`** (boolean)
   Either true to create a new private repository or false to create a new public one.
   Default: `false`
+
+- **`custom_properties`** (object)
+  The custom properties for the new repository. The keys are the custom property names, and the values are the corresponding custom property values.
+  This parameter is only supported for organization-owned repositories. Providing it when the owner is a user returns HTTP 422.
 
 ### HTTP response status codes
 
@@ -2867,6 +2906,17 @@ OAuth app tokens and personal access tokens (classic) need the public_repo or re
 - **`is_template`** (boolean)
   Whether this repository acts as a template that can be used to generate new repositories.
   Default: `false`
+
+- **`hash_algorithm`** (string)
+  The hash algorithm to be used for this repository.  This value cannot be changed after repository creation.
+
+  sha1 - Use the SHA-1 hash algorithm.
+  sha256 - Use the SHA-256 hash algorithm, which requires Git 2.30 or newer.
+
+  Note
+
+  Repositories with the SHA-256 hash algorithm are in preview and subject to change.
+  Can be one of: `sha1`, `sha256`
 
 ### HTTP response status codes
 

@@ -158,7 +158,7 @@ Changes to the license policy emit events to the audit log. These events are use
 
 ### License compliance API
 
-There are several REST API endpoints for managing license compliance policy. You can use the API to programatically back up and restore your enterprise policy and to query whether a list of packages would create any policy violations if they were included in a repository's dependencies. In addition, operations on license compliance closure requests can generate webhook events when a request is created, receives a response, or is cancelled.
+There are several REST API endpoints for managing license compliance policy. You can use the API to programmatically back up and restore your enterprise policy and to query whether a list of packages would create any policy violations if they were included in a repository's dependencies. In addition, operations on license compliance closure requests can generate webhook events when a request is created, receives a response, or is cancelled.
 
 For details about the enterprise policy management API, see [REST API endpoints for the dependency graph](/en/rest/dependency-graph). For more about the package check API, see [REST API endpoints for repositories](/en/rest/repos#package-checks). For more about webhooks, see [Webhook events and payloads](/en/webhooks/webhook-events-and-payloads).
 

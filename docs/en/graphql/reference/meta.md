@@ -305,6 +305,7 @@ An object with an ID.
 * RemovedFromProjectEvent
 * AddedToMergeQueueEvent
 * AddedToStackEvent
+* ArchivedEvent
 * AutoMergeDisabledEvent
 * AutoMergeEnabledEvent
 * AutoRebaseEnabledEvent
@@ -338,6 +339,7 @@ An object with an ID.
 * ReviewRequest
 * ReviewRequestRemovedEvent
 * ReviewRequestedEvent
+* UnarchivedEvent
 * Reaction
 * Release
 * ReleaseAsset

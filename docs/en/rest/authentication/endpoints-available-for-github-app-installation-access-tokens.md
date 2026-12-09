@@ -1995,6 +1995,12 @@ Your GitHub App can make requests to the following REST endpoints with an instal
 
 * [`DELETE /orgs/{org}/secret-scanning/custom-patterns`](/en/rest/secret-scanning/custom-patterns#bulk-delete-organization-custom-patterns)
 
+* [`POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs`](/en/rest/secret-scanning/custom-patterns#bulk-dry-run-organization-custom-patterns)
+
+* [`GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}`](/en/rest/secret-scanning/custom-patterns#get-bulk-dry-run-status-for-organization-custom-patterns)
+
+* [`DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}`](/en/rest/secret-scanning/custom-patterns#cancel-bulk-dry-run-for-organization-custom-patterns)
+
 * [`PATCH /orgs/{org}/secret-scanning/custom-patterns/{pattern_id}`](/en/rest/secret-scanning/custom-patterns#update-an-organization-custom-pattern)
 
 * [`GET /orgs/{org}/secret-scanning/pattern-configurations`](/en/rest/secret-scanning/push-protection#list-organization-pattern-configurations)
@@ -2014,6 +2020,12 @@ Your GitHub App can make requests to the following REST endpoints with an instal
 * [`POST /repos/{owner}/{repo}/secret-scanning/custom-patterns`](/en/rest/secret-scanning/custom-patterns#bulk-create-repository-custom-patterns)
 
 * [`DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns`](/en/rest/secret-scanning/custom-patterns#bulk-delete-repository-custom-patterns)
+
+* [`POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs`](/en/rest/secret-scanning/custom-patterns#bulk-dry-run-repository-custom-patterns)
+
+* [`GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}`](/en/rest/secret-scanning/custom-patterns#get-bulk-dry-run-status-for-repository-custom-patterns)
+
+* [`DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}`](/en/rest/secret-scanning/custom-patterns#cancel-bulk-dry-run-for-repository-custom-patterns)
 
 * [`PATCH /repos/{owner}/{repo}/secret-scanning/custom-patterns/{pattern_id}`](/en/rest/secret-scanning/custom-patterns#update-a-repository-custom-pattern)
 

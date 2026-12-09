@@ -25,16 +25,19 @@ GitHub.com is home to millions of open-source software projects, that you can co
 
 There are different ways to get a copy of a repository's files on GitHub. You can:
 
-* **Download** a snapshot of a repository's files as a zip file to your own (local) computer.
+* **Download** a snapshot of a repository's files as a zip file, a single file, or a release asset to your own (local) computer.
 * **Clone** a repository to your local computer using Git.
 * **Fork** a repository to create a new repository on GitHub.
 
 Each of these methods has its own use case, which we'll explain in the next section.
 
-This tutorial focuses on downloading a repository's files to your local computer. For example, if you've found some interesting content in a repository on GitHub, downloading is a simple way to get a copy of the content, without using Git or applying version control.
+This article focuses on downloading files to your local computer. For example, if you've found some interesting content in a repository on GitHub, downloading is a simple way to get a copy of the content, without using Git or applying version control.
 
-> [!TIP]
-> To download a release package or assets, such as the latest version of an application, or the installer, binary, or executable for software stored in a GitHub repository, see [Downloading source code archives from a release](/en/repositories/working-with-files/using-files/downloading-source-code-archives#downloading-source-code-archives-from-a-release) or [Downloading source code archives from a tag](/en/repositories/working-with-files/using-files/downloading-source-code-archives#downloading-source-code-archives-from-a-tag).
+Choose the section that matches what you want to download:
+
+* **All of a repository's files**: See [Downloading a repository's files](#downloading-a-repositorys-files).
+* **One file**: See [Downloading a single file](#downloading-a-single-file).
+* **An application, installer, or other file attached to a release**: See [Downloading release assets](#downloading-release-assets).
 
 ### Understanding the differences between downloading, cloning, and forking
 
@@ -56,6 +59,26 @@ For the tutorial, we'll use a demo repository ([octocat/Spoon-Knife](https://git
 
 You now have a copy of the repository's files saved as a zip file on your local computer. You can edit and customize the files for your own purposes.
 
-## Further reading
+## Downloading a single file
 
-* [Downloading source code archives](/en/repositories/working-with-files/using-files/downloading-source-code-archives)
+If you only need one file, you can download it without downloading the rest of the repository.
+
+1. On GitHub, navigate to the main page of the repository.
+2. In the list of files, click the file you want to download.
+3. In the upper-right corner of the file view, click **<svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-download" aria-label="Download raw file" role="img"><path d="M2.75 14A1.75 1.75 0 0 1 1 12.25v-2.5a.75.75 0 0 1 1.5 0v2.5c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25v-2.5a.75.75 0 0 1 1.5 0v2.5A1.75 1.75 0 0 1 13.25 14Z"></path><path d="M7.25 7.689V2a.75.75 0 0 1 1.5 0v5.689l1.97-1.969a.749.749 0 1 1 1.06 1.06l-3.25 3.25a.749.749 0 0 1-1.06 0L4.22 6.78a.749.749 0 1 1 1.06-1.06l1.97 1.969Z"></path></svg>**.
+
+## Downloading release assets
+
+Many projects publish applications, installers, and other files as assets on a release. If a project's README tells you to download the latest version of its software, look for it on the project's releases page.
+
+If you don't see **Releases**, check the repository's README for download or installation instructions.
+
+1. On GitHub, navigate to the main page of the repository.
+2. To the right of the list of files, click **Releases**.
+
+   ![Screenshot of the main page of a repository. A link, labeled "Releases", is highlighted with an orange outline.](/assets/images/help/releases/release-link.png)
+3. Find the release you want to download. The most recent release is usually at the top of the page.
+4. Scroll down to the "Assets" section of the release. If the section is collapsed, click **Assets** to expand it.
+5. Click the name of the file you want to download.
+
+If a release only includes **Source code (zip)** and **Source code (tar.gz)** files, the project hasn't attached any other assets to the release. For more information about source code files, see [Downloading source code archives](/en/repositories/working-with-files/using-files/downloading-source-code-archives).

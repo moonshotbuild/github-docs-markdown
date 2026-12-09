@@ -31,8 +31,8 @@ You can use GitHub Docs and the GitHub Blog to keep track of new releases.
 
 To learn about new Copilot features, we recommend monitoring these two locations:
 
-* **Copilot blog updates**: For broader news and updates about Copilot, see the [Copilot blog](https://github.blog/ai-and-ml/github-copilot/).
-* **Changelog**: For announcements about newly released and updated features, follow the [Copilot changelog](https://github.blog/changelog/?label=copilot).
+* **Copilot blog updates**: For broader news and updates about Copilot, see the [Copilot blog](https://blog.github.com/ai-and-ml/github-copilot/).
+* **Changelog**: For announcements about newly released and updated features, follow the [Copilot changelog](https://blog.github.com/changelog/?label=copilot).
 
 Copilot's capabilities and supporting features fall into four categories:
 
@@ -63,7 +63,7 @@ You can find information about the models available and upcoming models in the f
 
 * **Supported models**: For a complete list of available models and their capabilities, see [Supported AI models in GitHub Copilot](/en/copilot/reference/ai-models/supported-models).
 * **Model comparison**: To compare model capabilities side by side, see [AI model comparison](/en/copilot/reference/ai-models/model-comparison).
-* **Changelog**: Model updates are announced in the [Copilot changelog](https://github.blog/changelog/label/copilot/).
+* **Changelog**: Model updates are announced in the [Copilot changelog](https://blog.github.com/changelog/label/copilot/).
 
 #### Special categories
 

@@ -110,7 +110,7 @@ To sign commits using SSH and have those commits verified on GitHub, follow thes
 
 1. [Check for existing SSH keys](/en/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys)
 2. [Generate a new SSH key](/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
-3. [Add a SSH signing key to your GitHub account](/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+3. [Add an SSH signing key to your GitHub account](/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 4. [Tell Git about your signing key](/en/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key)
 5. [Sign commits](/en/authentication/managing-commit-signature-verification/signing-commits)
 6. [Sign tags](/en/authentication/managing-commit-signature-verification/signing-tags)

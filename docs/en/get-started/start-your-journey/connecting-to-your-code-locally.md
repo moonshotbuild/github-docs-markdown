@@ -55,6 +55,22 @@ Cloning creates a copy of your repository on your computer that stays connected 
 
 If you don't see the "Let's get started!" screen, follow the steps in [Cloning a repository](/en/desktop/adding-and-cloning-repositories/cloning-and-forking-repositories-from-github-desktop#cloning-a-repository) to clone your `stargazers-log` repository.
 
+## Using the command line instead
+
+This series uses GitHub Desktop, but you can also clone your repository with Git in the terminal. If you haven't installed Git yet, see [Set up Git](/en/get-started/git-basics/set-up-git).
+
+1. On GitHub, navigate to the main page of your `stargazers-log` repository.
+2. Above the list of files, click **<svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-code" aria-label="code" role="img"><path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path></svg> Code**, then copy the HTTPS URL.
+3. In the terminal, change to the directory where you want to store your project, then enter the following command. Replace `REPOSITORY-URL` with the URL you copied.
+
+   ```shell copy
+   git clone REPOSITORY-URL
+   ```
+
+For more information, see [Cloning a repository](/en/repositories/creating-and-managing-repositories/cloning-a-repository).
+
+If you only want a copy of a repository's files, without connecting it to GitHub, you can download the files instead. See [Downloading files from GitHub](/en/repositories/working-with-files/using-files/downloading-files-from-github).
+
 ## Opening your code in an editor
 
 With your repository cloned, open it in a code editor to start working on the files.

@@ -43,4 +43,4 @@ Learn how to customize GitHub's secret leak detection tools.
 
 * [Enabling extended metadata checks for your repository](/en/code-security/how-tos/secure-your-secrets/customize-leak-detection/enable-metadata-checks)
 
-  Learn how to enable extended metadata checks for detected secrets so alerts detected by secret scanning include additional information that help you assess and remediate leaks faster.
+  Learn how to enable extended metadata checks for detected secrets so alerts detected by secret scanning include additional information that helps you assess and remediate leaks faster.

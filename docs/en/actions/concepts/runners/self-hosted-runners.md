@@ -19,7 +19,7 @@ breadcrumbs:
 
 You can host your own runners and customize the environment used to run jobs in your GitHub Actions workflows.
 
-A self-hosted runner is a system that you deploy and manage to execute jobs from GitHub Actions on GitHub.
+A self-hosted runner is a system that you deploy and manage to execute jobs from GitHub Actions on your own infrastructure.
 
 Self-hosted runners:
 

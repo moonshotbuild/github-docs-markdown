@@ -81,7 +81,7 @@ When you click through to see details for the alert, you can see that the file p
 ![Screenshot showing the details of an alert. The file path and "Test" label are highlighted with a dark orange outline.](/assets/images/help/repository/code-scanning-library-alert-show.png)
 
 > [!NOTE]
-> Experimental alerts for code scanning were available a public preview release for JavaScript using experimental technology in the CodeQL action. This feature was retired. For more information, see [CodeQL code scanning deprecates ML-powered alerts](https://github.blog/changelog/2023-09-29-codeql-code-scanning-deprecates-ml-powered-alerts/).
+> Experimental alerts for code scanning were available a public preview release for JavaScript using experimental technology in the CodeQL action. This feature was retired. For more information, see [CodeQL code scanning deprecates ML-powered alerts](https://blog.github.com/changelog/2023-09-29-codeql-code-scanning-deprecates-ml-powered-alerts/).
 
 ## About alert severity and security severity levels
 

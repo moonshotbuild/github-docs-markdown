@@ -89,22 +89,79 @@ Follow Support's instructions to obtain any corrected copy. If a regenerated rec
 
 ## Managing billing contacts
 
-Organizations and enterprises can add contacts to receive emails with billing notifications for payments, budget threshold alerts, and included usage alerts. One of the contacts is defined as the primary contact.
+Organizations and enterprises can add contacts to receive emails with billing notifications for payments, budget threshold alerts, and included usage alerts. One contact is the primary billing contact.
+
+Organization owners and billing managers can manage their organization's billing contacts. Enterprise owners and billing managers can manage their enterprise's billing contacts. Billing for enterprise-owned organizations is managed at the enterprise level.
+
+Verify your billing contacts to confirm that you control their email addresses. You can use a shared mailbox, such as your finance team's email address. The person completing verification must have access to the mailbox. They must also be signed in to GitHub as a member or billing manager of the organization or enterprise.
+
+New or changed addresses keep the capitalization you type. Surrounding whitespace is removed, and addresses are compared without regard to capitalization. Dots and `+` tags are significant, so type the exact address you want to use.
 
 ### Organization billing contacts
 
 1. Display the **<svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-credit-card" aria-label="credit-card" role="img"><path d="M10.75 9a.75.75 0 0 0 0 1.5h1.5a.75.75 0 0 0 0-1.5h-1.5Z"></path><path d="M0 3.75C0 2.784.784 2 1.75 2h12.5c.966 0 1.75.784 1.75 1.75v8.5A1.75 1.75 0 0 1 14.25 14H1.75A1.75 1.75 0 0 1 0 12.25ZM14.5 6.5h-13v5.75c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25Zm0-2.75a.25.25 0 0 0-.25-.25H1.75a.25.25 0 0 0-.25.25V5h13Z"></path></svg> Billing & Licensing** page for the organization.
 2. Click **Additional billing details**.
-3. In the table of "Email recipients":
-   * Click **Add**, enter an email address, and click **Add** to add a new billing contact.
-   * Use the **Edit** drop-down for an existing contact to remove the contact or make that contact the primary billing contact.
-   * Click **Edit** to update the email address for the primary billing contact.
+3. In the "Email recipients" table, click **Add**.
+4. Type an email address, then click **Add**.
+5. If the address is not automatically verified, complete [billing contact verification](#verifying-a-billing-contact).
 
 ### Enterprise billing contacts
 
 1. Display the **<svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-credit-card" aria-label="credit-card" role="img"><path d="M10.75 9a.75.75 0 0 0 0 1.5h1.5a.75.75 0 0 0 0-1.5h-1.5Z"></path><path d="M0 3.75C0 2.784.784 2 1.75 2h12.5c.966 0 1.75.784 1.75 1.75v8.5A1.75 1.75 0 0 1 14.25 14H1.75A1.75 1.75 0 0 1 0 12.25ZM14.5 6.5h-13v5.75c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25Zm0-2.75a.25.25 0 0 0-.25-.25H1.75a.25.25 0 0 0-.25.25V5h13Z"></path></svg> Billing and Licensing** page for the enterprise.
 2. Click **Billing contacts**.
-3. In the table of "Email recipients":
-   * Click **Add**, enter an email address, and click **Add** to add a new billing contact.
-   * Use the **<svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-kebab-horizontal" aria-label="Show options for ..." role="img"><path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path></svg>** drop-down for an existing contact to remove the contact or make that contact the primary billing contact.
-   * Click <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-pencil" aria-label="Edit primary email address" role="img"><path d="M11.013 1.427a1.75 1.75 0 0 1 2.474 0l1.086 1.086a1.75 1.75 0 0 1 0 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 0 1-.927-.928l.929-3.25c.081-.286.235-.547.445-.758l8.61-8.61Zm.176 4.823L9.75 4.81l-6.286 6.287a.253.253 0 0 0-.064.108l-.558 1.953 1.953-.558a.253.253 0 0 0 .108-.064Zm1.238-3.763a.25.25 0 0 0-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 0 0 0-.354Z"></path></svg> to update the email address for the primary billing contact.
+3. In the "Email contacts" section, click **Add**.
+4. Type an email address, then click **Add**.
+5. If the address is not automatically verified, complete verification using the instructions below.
+
+### Verifying a billing contact
+
+When you add a billing contact, the address is automatically verified if it matches a verified email on an organization owner's account or, for enterprise billing contacts, an enterprise owner's account. No verification email is sent in this case.
+
+Otherwise, GitHub sends a verification email to the address. The contact is labeled "Unverified" until verification is complete. Follow the steps below to verify it.
+
+1. Open the verification email in the billing contact's mailbox.
+2. Follow the link in the email. Sign in as a member or billing manager of the organization or enterprise.
+3. Check that the confirmation page shows the expected organization or enterprise and email address.
+4. Click **Verify billing email**. Opening the link alone does not verify the address.
+
+Verification applies to the address for that organization or enterprise only. Verifying an address for one account does not verify it for other organizations or enterprises. A verified contact does not lose verification solely because an email bounces.
+
+If any primary or additional billing contact is unverified, the billing page displays a reminder. This reminder does not prevent you from using the billing page.
+
+### Changing the primary billing contact
+
+You must verify an address before making it the primary billing contact. You cannot edit the primary address directly. To replace it, add and verify the new address first.
+
+1. Open the billing contacts page for your organization or enterprise.
+2. If the new address is not listed, add it as a billing contact. If the address is not verified, complete verification.
+3. Next to the verified contact, select <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-kebab-horizontal" aria-label="Show options" role="img"><path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path></svg>, then click **Mark as primary**.
+
+For organizations, use billing contacts rather than the organization's profile settings or REST API to change the primary billing email address.
+
+### Removing a billing contact
+
+You cannot remove the current primary billing contact. First mark another verified contact as primary. You can remove additional contacts whether or not they are verified.
+
+1. Open the billing contacts page for your organization or enterprise.
+2. Next to the contact, select <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-kebab-horizontal" aria-label="Show options" role="img"><path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path></svg>, then click **Remove**.
+3. Confirm that you want to remove the contact.
+
+### Billing email delivery while verification is pending
+
+Verification status does not block delivery to billing contacts. Primary and additional billing contacts continue to receive billing emails even if they are labeled "Unverified".
+
+However, you must verify an address before selecting it as a new primary billing contact.
+
+### Troubleshooting billing email verification
+
+If a contact is still labeled "Unverified", check the mailbox's spam or junk folder.
+
+To request another email, open the contact's options menu and click **Resend verification**. This option is also available for an unverified primary contact. Wait at least five minutes between requests for the same address.
+
+Verification links expire after 24 hours. If a link is invalid or expired, request another email and follow the new link. Resending a verification email invalidates earlier links for that contact.
+
+If you cannot verify the address, check that you are signed in as a member or billing manager of the correct organization or enterprise. Access to the mailbox alone is not enough.
+
+If an additional contact's address is incorrect, remove the contact and add the correct address instead. To correct a primary address, add and verify the new address. Then mark it as primary before removing the old contact.
+
+If you did not expect a verification email, ignore it. Do not click **Verify billing email**.

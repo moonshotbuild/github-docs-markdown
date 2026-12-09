@@ -133,6 +133,8 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /orgs/{org}/rulesets/{ruleset_id}/history/{version_id}` | write | UAT, IAT | ✗ |
 | `POST /orgs/{org}/secret-scanning/custom-patterns` | write | UAT, IAT | ✗ |
 | `DELETE /orgs/{org}/secret-scanning/custom-patterns` | write | UAT, IAT | ✗ |
+| `POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs` | write | UAT, IAT | ✗ |
+| `DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}` | write | UAT, IAT | ✗ |
 | `PATCH /orgs/{org}/secret-scanning/custom-patterns/{pattern_id}` | write | UAT, IAT | ✗ |
 | `PATCH /orgs/{org}/secret-scanning/pattern-configurations` | write | UAT, IAT | ✗ |
 | `PUT /orgs/{org}/security-managers/teams/{team_slug}` | write | UAT, IAT | ✗ |
@@ -182,6 +184,7 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /orgs/{org}/interaction-limits` | read | UAT, IAT | ✗ |
 | `GET /orgs/{org}/members/{username}/copilot` | read | UAT, IAT | ✓ |
 | `GET /orgs/{org}/secret-scanning/custom-patterns` | read | UAT, IAT | ✗ |
+| `GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}` | read | UAT, IAT | ✗ |
 | `GET /orgs/{org}/secret-scanning/pattern-configurations` | read | UAT, IAT | ✗ |
 | `GET /orgs/{org}/security-managers` | read | UAT, IAT | ✗ |
 | `GET /orgs/{org}/settings/immutable-releases` | read | UAT, IAT | ✗ |
@@ -760,6 +763,9 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /repos/{owner}/{repo}/secret-scanning/custom-patterns` | write | UAT, IAT | ✗ |
 | `POST /repos/{owner}/{repo}/secret-scanning/custom-patterns` | write | UAT, IAT | ✗ |
 | `DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns` | write | UAT, IAT | ✗ |
+| `POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs` | write | UAT, IAT | ✗ |
+| `GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}` | write | UAT, IAT | ✗ |
+| `DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}` | write | UAT, IAT | ✗ |
 | `PATCH /repos/{owner}/{repo}/secret-scanning/custom-patterns/{pattern_id}` | write | UAT, IAT | ✗ |
 | `POST /repos/{owner}/{repo}/security-advisories/{ghsa_id}/forks` | write | UAT, IAT | ✓ |
 | `PUT /repos/{owner}/{repo}/topics` | write | UAT, IAT | ✗ |
@@ -808,8 +814,8 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /repos/{owner}/{repo}/invitations` | read | UAT, IAT | ✓ |
 | `GET /repos/{owner}/{repo}/keys` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/keys/{key_id}` | read | UAT, IAT | ✗ |
-| `GET /repos/{owner}/{repo}/rulesets/rule-suites` | read | UAT, IAT | ✗ |
-| `GET /repos/{owner}/{repo}/rulesets/rule-suites/{rule_suite_id}` | read | UAT, IAT | ✗ |
+| `GET /repos/{owner}/{repo}/rulesets/rule-suites` | read | UAT, IAT | ✓ |
+| `GET /repos/{owner}/{repo}/rulesets/rule-suites/{rule_suite_id}` | read | UAT, IAT | ✓ |
 | `GET /repos/{owner}/{repo}/teams` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/traffic/clones` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/traffic/popular/paths` | read | UAT, IAT | ✗ |
@@ -1363,6 +1369,13 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /repos/{owner}/{repo}/security-advisories/{ghsa_id}/comments` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/security-advisories/{ghsa_id}/comments/{comment_id}` | read | UAT, IAT | ✗ |
 | `POST /repos/{owner}/{repo}/security-advisories/{ghsa_id}/forks` | read | UAT, IAT | ✓ |
+
+## Repository permissions for "Rulesets"
+
+| Endpoint | Access | Tokens | Additional Permissions |
+|----------|--------|--------|------------------------|
+| `GET /repos/{owner}/{repo}/rulesets/rule-suites` | read | UAT, IAT | ✓ |
+| `GET /repos/{owner}/{repo}/rulesets/rule-suites/{rule_suite_id}` | read | UAT, IAT | ✓ |
 
 ## Repository permissions for "Secret scanning alerts"
 

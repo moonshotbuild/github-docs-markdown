@@ -114,6 +114,12 @@ curl -L \
   * `discountAmount`: required, number
   * `netQuantity`: required, number
   * `netAmount`: required, number
+  * `tokenInput`: integer, format: int64, minimum: 0
+  * `tokenOutput`: integer, format: int64, minimum: 0
+  * `tokenImageInput`: integer, format: int64, minimum: 0
+  * `tokenImageOutput`: integer, format: int64, minimum: 0
+  * `tokenCacheRead`: integer, format: int64, minimum: 0
+  * `tokenCacheWrite`: integer, format: int64, minimum: 0
 
 ## Get billing premium request usage report for an organization
 
@@ -182,7 +188,26 @@ curl -L \
 
 **Response schema (Status: 200):**
 
-Same response schema as [Get billing AI credit usage report for an organization](#get-billing-ai-credit-usage-report-for-an-organization).
+* `timePeriod`: required, object:
+  * `year`: required, integer
+  * `month`: integer
+  * `day`: integer
+* `organization`: required, string
+* `user`: string
+* `product`: string
+* `model`: string
+* `usageItems`: required, array of objects:
+  * `product`: required, string
+  * `sku`: required, string
+  * `model`: required, string
+  * `unitType`: required, string
+  * `pricePerUnit`: required, number
+  * `grossQuantity`: required, number
+  * `grossAmount`: required, number
+  * `discountQuantity`: required, number
+  * `discountAmount`: required, number
+  * `netQuantity`: required, number
+  * `netAmount`: required, number
 
 ## Get billing usage report for an organization
 
@@ -425,6 +450,12 @@ curl -L \
   * `discountAmount`: required, number
   * `netQuantity`: required, number
   * `netAmount`: required, number
+  * `tokenInput`: integer, format: int64, minimum: 0
+  * `tokenOutput`: integer, format: int64, minimum: 0
+  * `tokenImageInput`: integer, format: int64, minimum: 0
+  * `tokenImageOutput`: integer, format: int64, minimum: 0
+  * `tokenCacheRead`: integer, format: int64, minimum: 0
+  * `tokenCacheWrite`: integer, format: int64, minimum: 0
 
 ## Get billing premium request usage report for a user
 
@@ -490,7 +521,25 @@ curl -L \
 
 **Response schema (Status: 200):**
 
-Same response schema as [Get billing AI credit usage report for a user](#get-billing-ai-credit-usage-report-for-a-user).
+* `timePeriod`: required, object:
+  * `year`: required, integer
+  * `month`: integer
+  * `day`: integer
+* `user`: required, string
+* `product`: string
+* `model`: string
+* `usageItems`: required, array of objects:
+  * `product`: required, string
+  * `sku`: required, string
+  * `model`: required, string
+  * `unitType`: required, string
+  * `pricePerUnit`: required, number
+  * `grossQuantity`: required, number
+  * `grossAmount`: required, number
+  * `discountQuantity`: required, number
+  * `discountAmount`: required, number
+  * `netQuantity`: required, number
+  * `netAmount`: required, number
 
 ## Get billing usage report for a user
 

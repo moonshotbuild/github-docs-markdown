@@ -78,7 +78,7 @@ Hitting the hourly rate limit will not revoke your oldest token. Instead, it wil
 
 ## User token expired due to GitHub App configuration
 
-User access tokens created by a GitHub App will expire after eight hours by default, and then must be regenerated using the included refresh token. Owners of GitHub Apps can optionally configure these tokens to never expire instead, but this is not recommended due to the security implications. For more information about configuring your GitHub App's user access tokens, see [Activating optional features for GitHub Apps](/en/apps/maintaining-github-apps/activating-optional-features-for-github-apps).
+User access tokens created by a GitHub App will expire after eight hours by default, and then must be regenerated using the included refresh token. Some GitHub Apps use non-expiring user access tokens, but this is not recommended due to the security implications. For more information about configuring your GitHub App's user access tokens, see [Activating optional features for GitHub Apps](/en/apps/maintaining-github-apps/activating-optional-features-for-github-apps).
 
 ## Token revoked by enterprise owners
 

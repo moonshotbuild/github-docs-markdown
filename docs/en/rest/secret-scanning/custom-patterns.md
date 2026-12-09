@@ -49,6 +49,10 @@ Personal access tokens (classic) need the read:org scope to use this endpoint.
   Filter custom patterns by whether push protection is enabled. When absent, returns patterns regardless of push protection status.
   Can be one of: `enabled`, `disabled`
 
+- **`dry_run_status`** (string)
+  Filter custom patterns by the status of their dry run. When absent, returns patterns regardless of dry run status.
+  Can be one of: `pending`, `in_progress`, `completed`, `failed`, `cancelled`
+
 - **`sort`** (string)
   The property to sort the results by.
   Default: `created`
@@ -101,6 +105,12 @@ Array of `Secret Scanning Custom Pattern`:
   * `custom_pattern_version`: string or null
   * `created_at`: string, format: date-time
   * `updated_at`: string, format: date-time
+  * `dry_run`: object or null:
+    * `dry_run_id`: required, integer or null
+    * `status`: required, string, enum: `pending`, `in_progress`, `completed`, `failed`, `cancelled`
+    * `match_count`: required, integer
+    * `started_at`: required, string or null, format: date-time
+    * `finished_at`: required, string or null, format: date-time
 
 ## Bulk create organization custom patterns
 
@@ -277,6 +287,206 @@ curl -L \
 
 **Response schema (Status: 204):**
 
+## Bulk dry run organization custom patterns
+
+```
+POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs
+```
+
+Starts a dry run for several unpublished secret scanning custom patterns in an organization.
+The request is all-or-nothing: if any pattern cannot be dry run, no dry run is started.
+If selected_repository_ids is omitted, the dry run covers all repositories in the organization.
+Repositories that do not belong to the organization, or that do not have secret scanning
+enabled, are ignored.
+Personal access tokens (classic) need the write:org scope to use this endpoint.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`org`** (string) (required)
+  The organization name. The name is not case sensitive.
+
+#### Body parameters
+
+- **`patterns`** (array of objects) (required)
+  The list of custom patterns to dry run (maximum 100).
+  - **`pattern_id`** (integer) (required)
+    The ID of the custom pattern to dry run.
+  - **`custom_pattern_version`** (string or null) (required)
+    The version of the entity. This is used to confirm you're updating the current version of the entity and mitigate unintentionally overriding someone else's update.
+
+- **`selected_repository_ids`** (array of integers)
+  The IDs of the repositories to dry run the patterns against (minimum 1, maximum 10).
+  If omitted, the dry run covers all repositories in the organization.
+
+### HTTP response status codes
+
+- **202** - The dry run was started.
+
+- **400** - Bad Request
+
+- **403** - Forbidden
+
+- **404** - Resource not found
+
+- **412** - Precondition Failed
+
+- **422** - Validation failed for the request or for one or more patterns.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X POST \
+  https://api.github.com/orgs/ORG/secret-scanning/custom-patterns/dry-runs \
+  -d '{
+  "patterns": [
+    {
+      "pattern_id": 2,
+      "custom_pattern_version": "0ujsswThIGTUYm2K8FjOOfXtY1K"
+    },
+    {
+      "pattern_id": 3,
+      "custom_pattern_version": "3F2PN72dQwZYnXZ3THOXf7DzR6k"
+    }
+  ],
+  "selected_repository_ids": [
+    1296269,
+    1296280
+  ]
+}'
+```
+
+**Response schema (Status: 202):**
+
+* `dry_run_id`: required, integer
+
+## Get bulk dry run status for organization custom patterns
+
+```
+GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}
+```
+
+Gets the status of a bulk dry run of secret scanning custom patterns in an organization, as well as the dry run result for each custom pattern in the run.
+Personal access tokens (classic) need the read:org scope to use this endpoint.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`org`** (string) (required)
+  The organization name. The name is not case sensitive.
+
+- **`dry_run_id`** (integer) (required)
+  The ID of the dry run, as returned when the dry run was started.
+
+### HTTP response status codes
+
+- **200** - OK
+
+- **403** - Forbidden
+
+- **404** - Resource not found
+
+- **422** - Validation failed, or the endpoint has been spammed.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X GET \
+  https://api.github.com/orgs/ORG/secret-scanning/custom-patterns/dry-runs/DRY_RUN_ID
+```
+
+**Response schema (Status: 200):**
+
+* `dry_run_id`: required, integer
+* `status`: required, string, enum: `pending`, `in_progress`, `completed`, `failed`, `cancelled`
+* `total_repos`: required, integer
+* `started_at`: required, string or null, format: date-time
+* `finished_at`: required, string or null, format: date-time
+* `patterns`: required, array of `Secret Scanning Custom Pattern Dry Run Result`:
+  * `id`: required, integer
+  * `name`: required, string
+  * `custom_pattern_version`: required, string or null
+  * `status`: required, string, enum: `pending`, `in_progress`, `completed`, `failed`, `cancelled`
+  * `match_count`: required, integer
+  * `reason`: required, string or null
+
+## Cancel bulk dry run for organization custom patterns
+
+```
+DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}
+```
+
+Cancels a bulk dry run of secret scanning custom patterns in an organization.
+Cancellation is asynchronous: the response has a status of cancelling while the dry run is being stopped.
+A dry run that has already completed or been cancelled cannot be cancelled.
+Personal access tokens (classic) need the write:org scope to use this endpoint.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`org`** (string) (required)
+  The organization name. The name is not case sensitive.
+
+- **`dry_run_id`** (integer) (required)
+  The ID of the dry run, as returned when the dry run was started.
+
+### HTTP response status codes
+
+- **202** - The dry run is being cancelled.
+
+- **403** - Forbidden
+
+- **404** - Resource not found
+
+- **409** - Conflict
+
+- **422** - Validation failed, or the endpoint has been spammed.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X DELETE \
+  https://api.github.com/orgs/ORG/secret-scanning/custom-patterns/dry-runs/DRY_RUN_ID
+```
+
+**Response schema (Status: 202):**
+
+* `dry_run_id`: required, integer
+* `status`: required, string, enum: `cancelling`
+
 ## Update an organization custom pattern
 
 ```
@@ -407,6 +617,10 @@ Fine-grained access tokens require the administration:write repository permissio
 - **`push_protection`** (string)
   Filter custom patterns by whether push protection is enabled. When absent, returns patterns regardless of push protection status.
   Can be one of: `enabled`, `disabled`
+
+- **`dry_run_status`** (string)
+  Filter custom patterns by the status of their dry run. When absent, returns patterns regardless of dry run status.
+  Can be one of: `pending`, `in_progress`, `completed`, `failed`, `cancelled`
 
 - **`sort`** (string)
   The property to sort the results by.
@@ -617,6 +831,193 @@ curl -L \
 ```
 
 **Response schema (Status: 204):**
+
+## Bulk dry run repository custom patterns
+
+```
+POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs
+```
+
+Starts a dry run for several unpublished secret scanning custom patterns in a repository.
+The request is all-or-nothing: if any pattern cannot be dry run, no dry run is started.
+OAuth app tokens and personal access tokens (classic) need the repo scope to use this endpoint. If this endpoint is only used with public repositories, the token can use the public_repo scope instead.
+Fine-grained access tokens require the administration:write repository permission.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+- **`repo`** (string) (required)
+  The name of the repository without the .git extension. The name is not case sensitive.
+
+#### Body parameters
+
+- **`patterns`** (array of objects) (required)
+  The list of custom patterns to dry run (maximum 100).
+  - **`pattern_id`** (integer) (required)
+    The ID of the custom pattern to dry run.
+  - **`custom_pattern_version`** (string or null) (required)
+    The version of the entity. This is used to confirm you're updating the current version of the entity and mitigate unintentionally overriding someone else's update.
+
+### HTTP response status codes
+
+- **202** - The dry run was started.
+
+- **400** - Bad Request
+
+- **403** - Forbidden
+
+- **404** - Resource not found
+
+- **422** - Validation failed for the request or for one or more patterns.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X POST \
+  https://api.github.com/repos/OWNER/REPO/secret-scanning/custom-patterns/dry-runs \
+  -d '{
+  "patterns": [
+    {
+      "pattern_id": 2,
+      "custom_pattern_version": "0ujsswThIGTUYm2K8FjOOfXtY1K"
+    },
+    {
+      "pattern_id": 3,
+      "custom_pattern_version": "3F2PN72dQwZYnXZ3THOXf7DzR6k"
+    }
+  ]
+}'
+```
+
+**Response schema (Status: 202):**
+
+Same response schema as [Bulk dry run organization custom patterns](#bulk-dry-run-organization-custom-patterns).
+
+## Get bulk dry run status for repository custom patterns
+
+```
+GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}
+```
+
+Gets the status of a bulk dry run of secret scanning custom patterns in a repository, as well as the dry run result for each custom pattern in the run.
+OAuth app tokens and personal access tokens (classic) need the repo scope to use this endpoint. If this endpoint is only used with public repositories, the token can use the public_repo scope instead.
+Fine-grained access tokens require the administration:write repository permission.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+- **`repo`** (string) (required)
+  The name of the repository without the .git extension. The name is not case sensitive.
+
+- **`dry_run_id`** (integer) (required)
+  The ID of the dry run, as returned when the dry run was started.
+
+### HTTP response status codes
+
+- **200** - OK
+
+- **403** - Forbidden
+
+- **404** - Resource not found
+
+- **422** - Validation failed, or the endpoint has been spammed.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X GET \
+  https://api.github.com/repos/OWNER/REPO/secret-scanning/custom-patterns/dry-runs/DRY_RUN_ID
+```
+
+**Response schema (Status: 200):**
+
+Same response schema as [Get bulk dry run status for organization custom patterns](#get-bulk-dry-run-status-for-organization-custom-patterns).
+
+## Cancel bulk dry run for repository custom patterns
+
+```
+DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}
+```
+
+Cancels a bulk dry run of secret scanning custom patterns in a repository.
+Cancellation is asynchronous: the response has a status of cancelling while the dry run is being stopped.
+A dry run that has already completed or been cancelled cannot be cancelled.
+OAuth app tokens and personal access tokens (classic) need the repo scope to use this endpoint. If this endpoint is only used with public repositories, the token can use the public_repo scope instead.
+Fine-grained access tokens require the administration:write repository permission.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+- **`repo`** (string) (required)
+  The name of the repository without the .git extension. The name is not case sensitive.
+
+- **`dry_run_id`** (integer) (required)
+  The ID of the dry run, as returned when the dry run was started.
+
+### HTTP response status codes
+
+- **202** - The dry run is being cancelled.
+
+- **403** - Forbidden
+
+- **404** - Resource not found
+
+- **409** - Conflict
+
+- **422** - Validation failed, or the endpoint has been spammed.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X DELETE \
+  https://api.github.com/repos/OWNER/REPO/secret-scanning/custom-patterns/dry-runs/DRY_RUN_ID
+```
+
+**Response schema (Status: 202):**
+
+Same response schema as [Cancel bulk dry run for organization custom patterns](#cancel-bulk-dry-run-for-organization-custom-patterns).
 
 ## Update a repository custom pattern
 

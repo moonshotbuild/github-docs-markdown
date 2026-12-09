@@ -143,7 +143,7 @@ document_type: "homepage"
 
 * [GitHub for Nonprofits documentation](/en/nonprofit)
 
-  GitHub for Nonprofits helps you teach or learn software development with the tools and support of GitHub's platform and community.
+  GitHub for Nonprofits helps nonprofit organizations access developer tools, discounted plans, and programs that connect them with the GitHub community.
 
 * [Mo's Diner](/en/mos-diner)
 

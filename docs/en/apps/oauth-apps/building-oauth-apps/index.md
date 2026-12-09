@@ -21,7 +21,7 @@ You can build OAuth apps for yourself or others to use. Learn how to register an
 
 * [Differences between GitHub Apps and OAuth apps](/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps)
 
-  In general, GitHub Apps are preferred to OAuth apps because they use fine-grained permissions, give more control over which repositories the app can access, and use short-lived tokens.
+  In general, GitHub Apps are preferred to OAuth apps because they use fine-grained permissions, give more control over which repositories the app can access, and use short-lived installation access tokens.
 
 * [Rate limits for OAuth apps](/en/apps/oauth-apps/building-oauth-apps/rate-limits-for-oauth-apps)
 

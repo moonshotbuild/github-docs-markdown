@@ -307,7 +307,7 @@ OAuth app tokens and personal access tokens (classic) need either the manage_bil
 
 - **404** - Resource not found
 
-- **422** - Copilot Business or Enterprise is not enabled for this organization, billing has not been set up for this organization, a public code suggestions policy has not been set for this organization, or the organization's Copilot access setting is set to enable Copilot for all users or is unconfigured.
+- **422** - Copilot is not enabled for this organization, billing has not been set up for this organization, a public code suggestions policy has not been set for this organization, or the organization's Copilot access setting is set to enable Copilot for all users or is unconfigured.
 
 - **500** - Internal Error
 
@@ -378,7 +378,7 @@ OAuth app tokens and personal access tokens (classic) need either the manage_bil
 
 - **404** - Resource not found
 
-- **422** - Copilot Business or Enterprise is not enabled for this organization, billing has not been set up for this organization, a public code suggestions policy has not been set for this organization, or the organization's Copilot access setting is set to enable Copilot for all users or is unconfigured.
+- **422** - Copilot is not enabled for this organization, billing has not been set up for this organization, a public code suggestions policy has not been set for this organization, or the organization's Copilot access setting is set to enable Copilot for all users or is unconfigured.
 
 - **500** - Internal Error
 
@@ -450,7 +450,7 @@ OAuth app tokens and personal access tokens (classic) need either the manage_bil
 
 - **404** - Resource not found
 
-- **422** - Copilot Business or Enterprise is not enabled for this organization, billing has not been set up for this organization, a public code suggestions policy has not been set for this organization, or the organization's Copilot access setting is set to enable Copilot for all users or is unconfigured.
+- **422** - Copilot is not enabled for this organization, billing has not been set up for this organization, a public code suggestions policy has not been set for this organization, or the organization's Copilot access setting is set to enable Copilot for all users or is unconfigured.
 
 - **500** - Internal Error
 
@@ -521,7 +521,7 @@ OAuth app tokens and personal access tokens (classic) need either the manage_bil
 
 - **404** - Resource not found
 
-- **422** - Copilot Business or Enterprise is not enabled for this organization, billing has not been set up for this organization, a public code suggestions policy has not been set for this organization, the seat management setting is set to enable Copilot for all users or is unconfigured, or a user's seat cannot be cancelled because it was assigned to them via a team.
+- **422** - Copilot is not enabled for this organization, billing has not been set up for this organization, a public code suggestions policy has not been set for this organization, the seat management setting is set to enable Copilot for all users or is unconfigured, or a user's seat cannot be cancelled because it was assigned to them via a team.
 
 - **500** - Internal Error
 
@@ -589,7 +589,7 @@ OAuth app tokens and personal access tokens (classic) need either the manage_bil
 
 - **404** - Resource not found
 
-- **422** - Copilot Business or Enterprise is not enabled for this organization or the user has a pending organization invitation.
+- **422** - Copilot is not enabled for this organization or the user has a pending organization invitation.
 
 - **500** - Internal Error
 

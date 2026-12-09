@@ -155,7 +155,7 @@ A repository graph that shows all the commits made to a repository in the past y
 
 ## commit ID
 
-Also known as SHA. A 40-character checksum hash that identifies the commit.
+Also known as SHA. A checksum hash that identifies the commit.
 
 ## commit message
 

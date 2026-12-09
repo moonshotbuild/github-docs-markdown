@@ -55,6 +55,10 @@ Learn how to use GitHub's code security and code quality features to maintain hi
 
   Review the coverage summary posted on your pull requests to identify files with low or declining code coverage.
 
+* [Viewing code coverage for your repository](/en/code-security/how-tos/maintain-quality-code/view-repository-coverage)
+
+  Track whether code coverage on your default branch is improving or regressing over time.
+
 * [Fixing code quality findings in your repository backlog](/en/code-security/how-tos/maintain-quality-code/fix-backlog-findings)
 
   Generate autofixes for findings on the default branch of your repository, or dismiss findings that aren't relevant.

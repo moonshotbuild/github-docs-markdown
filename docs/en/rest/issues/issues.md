@@ -680,7 +680,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The contents of the issue.
 
 - **`status`** (string)
-  The initial status of the issue. Can be Backlog, Todo, In progress, or In review. If omitted, the issue starts in Backlog. If you do not have permission to set the status, the supplied value is ignored and the issue starts in Backlog. Cannot be null or an empty string. Ignored when issue statuses aren't available in the repository. Issue statuses are in preview and only available to accounts enrolled in the preview.
+  The initial status of the issue. Can be Backlog, Todo, In progress, or In review. If omitted, the issue starts in Backlog. If you do not have permission to set the status, the supplied value is ignored and the issue starts in Backlog. Cannot be null or an empty string. Ignored when issue statuses aren't available in the repository. Issue statuses are in public preview and subject to change.
 
 - **`milestone`** (null or string or integer)
   The number of the milestone to associate this issue with. NOTE: Only users with push access can set the milestone for new issues. The milestone is silently dropped otherwise.
@@ -1195,7 +1195,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Can be one of: `open`, `closed`
 
 - **`status`** (string)
-  The status to give the issue. Can be Backlog, Todo, In progress, In review, Done, Not planned, or Duplicate. If omitted, the current status is preserved unless state or state_reason changes. Setting a status also updates state and state_reason as needed. If provided, state and state_reason must be consistent with the requested status. Changing the status to Duplicate requires duplicate_issue_id. Cannot be null or an empty string. The status and other applied field changes are saved together. If the status cannot be saved, those field changes are rolled back. Ignored when issue statuses aren't available in the repository. Issue statuses are in preview and only available to accounts enrolled in the preview.
+  The status to give the issue. Can be Backlog, Todo, In progress, In review, Done, Not planned, or Duplicate. If omitted, the current status is preserved unless state or state_reason changes. Setting a status also updates state and state_reason as needed. If provided, state and state_reason must be consistent with the requested status. Changing the status to Duplicate requires duplicate_issue_id. Cannot be null or an empty string. The status and other applied field changes are saved together. If the status cannot be saved, those field changes are rolled back. Ignored when issue statuses aren't available in the repository. Issue statuses are in public preview and subject to change.
 
 - **`state_reason`** (string or null)
   The reason for the state change. Ignored unless state is changed.

@@ -274,6 +274,497 @@ Array of objects:
   * `created_by`: required, object:
     * `id`: integer, format: int64
 
+## List automation tags in a repository
+
+```
+GET /agents/repos/{owner}/{repo}/automation-tags
+```
+
+Note
+
+This endpoint is in public preview and is subject to change.
+
+Lists active automation tags the authenticated caller can see in a repository.
+Visibility filtering happens before total_count and pagination, so neither
+includes hidden tags. Tags are ordered by stable ID. An empty catalog returns
+tags: [] and total_count: 0.
+Follow the Link header to retrieve subsequent pages. Offset pages are not
+snapshots across concurrent writes. This operation does not change automation
+membership or the flat automation list; untagged automations remain valid.
+Fine-grained access tokens for "List automation tags in a repository"
+This endpoint works with the following fine-grained token types:
+
+GitHub App user access tokens
+Fine-grained personal access tokens
+
+The fine-grained token must have the following permission set:
+
+"Agent tasks" repository permissions (read)
+
+GitHub App installation access tokens are not supported for this endpoint.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+- **`repo`** (string) (required)
+  The name of the repository. The name is not case sensitive.
+
+- **`page`** (integer)
+  The page number of the results to fetch.
+  Default: `1`
+
+- **`per_page`** (integer)
+  The number of results per page (max 100).
+  Default: `30`
+
+### HTTP response status codes
+
+- **200** - Caller-visible active tags retrieved.
+
+- **400** - The request contains invalid pagination parameters or a body that could not be decoded.
+
+- **401** - Authentication required.
+
+- **403** - The caller cannot perform this operation in the repository.
+
+- **404** - The resource is missing, deleted, outside this scope, inaccessible, or feature-disabled. Public endpoint and rollout gates return no response body. Other cases return the documented JSON error.
+
+- **408** - The read request timed out.
+
+- **422** - A request parameter or field is invalid.
+
+- **429** - The read request was rate limited.
+
+- **503** - Automation tag storage or policy is unavailable.
+
+### Code examples
+
+#### Example 1: Status Code 200
+
+**Request:**
+
+```curl
+curl -L \
+  -X GET \
+  https://api.github.com/agents/repos/OWNER/REPO/automation-tags
+```
+
+**Response schema (Status: 200):**
+
+* `tags`: required, array of objects:
+  * `id`: required, string
+  * `name`: required, string
+  * `description`: required, string
+  * `version`: required, string
+  * `created_at`: required, string, format: date-time
+  * `updated_at`: required, string, format: date-time
+* `total_count`: required, integer, format: int32
+
+#### Example 2: Status Code 200
+
+**Request:**
+
+```curl
+curl -L \
+  -X GET \
+  https://api.github.com/agents/repos/OWNER/REPO/automation-tags
+```
+
+**Response schema (Status: 200):**
+
+* `tags`: required, array of objects:
+  * `id`: required, string
+  * `name`: required, string
+  * `description`: required, string
+  * `version`: required, string
+  * `created_at`: required, string, format: date-time
+  * `updated_at`: required, string, format: date-time
+* `total_count`: required, integer, format: int32
+
+## Create an automation tag in a repository
+
+```
+POST /agents/repos/{owner}/{repo}/automation-tags
+```
+
+Note
+
+This endpoint is in public preview and is subject to change.
+
+Creates an automation tag in a repository without assigning an automation or
+changing automation permissions.
+Supply an idempotency_key for each logical create. A retry by the same caller
+with the same key returns the stored tag with status 201 and its current
+display fields. Different display fields in a retry do not update the tag.
+Completed creates can be replayed subject to the same authentication,
+authorization, and discovery checks.
+Display names are not unique. A new key creates a new tag even when the name
+matches. Reusing a key after its tag was deleted returns 409.
+Fine-grained access tokens for "Create an automation tag in a repository"
+This endpoint works with the following fine-grained token types:
+
+GitHub App user access tokens
+Fine-grained personal access tokens
+
+The fine-grained token must have the following permission set:
+
+"Agent tasks" repository permissions (write)
+
+GitHub App installation access tokens are not supported for this endpoint.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+- **`repo`** (string) (required)
+  The name of the repository. The name is not case sensitive.
+
+#### Body parameters
+
+- **`name`** (string) (required)
+  Display name for the new tag.
+
+- **`description`** (string)
+  Description of the new tag. Omit for an empty description.
+
+- **`idempotency_key`** (string) (required)
+  Caller-generated key, 1-256 bytes of UTF-8, that names one logical create, such as a random UUID. When a create's outcome is unknown, retry with the same key: the retry returns the stored tag with its current display fields, even if the retry supplies a different name or description. It does not update the tag. Keys are scoped to the caller and repository. A new key creates a new tag, even when the name matches an existing one. Reusing a key after its tag was deleted returns 409.
+
+### HTTP response status codes
+
+- **201** - Tag created, or the tag an earlier request with the same idempotency_key created; no automation has been assigned.
+
+- **400** - The request body could not be decoded. Field values that fail validation return 422.
+
+- **401** - Authentication required.
+
+- **403** - The caller cannot perform this operation in the repository.
+
+- **404** - The resource is missing, outside this scope, inaccessible, or feature-disabled. Public endpoint and rollout gates return no response body. Other cases return the documented JSON error.
+
+- **408** - The create may have completed. Retry with the same idempotency_key to retrieve the tag created by the original request.
+
+- **409** - No write was made. The code automation_tag_deleted means the tag this idempotency_key created has since been deleted; use a new idempotency_key. Other conflict codes mean the request conflicts with stored state; read the current state before retrying.
+
+- **422** - A request parameter or field is invalid.
+
+- **429** - The request was rate limited. Retry with the same idempotency_key to avoid creating a duplicate.
+
+- **500** - An unexpected failure occurred.
+
+- **503** - Automation tagging is temporarily unavailable.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X POST \
+  https://api.github.com/agents/repos/OWNER/REPO/automation-tags \
+  -d '{
+  "name": "Maintenance",
+  "description": "Repository maintenance automations.",
+  "idempotency_key": "3f0c9b52-4d1e-4b8a-9c57-0d6f2a1e8b90"
+}'
+```
+
+**Response schema (Status: 201):**
+
+* `id`: required, string
+* `name`: required, string
+* `description`: required, string
+* `version`: required, string
+* `created_at`: required, string, format: date-time
+* `updated_at`: required, string, format: date-time
+
+## Get an automation tag in a repository
+
+```
+GET /agents/repos/{owner}/{repo}/automation-tags/{tag_id}
+```
+
+Note
+
+This endpoint is in public preview and is subject to change.
+
+Returns one active automation tag the authenticated caller can see in a repository.
+Missing, deleted, hidden, out-of-scope, and feature-disabled tags all return 404,
+so the response does not reveal whether a hidden tag exists.
+Fine-grained access tokens for "Get an automation tag in a repository"
+This endpoint works with the following fine-grained token types:
+
+GitHub App user access tokens
+Fine-grained personal access tokens
+
+The fine-grained token must have the following permission set:
+
+"Agent tasks" repository permissions (read)
+
+GitHub App installation access tokens are not supported for this endpoint.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+- **`repo`** (string) (required)
+  The name of the repository. The name is not case sensitive.
+
+- **`tag_id`** (string) (required)
+  Stable opaque tag ID in the repository authoring scope, not a display name.
+
+### HTTP response status codes
+
+- **200** - Active tag retrieved.
+
+- **400** - The request contains invalid pagination parameters or a body that could not be decoded.
+
+- **401** - Authentication required.
+
+- **403** - The caller cannot perform this operation in the repository.
+
+- **404** - The resource is missing, deleted, outside this scope, inaccessible, or feature-disabled. Public endpoint and rollout gates return no response body. Other cases return the documented JSON error.
+
+- **408** - The read request timed out.
+
+- **422** - A request parameter or field is invalid.
+
+- **429** - The read request was rate limited.
+
+- **503** - Automation tag storage or policy is unavailable.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X GET \
+  https://api.github.com/agents/repos/OWNER/REPO/automation-tags/TAG_ID
+```
+
+**Response schema (Status: 200):**
+
+Same response schema as [Create an automation tag in a repository](#create-an-automation-tag-in-a-repository).
+
+## Update an automation tag in a repository
+
+```
+PATCH /agents/repos/{owner}/{repo}/automation-tags/{tag_id}
+```
+
+Note
+
+This endpoint is in public preview and is subject to change.
+
+Updates display fields without changing the stable ID or authoring scope. Supply
+the catalog version returned by a tag read as expected_tag_version in the JSON
+body.
+Fine-grained access tokens for "Update an automation tag in a repository"
+This endpoint works with the following fine-grained token types:
+
+GitHub App user access tokens
+Fine-grained personal access tokens
+
+The fine-grained token must have the following permission set:
+
+"Agent tasks" repository permissions (write)
+
+GitHub App installation access tokens are not supported for this endpoint.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+- **`repo`** (string) (required)
+  The name of the repository. The name is not case sensitive.
+
+- **`tag_id`** (string) (required)
+  Stable opaque tag ID in the repository authoring scope, not a display name.
+
+#### Body parameters
+
+- **`name`** (string)
+  Replacement display name.
+
+- **`description`** (string)
+  Replacement description. An empty string clears the description.
+
+- **`expected_tag_version`** (string) (required)
+  The version from the caller's tag read, copied unchanged. Missing versions return 422; empty or stale versions return 409 without a write.
+
+### HTTP response status codes
+
+- **200** - Tag updated.
+
+- **400** - The request body could not be decoded. Field values that fail validation return 422.
+
+- **401** - Authentication required.
+
+- **403** - The caller cannot perform this operation in the repository.
+
+- **404** - The resource is missing, deleted, outside this scope, inaccessible, feature-disabled, or being deleted when called through the public API. Public endpoint and rollout gates return no response body. Other cases return the documented JSON error.
+
+- **408** - The update may have committed; read the tag before deciding whether to retry.
+
+- **409** - No write was made. The code automation_tag_version_conflict means the expected version is empty or stale; read the tag before retrying. The code automation_tag_deletion_pending means the tag is being deleted and can't be updated; public requests mask this state as 404. The tag creator or the caller who started the deletion can retry DELETE to finish it.
+
+- **422** - A request parameter or field is invalid.
+
+- **429** - The request was rate limited; read the tag before deciding whether to retry.
+
+- **500** - An unexpected failure occurred. The update may have committed; read the tag before deciding whether to retry.
+
+- **503** - Automation tagging is temporarily unavailable.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X PATCH \
+  https://api.github.com/agents/repos/OWNER/REPO/automation-tags/TAG_ID \
+  -d '{
+  "name": "Repository maintenance",
+  "expected_tag_version": "catalog-version-1"
+}'
+```
+
+**Response schema (Status: 200):**
+
+Same response schema as [Create an automation tag in a repository](#create-an-automation-tag-in-a-repository).
+
+## Delete an automation tag in a repository
+
+```
+DELETE /agents/repos/{owner}/{repo}/automation-tags/{tag_id}
+```
+
+Note
+
+This endpoint is in public preview and is subject to change.
+
+Deletes an automation tag after removing its stored memberships and associated
+data. Automations and their history are preserved. Associated data may remain
+recoverable for a limited period according to the configured retention policy.
+Supply the catalog version returned by a tag read as the expected_tag_version
+query parameter.
+A 503 response can mean cleanup is incomplete; it does not confirm deletion.
+The initiating caller or tag creator can retry with the original request
+version or the current version returned by a tag read. A completed deletion
+can also be retried by these callers, subject to authorization.
+Success is reported only after membership and associated data cleanup.
+Fine-grained access tokens for "Delete an automation tag in a repository"
+This endpoint works with the following fine-grained token types:
+
+GitHub App user access tokens
+Fine-grained personal access tokens
+
+The fine-grained token must have the following permission set:
+
+"Agent tasks" repository permissions (write)
+
+GitHub App installation access tokens are not supported for this endpoint.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+- **`repo`** (string) (required)
+  The name of the repository. The name is not case sensitive.
+
+- **`tag_id`** (string) (required)
+  Stable opaque tag ID in the repository authoring scope, not a display name.
+
+- **`expected_tag_version`** (string) (required)
+  The version from the caller's tag read, copied unchanged. Empty or stale versions return 409 without a write.
+
+### HTTP response status codes
+
+- **204** - Group deletion and cleanup of memberships and associated data completed. Automations and their history are preserved.
+
+- **400** - The request parameters could not be decoded.
+
+- **401** - Authentication required.
+
+- **403** - The caller cannot perform this operation in the repository.
+
+- **404** - The resource is missing, outside this scope, inaccessible, or feature-disabled. Public endpoint and rollout gates return no response body. Other cases return the documented JSON error.
+
+- **408** - Deletion may have started or completed. The initiating caller or tag creator can retry with the original request version.
+
+- **409** - No write was made by this request. The code automation_tag_version_conflict means the expected version is empty or stale. Read the tag before retrying.
+
+- **422** - A request parameter or field is invalid.
+
+- **429** - The request was rate limited. Read the tag before retrying with the original request version.
+
+- **500** - An unexpected failure occurred. Deletion may have started or completed. The initiating caller or tag creator can retry with the original request version.
+
+- **503** - Automation tagging is temporarily unavailable, or deletion cleanup is incomplete. The initiating caller or tag creator can retry with the original request version.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X DELETE \
+  "https://api.github.com/agents/repos/OWNER/REPO/automation-tags/TAG_ID?expected_tag_version=EXPECTED_TAG_VERSION"
+```
+
+**Response schema (Status: 204):**
+
 ## List automations for a repository
 
 ```
@@ -332,6 +823,13 @@ The fine-grained token must have the following permission set:
   Filter automations by type. personal returns automations owned by their creator, shared returns automations owned by the repository. Omit to return both.
   Can be one of: `personal`, `shared`
 
+- **`tag_id`** (string)
+  Filter automations by one active tag ID. Tag membership fields are included. Authorization and tag filtering precede totals and pagination. Omit to include both tagged and untagged automations. Names and special Untagged values are not supported.
+
+- **`is_tag_membership_included`** (boolean)
+  Opt into tag membership fields: tag_ids, unavailable_tag_ids and tag_membership_version. Unavailable tag storage or policy returns an error, not an empty membership. Omit to preserve the legacy response.
+  Default: `false`
+
 ### HTTP response status codes
 
 - **200** - Automations retrieved successfully
@@ -340,7 +838,17 @@ The fine-grained token must have the following permission set:
 
 - **401** - Authentication required
 
+- **403** - The caller is not permitted to use this endpoint.
+
 - **404** - Resource not found
+
+- **408** - The request timed out.
+
+- **422** - Query parameters failed validation. Binding errors return the "Validation Failed" response.
+
+- **429** - The request was rate limited.
+
+- **503** - Automation tagging is temporarily unavailable.
 
 ### Code examples
 
@@ -359,6 +867,9 @@ curl -L \
 * `automations`: required, array of objects:
   * `tools`: array of string
   * `id`: required, string
+  * `tag_ids`: array of string
+  * `unavailable_tag_ids`: array of string
+  * `tag_membership_version`: string
   * `name`: required, string
   * `enabled`: boolean
   * `type`: string, enum: `personal`, `shared`, read-only
@@ -1000,6 +1511,9 @@ curl -L \
 **Response schema (Status: 201):**
 
 * `id`: required, string
+* `tag_ids`: array of string
+* `unavailable_tag_ids`: array of string
+* `tag_membership_version`: string
 * `name`: required, string
 * `enabled`: boolean
 * `type`: string, enum: `personal`, `shared`, read-only
@@ -1412,6 +1926,10 @@ The fine-grained token must have the following permission set:
 - **`automation_id`** (string) (required)
   The unique identifier of the automation.
 
+- **`is_tag_membership_included`** (boolean)
+  Opt into tag membership fields: tag_ids, unavailable_tag_ids and tag_membership_version. Unavailable tag storage or policy returns an error, not an empty membership. Omit to preserve the legacy response.
+  Default: `false`
+
 ### HTTP response status codes
 
 - **200** - Automation retrieved successfully
@@ -1420,7 +1938,17 @@ The fine-grained token must have the following permission set:
 
 - **401** - Authentication required
 
+- **403** - The caller is not permitted to use this endpoint.
+
 - **404** - Resource not found
+
+- **408** - The request timed out.
+
+- **422** - Query parameters failed validation. Binding errors return the "Validation Failed" response.
+
+- **429** - The request was rate limited.
+
+- **503** - Automation tagging is temporarily unavailable.
 
 ### Code examples
 
@@ -2503,6 +3031,207 @@ curl -L \
   * `updated_at`: required, string, format: date-time
   * `created_by`: required, object:
     * `id`: integer, format: int64
+
+## Attach an automation tag
+
+```
+PUT /agents/repos/{owner}/{repo}/automations/{automation_id}/tags/{tag_id}
+```
+
+Note
+
+This endpoint is in public preview and is subject to change.
+
+Adds an automation to an automation tag. Supply the automation's membership
+version as expected_tag_membership_version in the JSON body. This is not the
+tag's catalog version.
+The tag must be active and visible to the authenticated caller in this
+repository. Repeating the request for a tag the automation already references,
+with the current version, makes no change. If that tag has been deleted, the
+request returns 404 and the stored reference remains.
+Attach does not add a tag to an automation that already references a different
+tag, including a deleted one. That request returns 409 without a write; detach
+the existing reference first. Attach does not remove existing references.
+The automation must have the same ownership scope as every active automation in
+the tag. Shared automations may have different creators; Personal automations
+must belong to the same user. A tag cannot mix Shared and Personal automations.
+An incompatible request returns 409 with code automation_tag_scope_mismatch
+without revealing the tag's other automations. A new, unbound tag accepts either
+scope; its first attachment binds the ownership scope. Removing every automation
+does not reset that binding. A tag that already mixes scopes remains readable
+and its automations can be detached, but it cannot accept new automations until
+its members are compatible.
+Fine-grained access tokens for "Attach an automation tag"
+This endpoint works with the following fine-grained token types:
+
+GitHub App user access tokens
+Fine-grained personal access tokens
+
+The fine-grained token must have the following permission set:
+
+"Agent tasks" repository permissions (write)
+
+GitHub App installation access tokens are not supported for this endpoint.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+- **`repo`** (string) (required)
+  The name of the repository. The name is not case sensitive.
+
+- **`automation_id`** (string) (required)
+  The unique identifier of the automation.
+
+- **`tag_id`** (string) (required)
+  Stable opaque tag ID in the repository authoring scope, not a display name.
+
+#### Body parameters
+
+- **`expected_tag_membership_version`** (string) (required)
+  The tag_membership_version from the caller's automation read, or version from its membership read, copied unchanged. Empty or stale versions return 409 without a write.
+
+### HTTP response status codes
+
+- **200** - Active and unavailable stored references after attachment.
+
+- **400** - The request body could not be decoded. A missing or mismatched version returns 422.
+
+- **401** - Authentication required.
+
+- **403** - The caller cannot perform this operation in the repository.
+
+- **404** - The resource is missing, deleted, outside this scope, inaccessible, or feature-disabled.
+
+- **408** - The attachment may have committed; read the current membership before retrying with its current version.
+
+- **409** - No write was made. The code automation_tag_version_conflict means the expected membership version is empty or stale, or the tag is being deleted. The code automation_tag_already_assigned means the automation already references a different tag, including a deleted one; detach that reference first. The code automation_tag_scope_mismatch means the automation's ownership scope doesn't match the tag's active automations. The code automation_tag_scope_unresolved means the tag's storage scope cannot be established; delete and recreate the tag to recover.
+
+- **422** - A request parameter or field is invalid.
+
+- **429** - The request was rate limited; read the current membership before retrying with its current version.
+
+- **500** - An unexpected failure occurred. The attachment may have committed; a retry with the same version returns 409 if it did.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X PUT \
+  https://api.github.com/agents/repos/OWNER/REPO/automations/AUTOMATION_ID/tags/TAG_ID \
+  -d '{
+  "expected_tag_membership_version": "0"
+}'
+```
+
+**Response schema (Status: 200):**
+
+* `automation_id`: required, string
+* `tag_ids`: required, array of string
+* `unavailable_tag_ids`: required, array of string
+* `version`: required, string
+
+## Detach an automation tag
+
+```
+DELETE /agents/repos/{owner}/{repo}/automations/{automation_id}/tags/{tag_id}
+```
+
+Note
+
+This endpoint is in public preview and is subject to change.
+
+Removes an automation from an automation tag. Supply the automation's
+membership version as the expected_tag_membership_version query parameter.
+This is not the tag's catalog version.
+Detaching a tag the automation does not reference, with the current version,
+makes no change. A reference to a deleted tag can also be removed. The
+automation is never deleted, and an automation without a tag remains valid.
+Fine-grained access tokens for "Detach an automation tag"
+This endpoint works with the following fine-grained token types:
+
+GitHub App user access tokens
+Fine-grained personal access tokens
+
+The fine-grained token must have the following permission set:
+
+"Agent tasks" repository permissions (write)
+
+GitHub App installation access tokens are not supported for this endpoint.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+- **`repo`** (string) (required)
+  The name of the repository. The name is not case sensitive.
+
+- **`automation_id`** (string) (required)
+  The unique identifier of the automation.
+
+- **`tag_id`** (string) (required)
+  Stable opaque tag ID in the repository authoring scope, not a display name.
+
+- **`expected_tag_membership_version`** (string) (required)
+  The tag_membership_version from the caller's automation read, or version from its membership read, copied unchanged. Empty or stale versions return 409 without a write.
+
+### HTTP response status codes
+
+- **200** - Active and unavailable stored references after detachment.
+
+- **400** - The request parameters could not be decoded.
+
+- **401** - Authentication required.
+
+- **403** - The caller cannot perform this operation in the repository.
+
+- **404** - The automation is missing, deleted, outside this scope, inaccessible, or feature-disabled.
+
+- **408** - The detachment may have committed; read the current membership before retrying with its current version.
+
+- **409** - No write was made. The code automation_tag_version_conflict means the expected membership version is empty or stale.
+
+- **422** - A request parameter or field is invalid.
+
+- **429** - The request was rate limited; read the current membership before retrying with its current version.
+
+- **500** - An unexpected failure occurred. The detachment may have committed; a retry with the same version returns 409 if it did.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X DELETE \
+  "https://api.github.com/agents/repos/OWNER/REPO/automations/AUTOMATION_ID/tags/TAG_ID?expected_tag_membership_version=EXPECTED_TAG_MEMBERSHIP_VERSION"
+```
+
+**Response schema (Status: 200):**
+
+Same response schema as [Attach an automation tag](#attach-an-automation-tag).
 
 ## List tasks for an automation in a repository
 

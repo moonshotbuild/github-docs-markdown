@@ -786,7 +786,8 @@ PATCH /repos/{owner}/{repo}/security-advisories/{ghsa_id}
 
 Update a repository security advisory using its GitHub Security Advisory (GHSA) identifier.
 In order to update any security advisory, the authenticated user must be a security manager or administrator of that repository,
-or a collaborator on the repository security advisory.
+or a collaborator on the repository security advisory. Users with a custom repository role that includes permission to create, edit, and manage security advisories can also update it.
+To change the state, the authenticated user must be a security manager or administrator of that repository, or have a custom repository role with the relevant permissions. To accept, close, or reopen, the role must include permission to accept private vulnerability reports and close or reopen security advisories. To publish, the role must include permission to publish security advisories. Both paths also require permission to view or manage security advisories (Read or Write). Users with these custom-role permissions but without permission to create, edit, and manage security advisories can update the state field and no other fields.
 OAuth app tokens and personal access tokens (classic) need the repo or repository_advisories:write scope to use this endpoint.
 
 ### Parameters
@@ -1235,7 +1236,7 @@ POST /repos/{owner}/{repo}/security-advisories/{ghsa_id}/cve
 
 If you want a CVE identification number for the security vulnerability in your project, and don't already have one, you can request a CVE identification number from GitHub. For more information see "Requesting a CVE identification number."
 You may request a CVE for public repositories, but cannot do so for private repositories.
-In order to request a CVE for a repository security advisory, the authenticated user must be a security manager or administrator of that repository.
+In order to request a CVE for a repository security advisory, the authenticated user must be a security manager or administrator of that repository, or have a custom repository role that includes permission to publish security advisories together with permission to view or manage security advisories.
 OAuth app tokens and personal access tokens (classic) need the repo or repository_advisories:write scope to use this endpoint.
 
 ### Parameters
@@ -1292,6 +1293,7 @@ POST /repos/{owner}/{repo}/security-advisories/{ghsa_id}/forks
 
 Create a temporary private fork to collaborate on fixing a security vulnerability in a repository.
 Repository administrators, organization owners, and security managers can create a temporary private fork. The original reporter of a privately reported vulnerability can also create one while they remain a collaborator on the security advisory.
+Users with a custom repository role that includes permission to create, edit, and manage security advisories can also create a temporary private fork. If they aren't already a collaborator on the security advisory, they are added as one so they can access the fork.
 Note
 
 Forking a repository happens asynchronously. You may have to wait up to 5 minutes before you can access the fork.

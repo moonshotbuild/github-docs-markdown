@@ -837,6 +837,7 @@ curl -L \
     * `total`: required, integer
     * `completed`: required, integer
     * `percent_completed`: required, integer
+  * `parent_issue_url`: string or null, format: uri
   * `issue_dependencies_summary`: `Issue Dependencies Summary`:
     * `blocked_by`: required, integer
     * `blocking`: required, integer
@@ -1179,6 +1180,7 @@ curl -L \
     * `total`: required, integer
     * `completed`: required, integer
     * `percent_completed`: required, integer
+  * `parent_issue_url`: string or null, format: uri
   * `issue_dependencies_summary`: `Issue Dependencies Summary`:
     * `blocked_by`: required, integer
     * `blocking`: required, integer

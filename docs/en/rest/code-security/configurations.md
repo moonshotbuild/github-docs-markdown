@@ -634,7 +634,8 @@ OAuth app tokens and personal access tokens (classic) need the admin:enterprise 
 
 - **404** - Resource not found
 
-- **409** - Conflict because security configuration work is already in progress.
+- **409** - Conflict because security configuration work is already in progress, or an organization
+in the enterprise has reached the maximum of 25 enablement events in progress per organization.
 
 - **422** - Validation failed because the configuration is invalid.
 
@@ -752,7 +753,9 @@ OAuth app tokens and personal access tokens (classic) need the admin:enterprise 
 
 - **404** - Resource not found
 
-- **409** - Conflict because security configuration work is already in progress.
+- **409** - Conflict because security configuration work is already in progress, or an
+organization in the enterprise has reached the maximum of 25 enablement events
+in progress per organization.
 
 - **422** - Validation failed because the request does not match the request schema.
 
@@ -1616,7 +1619,8 @@ OAuth app tokens and personal access tokens (classic) need the write:org scope t
 
 - **404** - Resource not found
 
-- **409** - Conflict because security configuration work is already in progress.
+- **409** - Conflict because security configuration work is already in progress, or the organization
+has reached the maximum of 25 enablement events in progress per organization.
 
 - **422** - Validation failed because of invalid enforcement values, unavailable security products, an attempt to change enterprise-enforced enforcement, or an invalid configuration.
 
@@ -1743,7 +1747,9 @@ OAuth app tokens and classic PATs require the write:org scope. Directly applying
 
 - **409** - Conflict because security configuration work is already in progress for the
 organization, security configuration changes are blocked for the organization,
-or another organization in the same enterprise is applying security configurations.
+another organization in the same enterprise is applying security configurations,
+or the organization has reached the maximum of 25 enablement events in progress
+per organization.
 
 - **422** - Validation failed because the body does not match the request schema, scope
 is selected but selected_repository_ids is missing or empty, or a non-empty

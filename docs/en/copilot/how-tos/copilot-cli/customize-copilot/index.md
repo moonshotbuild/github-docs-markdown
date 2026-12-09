@@ -31,7 +31,7 @@ Learn how to customize Copilot CLI to maximize its usefulness when working on a 
 
 * [Changing settings with the <code>/settings</code> command](/en/copilot/how-tos/copilot-cli/customize-copilot/change-settings)
 
-  View and change your personal settings for GitHub Copilot CLI with the /settings slash command.
+  Customize the interface and behavior of GitHub Copilot CLI to suit your workflow and repositories.
 
 * [Using hooks with GitHub Copilot CLI](/en/copilot/how-tos/copilot-cli/customize-copilot/use-hooks)
 

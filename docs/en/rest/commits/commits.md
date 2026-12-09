@@ -583,7 +583,7 @@ This endpoint supports the following custom media types. For more information, s
 
 application/vnd.github.diff: Returns the diff of the commit. Larger diffs may time out and return a 5xx status code.
 application/vnd.github.patch: Returns the patch of the commit. Diffs with binary data will have no patch property. Larger diffs may time out and return a 5xx status code.
-application/vnd.github.sha: Returns the commit's SHA-1 hash. You can use this endpoint to check if a remote reference's SHA-1 hash is the same as your local reference's SHA-1 hash by providing the local SHA-1 reference as the ETag.
+application/vnd.github.sha: Returns the commit's object ID. You can use this endpoint to check if a remote reference's object ID is the same as your local reference's object ID by providing the local object ID as the ETag.
 
 Signature verification object
 The response will include a verification object that describes the result of verifying the commit's signature. The following fields are included in the verification object:

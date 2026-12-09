@@ -495,7 +495,7 @@ Build security and code quality into your GitHub workflow with integrated toolin
 
 * [Enabling extended metadata checks for your repository](/en/code-security/how-tos/secure-your-secrets/customize-leak-detection/enable-metadata-checks)
 
-  Learn how to enable extended metadata checks for detected secrets so alerts detected by secret scanning include additional information that help you assess and remediate leaks faster.
+  Learn how to enable extended metadata checks for detected secrets so alerts detected by secret scanning include additional information that helps you assess and remediate leaks faster.
 
 * [Enabling push protection for your repository](/en/code-security/how-tos/secure-your-secrets/prevent-future-leaks/enable-push-protection)
 
@@ -928,6 +928,10 @@ Build security and code quality into your GitHub workflow with integrated toolin
 * [Viewing code coverage on pull requests](/en/code-security/how-tos/maintain-quality-code/view-coverage-on-prs)
 
   Review the coverage summary posted on your pull requests to identify files with low or declining code coverage.
+
+* [Viewing code coverage for your repository](/en/code-security/how-tos/maintain-quality-code/view-repository-coverage)
+
+  Track whether code coverage on your default branch is improving or regressing over time.
 
 * [Fixing code quality findings in your repository backlog](/en/code-security/how-tos/maintain-quality-code/fix-backlog-findings)
 

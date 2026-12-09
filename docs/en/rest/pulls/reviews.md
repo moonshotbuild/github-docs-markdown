@@ -515,10 +515,14 @@ curl -L \
 
 Array of `Legacy Review Comment`:
   * `is_copilot_code_review`: boolean
+  * `copilot_code_review_severity`: string or null, enum: `low`, `medium`, `high`, `null`
   * `copilot_code_review_sources`: array of objects:
-    * `kind`: required, string, enum: `SKILL`, `MCP`, `CUSTOM_INSTRUCTIONS`
+    * `kind`: required, string, enum: `SKILL`, `MCP`, `CUSTOM_INSTRUCTIONS`, `CUSTOM_AGENT`
     * `name`: required, string
     * `path`: string
+    * `contributor_id`: string
+    * `scope`: string, enum: `REPOSITORY`, `ORGANIZATION`, `ENTERPRISE`, `PLUGIN`
+    * `plugin_name`: string
   * `url`: required, string, format: uri
   * `pull_request_review_id`: required, integer or null, format: int64
   * `id`: required, integer, format: int64

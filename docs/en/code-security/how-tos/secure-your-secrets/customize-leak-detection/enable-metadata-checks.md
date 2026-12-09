@@ -1,7 +1,7 @@
 ---
 source_path: "/en/code-security/how-tos/secure-your-secrets/customize-leak-detection/enable-metadata-checks"
 title: "Enabling extended metadata checks for your repository"
-intro: "Learn how to enable extended metadata checks for detected secrets so alerts detected by secret scanning include additional information that help you assess and remediate leaks faster."
+intro: "Learn how to enable extended metadata checks for detected secrets so alerts detected by secret scanning include additional information that helps you assess and remediate leaks faster."
 product: "Security and code quality"
 document_type: "article"
 breadcrumbs:
@@ -19,7 +19,7 @@ breadcrumbs:
 
 # Enabling extended metadata checks for your repository
 
-Learn how to enable extended metadata checks for detected secrets so alerts detected by secret scanning include additional information that help you assess and remediate leaks faster.
+Learn how to enable extended metadata checks for detected secrets so alerts detected by secret scanning include additional information that helps you assess and remediate leaks faster.
 
 > [!NOTE] Extended metadata checks for tokens is in public preview and subject to change.
 

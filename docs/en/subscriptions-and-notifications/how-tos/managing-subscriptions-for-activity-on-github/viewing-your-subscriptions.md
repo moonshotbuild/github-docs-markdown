@@ -19,7 +19,9 @@ breadcrumbs:
 
 To understand where your notifications are coming from and your notifications volume, we recommend reviewing your subscriptions and watched repositories regularly.
 
-You receive notifications for your subscriptions of ongoing activity on GitHub. There are many reasons you can be subscribed to a conversation. For more information, see [About notifications](/en/subscriptions-and-notifications/concepts/about-notifications#notifications-and-subscriptions).
+You receive notifications because you manually subscribed to a conversation, participated in it, were @mentioned, or watch its repository. The subscriptions page lists only manual thread subscriptions, not every conversation you receive notifications for.
+
+For more information, see [About notifications](/en/subscriptions-and-notifications/concepts/about-notifications#notifications-and-subscriptions).
 
 We recommend auditing and unsubscribing from your subscriptions as a part of a healthy notifications workflow. For more information about your options for unsubscribing, see [Managing your subscriptions](/en/subscriptions-and-notifications/how-tos/managing-subscriptions-for-activity-on-github/managing-your-subscriptions).
 
@@ -32,9 +34,11 @@ To see an overview of your repository subscriptions, see [Reviewing repositories
 > [!TIP]
 > You can select the types of event to be notified of by using the **Custom** option of the **Watch/Unwatch** dropdown list in your [watching page](https://github.com/watching) or on any repository page on GitHub. For more information, see [Configuring notifications](/en/subscriptions-and-notifications/get-started/configuring-notifications#configuring-your-watch-settings-for-an-individual-repository).
 
-Many people forget about repositories that they've chosen to watch in the past. From the "Watched repositories" page you can quickly unwatch repositories. For more information on ways to unsubscribe, see [Unwatch recommendations](https://github.blog/changelog/2020-11-10-unwatch-recommendations/) on the GitHub Blog and [Managing your subscriptions](/en/subscriptions-and-notifications/how-tos/managing-subscriptions-for-activity-on-github/managing-your-subscriptions). You can also create a triage workflow to help with the notifications you receive. For guidance on triage workflows, see [Customizing a workflow for triaging your notifications](/en/subscriptions-and-notifications/tutorials/customizing-a-workflow-for-triaging-your-notifications).
+Many people forget about repositories that they've chosen to watch in the past. From the "Watched repositories" page you can quickly unwatch repositories. For more information on ways to unsubscribe, see [Unwatch recommendations](https://blog.github.com/changelog/2020-11-10-unwatch-recommendations/) on the GitHub Blog and [Managing your subscriptions](/en/subscriptions-and-notifications/how-tos/managing-subscriptions-for-activity-on-github/managing-your-subscriptions). You can also create a triage workflow to help with the notifications you receive. For guidance on triage workflows, see [Customizing a workflow for triaging your notifications](/en/subscriptions-and-notifications/tutorials/customizing-a-workflow-for-triaging-your-notifications).
 
-## Reviewing all of your subscriptions
+## Reviewing your manual subscriptions
+
+Use the subscriptions page to review threads you explicitly subscribed to. To review notifications from participation, mentions, and other activity, use your notifications inbox.
 
 1. In the upper-right corner of any page, click <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-inbox" aria-label="You have (no) unread notifications" role="img"><path d="M2.8 2.06A1.75 1.75 0 0 1 4.41 1h7.18c.7 0 1.333.417 1.61 1.06l2.74 6.395c.04.093.06.194.06.295v4.5A1.75 1.75 0 0 1 14.25 15H1.75A1.75 1.75 0 0 1 0 13.25v-4.5c0-.101.02-.202.06-.295Zm1.61.44a.25.25 0 0 0-.23.152L1.887 8H4.75a.75.75 0 0 1 .6.3L6.625 10h2.75l1.275-1.7a.75.75 0 0 1 .6-.3h2.863L11.82 2.652a.25.25 0 0 0-.23-.152Zm10.09 7h-2.875l-1.275 1.7a.75.75 0 0 1-.6.3h-3.5a.75.75 0 0 1-.6-.3L4.375 9.5H1.5v3.75c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25Z"></path></svg>. If the icon is not displayed, go directly to the [notifications page](https://github.com/notifications).
 
@@ -50,7 +54,7 @@ Many people forget about repositories that they've chosen to watch in the past. 
 > [!TIP]
 >
 > * To review subscriptions you may have forgotten about, sort by "least recently subscribed."
-> * To review a list of repositories that you can still receive notifications for, see the repository list in the "filter by repository" drop-down menu.
+> * To find manual subscriptions in a specific repository, use the "filter by repository" drop-down menu.
 
 ## Reviewing repositories that you're watching
 

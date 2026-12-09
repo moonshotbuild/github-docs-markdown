@@ -195,7 +195,7 @@ organization admin or billing manager.
   The budget amount in whole dollars. For license-based products, this represents the number of licenses.
 
 - **`prevent_further_usage`** (boolean)
-  Whether to prevent additional spending once the budget is exceeded. For user and multi_user_customer scopes, this must be true.
+  Whether to prevent additional spending once the budget is exceeded. Set to false for an alerting-only budget, including user-level scopes.
 
 - **`budget_alerting`** (object)
   - **`will_alert`** (boolean)
@@ -287,6 +287,8 @@ curl -L \
   * `id`: string
   * `budget_scope`: string, enum: `enterprise`, `organization`, `repository`, `cost_center`, `multi_user_customer`, `multi_user_cost_center`, `user`
   * `budget_entity_name`: string
+  * `user`: string
+  * `consumed_amount`: number
   * `budget_amount`: integer, minimum: 0
   * `prevent_further_usage`: boolean
   * `budget_product_sku`: string
@@ -393,7 +395,7 @@ Updates an existing budget for an organization. The authenticated user must be a
   The budget amount in whole dollars. For license-based products, this represents the number of licenses.
 
 - **`prevent_further_usage`** (boolean)
-  Whether to prevent additional spending once the budget is exceeded. For budgets with user or multi_user_customer scope, this must remain true.
+  Whether to prevent additional spending once the budget is exceeded. Set to false for an alerting-only budget, including user-level scopes.
 
 - **`budget_alerting`** (object)
   - **`will_alert`** (boolean)
@@ -444,23 +446,7 @@ curl -L \
 
 **Response schema (Status: 200):**
 
-* `message`: required, string
-* `budget`: required, object:
-  * `id`: string
-  * `budget_scope`: string, enum: `enterprise`, `organization`, `repository`, `cost_center`, `multi_user_customer`, `multi_user_cost_center`, `user`
-  * `budget_entity_name`: string
-  * `user`: string
-  * `consumed_amount`: number
-  * `budget_amount`: integer, minimum: 0
-  * `prevent_further_usage`: boolean
-  * `budget_product_sku`: string
-  * `budget_type`: one of:
-    * **string, enum: `ProductPricing`**
-    * **string, enum: `SkuPricing`**
-  * `budget_alerting`: object:
-    * `will_alert`: boolean
-    * `alert_recipients`: array of string
-  * `expires_at`: string, format: date
+Same response schema as [Create a budget for an organization](#create-a-budget-for-an-organization).
 
 ## Delete a budget for an organization
 

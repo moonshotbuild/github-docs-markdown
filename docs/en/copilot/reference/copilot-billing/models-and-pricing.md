@@ -48,6 +48,8 @@ All prices are **per 1 million tokens**.
 
 GPT-5.6 Sol, GPT-5.6 Luna, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6.2 Astra, and GPT-6.2 Sol include a cache write cost in addition to cached input. Earlier OpenAI models have no cache write cost.
 
+<div class="table-nowrap-first-column" role="region" aria-label="OpenAI model pricing" tabindex="0">
+
 | Model         | Release status | Category    | Tier         | Threshold (input tokens) |  Input | Cached input |    Cache write | Output |
 | ------------- | -------------- | ----------- | ------------ | ------------------------ | -----: | -----------: | -------------: | -----: |
 |               |                |             |              |                          |        |              |                |        |
@@ -92,67 +94,81 @@ GPT-5.6 Sol, GPT-5.6 Luna, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-
 | GPT-6.2 Sol   | GA             | Powerful    | Long context | > 272K                   |  $4.00 |        $0.20 |          $5.00 | $15.00 |
 |               |                |             |              |                          |        |              |                |        |
 
+</div>
+
 ### Anthropic
 
 > [!NOTE] Models with a **Long context** tier, offer extended capabilities and longer context windows. See [Supported AI models in GitHub Copilot](/en/copilot/reference/ai-models/supported-models#models-with-extended-capabilities)
 
 Anthropic models include a cache write cost in addition to cached input.
 
-| Model                                 | Release status | Category    | Tier         | Threshold (input tokens) |  Input | Cached input | Cache write | Output |
-| ------------------------------------- | -------------- | ----------- | ------------ | ------------------------ | -----: | -----------: | ----------: | -----: |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Haiku 4.5                      | GA             | Versatile   | Default      | Not applicable           |  $1.00 |        $0.10 |       $1.25 |  $5.00 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Haiku 5.5                      | GA             | Lightweight | Default      | ≤ 100K                   |  $0.10 |        $0.01 |      $0.125 |  $0.50 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Haiku 5.5                      | GA             | Lightweight | Long context | > 100K                   |  $0.50 |        $0.05 |      $0.625 |  $2.50 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Sonnet 4                       | GA             | Versatile   | Default      | Not applicable           |  $3.00 |        $0.30 |       $3.75 | $15.00 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Sonnet 4.6                     | GA             | Versatile   | Default      | Not applicable           |  $3.00 |        $0.30 |       $3.75 | $15.00 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Opus 4.8                       | GA             | Powerful    | Default      | Not applicable           |  $5.00 |        $0.50 |       $6.25 | $25.00 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Opus 5.5                       | GA             | Powerful    | Default      | Not applicable           |  $4.00 |        $0.20 |       $5.00 | $20.00 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Sonnet 5                       | GA             | Versatile   | Default      | Not applicable           |  $2.00 |        $0.20 |       $2.50 | $10.00 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Sonnet 5.5                     | GA             | Versatile   | Default      | Not applicable           |  $2.00 |        $0.10 |       $2.50 | $10.00 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Opus 4.8 (fast mode) (preview) | GA             | Powerful    | Default      | Not applicable           | $10.00 |        $1.00 |      $12.50 | $50.00 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Fable 5                        | GA             | Powerful    | Default      | Not applicable           | $10.00 |        $1.00 |      $12.50 | $50.00 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Fable 5.1                      | GA             | Powerful    | Default      | Not applicable           | $10.00 |        $0.25 |      $12.50 | $50.00 |
-|                                       |                |             |              |                          |        |              |             |        |
-| Claude Fable 5.2                      | GA             | Powerful    | Default      | Not applicable           |  $8.00 |        $0.20 |      $10.00 | $40.00 |
-|                                       |                |             |              |                          |        |              |             |        |
+<div class="table-nowrap-first-column" role="region" aria-label="Anthropic model pricing" tabindex="0">
+
+| Model             | Release status | Category    | Tier         | Threshold (input tokens) |  Input | Cached input | Cache write | Output |
+| ----------------- | -------------- | ----------- | ------------ | ------------------------ | -----: | -----------: | ----------: | -----: |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Haiku 4.5  | GA             | Versatile   | Default      | Not applicable           |  $1.00 |        $0.10 |       $1.25 |  $5.00 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Haiku 5.5  | GA             | Lightweight | Default      | ≤ 100K                   |  $0.10 |        $0.01 |      $0.125 |  $0.50 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Haiku 5.5  | GA             | Lightweight | Long context | > 100K                   |  $0.50 |        $0.05 |      $0.625 |  $2.50 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Sonnet 4   | GA             | Versatile   | Default      | Not applicable           |  $3.00 |        $0.30 |       $3.75 | $15.00 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Sonnet 4.6 | GA             | Versatile   | Default      | Not applicable           |  $3.00 |        $0.30 |       $3.75 | $15.00 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Opus 4.8   | GA             | Powerful    | Default      | Not applicable           |  $5.00 |        $0.50 |       $6.25 | $25.00 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Opus 5.5   | GA             | Powerful    | Default      | Not applicable           |  $4.00 |        $0.20 |       $5.00 | $20.00 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Sonnet 5   | GA             | Versatile   | Default      | Not applicable           |  $2.00 |        $0.20 |       $2.50 | $10.00 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Sonnet 5.5 | GA             | Versatile   | Default      | Not applicable           |  $2.00 |        $0.10 |       $2.50 | $10.00 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Fable 5    | GA             | Powerful    | Default      | Not applicable           | $10.00 |        $1.00 |      $12.50 | $50.00 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Fable 5.1  | GA             | Powerful    | Default      | Not applicable           | $10.00 |        $0.25 |      $12.50 | $50.00 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Fable 5.2  | GA             | Powerful    | Default      | Not applicable           |  $8.00 |        $0.20 |      $10.00 | $40.00 |
+|                   |                |             |              |                          |        |              |             |        |
+
+</div>
 
 ### Google
 
 > [!NOTE] Models with a **Long context** tier, offer extended capabilities and longer context windows. See [Supported AI models in GitHub Copilot](/en/copilot/reference/ai-models/supported-models#models-with-extended-capabilities)
 
-| Model                                   | Release status | Category  | Tier    | Threshold (input tokens) | Input | Cached input | Output |
-| --------------------------------------- | -------------- | --------- | ------- | ------------------------ | ----: | -----------: | -----: |
-|                                         |                |           |         |                          |       |              |        |
-| Gemini 3.8 Flash[^gemini-flash-promo]   | GA             | Versatile | Default | Not applicable           | $0.75 |       $0.075 |  $3.75 |
-|                                         |                |           |         |                          |       |              |        |
-| Gemini 4 Argon[^gemini-4-argon-promo]   | GA             | Powerful  | Default | Not applicable           | $2.00 |        $0.10 | $10.00 |
-|                                         |                |           |         |                          |       |              |        |
-| Gemini 4 Carbon[^gemini-4-carbon-promo] | GA             | Powerful  | Default | Not applicable           | $2.00 |        $0.10 | $10.00 |
-|                                         |                |           |         |                          |       |              |        |
-| Gemini 4 Hydrogen                       | GA             | Versatile | Default | Not applicable           | $1.50 |       $0.075 |  $7.50 |
-|                                         |                |           |         |                          |       |              |        |
-| Gemini 4 Neon                           | GA             | Versatile | Default | Not applicable           | $3.00 |        $0.15 | $15.00 |
-|                                         |                |           |         |                          |       |              |        |
+<div class="table-nowrap-first-column" role="region" aria-label="Google model pricing" tabindex="0">
+
+| Model                                 | Release status | Category  | Tier    | Threshold (input tokens) | Input | Cached input | Output |
+| ------------------------------------- | -------------- | --------- | ------- | ------------------------ | ----: | -----------: | -----: |
+|                                       |                |           |         |                          |       |              |        |
+| Gemini 3.8 Flash[^gemini-flash-promo] | GA             | Versatile | Default | Not applicable           | $0.75 |       $0.075 |  $3.75 |
+|                                       |                |           |         |                          |       |              |        |
+| Gemini 4 Argon                        | GA             | Powerful  | Default | Not applicable           | $4.00 |        $0.20 | $20.00 |
+|                                       |                |           |         |                          |       |              |        |
+| Gemini 4 Carbon                       | GA             | Powerful  | Default | Not applicable           | $4.00 |        $0.20 | $20.00 |
+|                                       |                |           |         |                          |       |              |        |
+| Gemini 4 Hydrogen                     | GA             | Versatile | Default | Not applicable           | $1.50 |       $0.075 |  $7.50 |
+|                                       |                |           |         |                          |       |              |        |
+| Gemini 4 Neon                         | GA             | Versatile | Default | Not applicable           | $3.00 |        $0.15 | $15.00 |
+|                                       |                |           |         |                          |       |              |        |
+
+</div>
 
 ### Fine-tuned (GitHub)
+
+<div class="table-nowrap-first-column" role="region" aria-label="Fine-tuned model pricing" tabindex="0">
 
 | Model | Release status | Category | Input | Cached input | Output |
 | ----- | -------------- | -------- | ----: | -----------: | -----: |
 |       |                |          |       |              |        |
 
+</div>
+
 ### Microsoft
+
+<div class="table-nowrap-first-column" role="region" aria-label="Microsoft model pricing" tabindex="0">
 
 | Model                                     | Release status | Category    | Input | Cached input | Output |
 | ----------------------------------------- | -------------- | ----------- | ----: | -----------: | -----: |
@@ -164,9 +180,13 @@ Anthropic models include a cache write cost in addition to cached input.
 | MAI Code 2 Flash[^mai-code-2-flash-promo] | GA             | Lightweight | $0.05 |       $0.005 |  $0.25 |
 |                                           |                |             |       |              |        |
 
+</div>
+
 ### xAI
 
 > [!NOTE] Models with a **Long context** tier, offer extended capabilities and longer context windows. See [Supported AI models in GitHub Copilot](/en/copilot/reference/ai-models/supported-models#models-with-extended-capabilities)
+
+<div class="table-nowrap-first-column" role="region" aria-label="xAI model pricing" tabindex="0">
 
 | Model    | Release status | Category  | Tier         | Threshold (input tokens) | Input | Cached input | Output |
 | -------- | -------------- | --------- | ------------ | ------------------------ | ----: | -----------: | -----: |
@@ -184,7 +204,11 @@ Anthropic models include a cache write cost in addition to cached input.
 | Grok 4.7 | GA             | Versatile | Long context | > 200K                   | $4.00 |        $1.00 | $12.00 |
 |          |                |           |              |                          |       |              |        |
 
+</div>
+
 ### Moonshot AI
+
+<div class="table-nowrap-first-column" role="region" aria-label="Moonshot AI model pricing" tabindex="0">
 
 | Model   | Release status | Category | Input | Cached input | Output |
 | ------- | -------------- | -------- | ----: | -----------: | -----: |
@@ -192,15 +216,21 @@ Anthropic models include a cache write cost in addition to cached input.
 | Kimi K3 | GA             | Powerful | $3.00 |        $0.30 | $15.00 |
 |         |                |          |       |              |        |
 
+</div>
+
 ### Image generation models
 
 Image generation models are billed separately from the model you use for your session. Text sent to the image generation model counts as text input, images sent to the model count as image input, and the generated image counts as image output. Image generation models produce images, not text, so they have no text output price. For more information, see [About image generation in GitHub Copilot](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/image-generation).
+
+<div class="table-nowrap-first-column" role="region" aria-label="Image generation model pricing" tabindex="0">
 
 | Model               | Release status | Text input | Cached text input | Image input | Cached image input | Image output |
 | ------------------- | -------------- | ---------: | ----------------: | ----------: | -----------------: | -----------: |
 |                     |                |            |                   |             |                    |              |
 | GPT Image 2.5 Flare | Public preview |      $5.00 |             $1.25 |       $8.00 |              $2.00 |       $30.00 |
 |                     |                |            |                   |             |                    |              |
+
+</div>
 
 ## Code completions
 
@@ -238,14 +268,6 @@ You can view your current GitHub Actions usage for Copilot code review in the fo
 Copilot Pro and Copilot Pro+ subscribers on **existing annual billing plans** using the **request-based billing** model have different model multipliers. See [Model multipliers for annual plans on request-based billing (legacy)](/en/copilot/reference/copilot-billing/request-based-billing-legacy/model-multipliers-for-annual-plans).
 
 [^gemini-flash-promo]: Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026.
-
-<!-- expires 2026-12-01 -->
-
-[^gemini-4-argon-promo]: Gemini 4 Argon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026.
-
-[^gemini-4-carbon-promo]: Gemini 4 Carbon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026. Starting December 1, 2026, pricing is $4.00 per 1M input tokens, $0.20 per 1M cached input tokens, and $20.00 per 1M output tokens.
-
-<!-- end expires 2026-12-01 -->
 
 <!-- expires 2027-05-17 -->
 

@@ -102,7 +102,7 @@ Copilot Chat can help you clarify the bigger picture before you start line-level
 
 Before you submit your review, your line comments are *pending* and only visible to you. You can edit pending comments anytime before you submit your review. To cancel a pending review, including all of its pending comments, click **Submit review**, then click **Discard review**.
 
-![Screenshot of the comment field for a review. The "Abandon review" button is outlined in dark orange.](/assets/images/help/pull_requests/abandon-review-button.png)
+![Screenshot of the comment field for a review. The "Discard review" button is outlined in dark orange.](/assets/images/help/pull_requests/abandon-review-button.png)
 
 </div>
 

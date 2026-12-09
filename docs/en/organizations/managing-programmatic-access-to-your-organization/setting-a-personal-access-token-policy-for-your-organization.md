@@ -40,7 +40,7 @@ Regardless of the chosen policy, Personal access tokens will have access to publ
 
 Organization owners can set maximum lifetime allowances for both fine-grained personal access tokens and personal access tokens (classic) to control access to organization resources.
 
-For fine-grained personal access tokens, the default the maximum lifetime policy for organizations is set to expire within 366 days. Personal access tokens (classic) do not have an expiration requirement.
+For fine-grained personal access tokens, the default maximum lifetime policy for organizations requires tokens to expire within 366 days. Personal access tokens (classic) do not have an expiration requirement.
 
 When you set a policy, tokens with non-compliant lifetimes will be blocked from accessing your organization if the token belongs to a member of your organization. Setting this policy does not revoke or disable these tokens. Users will learn that their existing token is non-compliant when API calls for your organization are rejected.
 

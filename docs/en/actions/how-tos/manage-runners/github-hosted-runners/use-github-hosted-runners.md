@@ -52,7 +52,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v7
         with:
-          node-version: '14'
+          node-version: '24'
       - run: npm help
 
   Run-PSScriptAnalyzer-on-Windows:

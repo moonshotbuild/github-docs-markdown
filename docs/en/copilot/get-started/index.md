@@ -53,6 +53,10 @@ Learn how to sign up for and use GitHub Copilot.
 
   Compare access and usage charges to decide whether and when to transition your enterprise to the new Copilot billing model.
 
+* [What changed with Copilot in the cloud](/en/copilot/get-started/whats-changing-with-copilot-in-the-cloud)
+
+  The October 28, 2026, update brought web and mobile conversations and delegated work under one Copilot in the cloud policy, changing how repository access and cloud sessions are governed.
+
 * [Best practices for using GitHub Copilot](/en/copilot/get-started/best-practices)
 
   Learn how to get the most out of Copilot.

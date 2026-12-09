@@ -301,6 +301,10 @@ You can use organizations to collaborate with a large number of people across ma
 
   If an organization no longer requires a previously authorized OAuth app, owners can remove the application's access to the organization's resources.
 
+* [Organization and enterprise account limits](/en/organizations/managing-organization-settings/organization-and-enterprise-account-limits)
+
+  Review safeguard limits for organizations and enterprise accounts so you can plan for growth and avoid blocked changes.
+
 * [Verifying or approving a domain for your organization](/en/organizations/managing-organization-settings/verifying-or-approving-a-domain-for-your-organization)
 
   You can verify your ownership of domains with GitHub to confirm your organization's identity.

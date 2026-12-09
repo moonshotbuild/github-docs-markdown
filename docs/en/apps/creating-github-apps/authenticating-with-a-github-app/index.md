@@ -53,7 +53,7 @@ Learn how to authenticate with GitHub Apps.
 
 * [Refreshing user access tokens](/en/apps/creating-github-apps/authenticating-with-a-github-app/refreshing-user-access-tokens)
 
-  To enforce regular token rotation and reduce the impact of a compromised token, you can configure your GitHub App to use user access tokens that expire.
+  To enforce regular token rotation and reduce the impact of a compromised token, you can refresh expiring user access tokens for your GitHub App.
 
 * [Making authenticated API requests with a GitHub App in a GitHub Actions workflow](/en/apps/creating-github-apps/authenticating-with-a-github-app/making-authenticated-api-requests-with-a-github-app-in-a-github-actions-workflow)
 

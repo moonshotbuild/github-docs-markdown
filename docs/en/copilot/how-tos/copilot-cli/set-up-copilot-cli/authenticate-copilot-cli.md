@@ -73,13 +73,13 @@ Offline mode does not enforce network isolation. For an air-gapped setup, your m
 
 By default, the CLI stores your OAuth token in your operating system's keychain under the service name `copilot-cli`:
 
-| Platform | Keychain                           |
-| -------- | ---------------------------------- |
-| macOS    | Keychain Access                    |
-| Windows  | Credential Manager                 |
-| Linux    | libsecret (GNOME Keyring, KWallet) |
+| Platform | Keychain                                |
+| -------- | --------------------------------------- |
+| macOS    | Keychain Access                         |
+| Windows  | Credential Manager                      |
+| Linux    | Secret Service (GNOME Keyring, KWallet) |
 
-If the system keychain is unavailable—for example, on a headless Linux server without `libsecret` installed—the CLI prompts you to store the token in a plaintext configuration file, by default at `~/.copilot/config.json`.
+If the system keychain is unavailable—for example, on a headless Linux server without an accessible Secret Service keyring—the CLI prompts you to store the token in a plaintext configuration file, by default at `~/.copilot/config.json`.
 
 When you run a command, Copilot CLI checks for credentials in the following order:
 

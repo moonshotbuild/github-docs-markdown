@@ -153,7 +153,7 @@ The GitHub CLI supports the following blob storage providers:
 
 #### Setting up an AWS S3 storage bucket
 
-In AWS, set up a S3 bucket. For more information, see [Creating a bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html) in the AWS documentation.
+In AWS, set up an S3 bucket. For more information, see [Creating a bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html) in the AWS documentation.
 
 You will also need an AWS access key and secret key with the following permissions:
 
@@ -641,7 +641,7 @@ The GitHub CLI supports the following blob storage providers:
 
 ### Setting up an AWS S3 storage bucket
 
-In AWS, set up a S3 bucket. For more information, see [Creating a bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html) in the AWS documentation.
+In AWS, set up an S3 bucket. For more information, see [Creating a bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html) in the AWS documentation.
 
 You will also need an AWS access key and secret key with the following permissions:
 

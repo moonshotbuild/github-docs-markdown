@@ -178,3 +178,8 @@ jobs:
 2. After the workflow completes, look for a comment from `github-code-quality[bot]` on the pull request. The comment includes:
    * The aggregate line coverage percentage for the pull request branch compared to the default branch.
    * A per-file breakdown showing which files gained or lost coverage.
+
+## Next steps
+
+* For full guidance on viewing and understanding coverage results on pull requests, see [Viewing code coverage on pull requests](/en/code-security/how-tos/maintain-quality-code/view-coverage-on-prs).
+* To view repository-wide coverage and trends, see [Viewing code coverage for your repository](/en/code-security/how-tos/maintain-quality-code/view-repository-coverage).

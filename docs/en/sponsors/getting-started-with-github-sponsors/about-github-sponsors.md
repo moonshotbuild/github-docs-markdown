@@ -170,4 +170,4 @@ You can share your feedback about GitHub Sponsors with GitHub. To join the conve
 * [Navigating your Sponsors dashboard](/en/sponsors/getting-started-with-github-sponsors/navigating-your-sponsors-dashboard)
 * [Searching users](/en/search-github/searching-on-github/searching-users#search-based-on-ability-to-sponsor)
 * [Searching for repositories](/en/search-github/searching-on-github/searching-for-repositories#search-based-on-ability-to-sponsor)
-* [FAQ with the GitHub Sponsors team](https://github.blog/2019-06-12-faq-with-the-github-sponsors-team/) on the GitHub Blog
+* [FAQ with the GitHub Sponsors team](https://blog.github.com/2019-06-12-faq-with-the-github-sponsors-team/) on the GitHub Blog

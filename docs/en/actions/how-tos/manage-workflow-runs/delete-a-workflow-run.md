@@ -35,4 +35,4 @@ Write access to the repository is required to perform these steps.
 
    ![Screenshot of a list of workflow runs. To the right of a run, an icon of three horizontal dots is highlighted with an orange outline.](/assets/images/help/settings/workflow-delete-run.png)
 
-5. Review the confirmation prompt and click **Yes, permanently delete this workflow run**.
+5. Review the confirmation prompt and click **Yes, delete this workflow run**.

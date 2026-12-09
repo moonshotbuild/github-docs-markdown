@@ -50,7 +50,7 @@ You can view all the teams you belong to on your personal dashboard. For more in
 Each team has its own page within an organization. On a team's page, you can view team members, child teams, and the team's repositories. Organization owners and team maintainers can access team settings and update the team's description and profile picture from the team's page.
 
 > [!NOTE]
-> Team Discussions are retired. You can read more about this on the [GitHub Blog](https://github.blog/changelog/2023-02-08-sunset-notice-team-discussions/).
+> Team Discussions are retired. You can read more about this on the [GitHub Blog](https://blog.github.com/changelog/2023-02-08-sunset-notice-team-discussions/).
 >
 > You can use GitHub Discussions to create organization-level discussions. For more information about GitHub Discussions, see [GitHub Discussions documentation](/en/discussions).
 

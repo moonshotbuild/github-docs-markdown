@@ -41,7 +41,7 @@ Go deeper with GitHub by integrating with our APIs and webhooks, customizing you
 
 * [Differences between GitHub Apps and OAuth apps](/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps)
 
-  In general, GitHub Apps are preferred to OAuth apps because they use fine-grained permissions, give more control over which repositories the app can access, and use short-lived tokens.
+  In general, GitHub Apps are preferred to OAuth apps because they use fine-grained permissions, give more control over which repositories the app can access, and use short-lived installation access tokens.
 
 * [Building a GitHub App that responds to webhook events](/en/apps/creating-github-apps/writing-code-for-a-github-app/building-a-github-app-that-responds-to-webhook-events)
 
@@ -195,7 +195,7 @@ Go deeper with GitHub by integrating with our APIs and webhooks, customizing you
 
 * [Refreshing user access tokens](/en/apps/creating-github-apps/authenticating-with-a-github-app/refreshing-user-access-tokens)
 
-  To enforce regular token rotation and reduce the impact of a compromised token, you can configure your GitHub App to use user access tokens that expire.
+  To enforce regular token rotation and reduce the impact of a compromised token, you can refresh expiring user access tokens for your GitHub App.
 
 * [Making authenticated API requests with a GitHub App in a GitHub Actions workflow](/en/apps/creating-github-apps/authenticating-with-a-github-app/making-authenticated-api-requests-with-a-github-app-in-a-github-actions-workflow)
 
@@ -387,7 +387,7 @@ Go deeper with GitHub by integrating with our APIs and webhooks, customizing you
 
 * [Differences between GitHub Apps and OAuth apps](/en/apps/oauth-apps/building-oauth-apps/differences-between-github-apps-and-oauth-apps)
 
-  In general, GitHub Apps are preferred to OAuth apps because they use fine-grained permissions, give more control over which repositories the app can access, and use short-lived tokens.
+  In general, GitHub Apps are preferred to OAuth apps because they use fine-grained permissions, give more control over which repositories the app can access, and use short-lived installation access tokens.
 
 * [Rate limits for OAuth apps](/en/apps/oauth-apps/building-oauth-apps/rate-limits-for-oauth-apps)
 

@@ -27,9 +27,9 @@ Use Copilot metrics and engineering outcomes to assess your rollout and guide in
 
   Understand how your teams adopt Copilot and where enablement can help them get more value from AI-assisted development.
 
-* [Data available in Copilot usage metrics](/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics)
+* [Copilot dashboard metrics](/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics)
 
-  Copilot usage metrics data is available through the dashboard and APIs, using a consistent set of fields to represent adoption, usage, and code generation activity.
+  Look up the metrics shown in the Copilot usage, impact, and code generation dashboards.
 
 ### Phase 2: Monitor usage and adoption
 

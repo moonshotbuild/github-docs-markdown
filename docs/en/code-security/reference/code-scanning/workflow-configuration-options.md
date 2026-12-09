@@ -440,7 +440,7 @@ If the configuration file is located in an external private repository and you a
     external-repository-token: ${{ secrets.ACCESS_TOKEN }}
 ```
 
-The settings in the configuration file are written in YAML format.
+The settings in the configuration file are written in YAML format. If the configuration file is invalid or cannot be loaded, the analysis fails.
 
 ### Specifying CodeQL query packs
 

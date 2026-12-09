@@ -19,7 +19,7 @@ As a security precaution, SSH keeps track of which hosts it has previously seen.
 
 This error means that the server to which you're connecting presented a key that doesn't match the keys seen for this server in the past.
 
-You may see this error if the server has changed its keys unexpectedly, in which case you should be able to find an official report from a trustworthy source announcing the change. If GitHub changes its SSH host key, this will be announced on the GitHub Blog at [github.blog](https://github.blog/).
+You may see this error if the server has changed its keys unexpectedly, in which case you should be able to find an official report from a trustworthy source announcing the change. If GitHub changes its SSH host key, this will be announced on the GitHub Blog at [blog.github.com](https://blog.github.com/).
 
 You can find an up-to-date list of GitHub's public SSH keys on GitHub Docs. You may need to add these keys to your `known_hosts` file. For more information, see [GitHub's SSH key fingerprints](/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints).
 

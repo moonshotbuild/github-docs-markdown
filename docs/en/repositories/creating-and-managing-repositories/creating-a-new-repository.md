@@ -25,6 +25,8 @@ You can create a new repository on your personal account or any organization whe
 
 ## Creating a new repository from the web UI
 
+If you're importing an existing Git repository, check its hash algorithm before creating the new repository by running `git rev-parse --show-object-format` in your local repository. If you plan to use SHA-256, make sure you're using Git 2.30 or later and compatible tools. You can't change a repository's hash algorithm after you create it.
+
 1. In the upper-right corner of any page, select <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-plus" aria-label="Create something new" role="img"><path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path></svg>, then click **New repository**.
 
    ![Screenshot of a GitHub dropdown menu showing options to create new items. The menu item "New repository" is outlined in dark orange.](/assets/images/help/repository/repo-create-global-nav-update.png)
@@ -38,7 +40,7 @@ You can create a new repository on your personal account or any organization whe
 
 5. Type a name for your repository and an optional description. The repository name must not exceed 100 characters, and can only contain ASCII letters, digits, and the characters `.`, `-`, and `_`.
 
-   ![Screenshot of a the first step in creating a repository. The "Repository name" field contains the text "hello-world" and is outlined in orange.](/assets/images/help/repository/create-repository-name.png)
+   ![Screenshot of the first step in creating a repository. The "Repository name" field contains the text "hello-world" and is outlined in orange.](/assets/images/help/repository/create-repository-name.png)
 
 6. Choose a repository visibility. For more information, see [About repositories](/en/repositories/creating-and-managing-repositories/about-repositories#about-repository-visibility).
 
@@ -47,13 +49,15 @@ You can create a new repository on your personal account or any organization whe
    * You can create a *.gitignore* file, which is a set of ignore rules. For more information, see [Ignoring files](/en/get-started/git-basics/ignoring-files).
    * You can choose to add a software license for your project. For more information, see [Licensing a repository](/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
 
-8. Optionally, if the personal account or organization in which you're creating uses any GitHub Apps from GitHub Marketplace, select any apps you'd like to use in the repository.
+8. Choose a hash algorithm. If you're importing a Git repository, select the same algorithm as the source repository. For a new project, use the default SHA-1 or select SHA-256. For more information, see [About repositories](/en/repositories/creating-and-managing-repositories/about-repositories#about-sha-256-repositories).
 
-9. Optionally, if you have access to Copilot cloud agent, enter a prompt for Copilot to use to populate your repository. After the repository is created, Copilot will open a draft pull request, write the code requested, then request review from you. For more information, see [GitHub Copilot on GitHub.com and GitHub Mobile](/en/copilot/concepts/agents/cloud-agent/about-cloud-agent).
+9. Optionally, if the personal account or organization in which you're creating uses any GitHub Apps from GitHub Marketplace, select any apps you'd like to use in the repository.
 
-10. Click **Create repository**.
+10. Optionally, if you have access to Copilot cloud agent, enter a prompt for Copilot to use to populate your repository. After the repository is created, Copilot will open a draft pull request, write the code requested, then request review from you. For more information, see [GitHub Copilot on GitHub.com and GitHub Mobile](/en/copilot/concepts/agents/cloud-agent/about-cloud-agent).
 
-11. At the bottom of the resulting Quick Setup page, under "Import code from an old repository", you can choose to import a project to your new repository. To do so, click **Import code**.
+11. Click **Create repository**.
+
+12. At the bottom of the resulting Quick Setup page, under "Import code from an old repository", you can choose to import a project to your new repository. To do so, click **Import code**.
 
 ## Creating a new repository from a URL query
 

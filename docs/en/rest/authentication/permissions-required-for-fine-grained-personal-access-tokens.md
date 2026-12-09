@@ -104,6 +104,8 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /orgs/{org}/rulesets/{ruleset_id}/history/{version_id}` | write | PAT | ✗ |
 | `POST /orgs/{org}/secret-scanning/custom-patterns` | write | PAT | ✗ |
 | `DELETE /orgs/{org}/secret-scanning/custom-patterns` | write | PAT | ✗ |
+| `POST /orgs/{org}/secret-scanning/custom-patterns/dry-runs` | write | PAT | ✗ |
+| `DELETE /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}` | write | PAT | ✗ |
 | `PATCH /orgs/{org}/secret-scanning/custom-patterns/{pattern_id}` | write | PAT | ✗ |
 | `PATCH /orgs/{org}/secret-scanning/pattern-configurations` | write | PAT | ✗ |
 | `PUT /orgs/{org}/security-managers/teams/{team_slug}` | write | PAT | ✗ |
@@ -153,6 +155,7 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /orgs/{org}/interaction-limits` | read | PAT | ✗ |
 | `GET /orgs/{org}/members/{username}/copilot` | read | PAT | ✓ |
 | `GET /orgs/{org}/secret-scanning/custom-patterns` | read | PAT | ✗ |
+| `GET /orgs/{org}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}` | read | PAT | ✗ |
 | `GET /orgs/{org}/secret-scanning/pattern-configurations` | read | PAT | ✗ |
 | `GET /orgs/{org}/security-managers` | read | PAT | ✗ |
 | `GET /orgs/{org}/settings/immutable-releases` | read | PAT | ✗ |
@@ -709,6 +712,9 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /repos/{owner}/{repo}/secret-scanning/custom-patterns` | write | PAT | ✗ |
 | `POST /repos/{owner}/{repo}/secret-scanning/custom-patterns` | write | PAT | ✗ |
 | `DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns` | write | PAT | ✗ |
+| `POST /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs` | write | PAT | ✗ |
+| `GET /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}` | write | PAT | ✗ |
+| `DELETE /repos/{owner}/{repo}/secret-scanning/custom-patterns/dry-runs/{dry_run_id}` | write | PAT | ✗ |
 | `PATCH /repos/{owner}/{repo}/secret-scanning/custom-patterns/{pattern_id}` | write | PAT | ✗ |
 | `POST /repos/{owner}/{repo}/security-advisories/{ghsa_id}/forks` | write | PAT | ✓ |
 | `PUT /repos/{owner}/{repo}/topics` | write | PAT | ✗ |
@@ -755,8 +761,8 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /repos/{owner}/{repo}/invitations` | read | PAT | ✓ |
 | `GET /repos/{owner}/{repo}/keys` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/keys/{key_id}` | read | PAT | ✗ |
-| `GET /repos/{owner}/{repo}/rulesets/rule-suites` | read | PAT | ✗ |
-| `GET /repos/{owner}/{repo}/rulesets/rule-suites/{rule_suite_id}` | read | PAT | ✗ |
+| `GET /repos/{owner}/{repo}/rulesets/rule-suites` | read | PAT | ✓ |
+| `GET /repos/{owner}/{repo}/rulesets/rule-suites/{rule_suite_id}` | read | PAT | ✓ |
 | `GET /repos/{owner}/{repo}/teams` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/traffic/clones` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/traffic/popular/paths` | read | PAT | ✗ |

@@ -1,7 +1,7 @@
 ---
 source_path: "/en/nonprofit"
 title: "GitHub for Nonprofits documentation"
-intro: "GitHub for Nonprofits helps you teach or learn software development with the tools and support of GitHub's platform and community."
+intro: "GitHub for Nonprofits helps nonprofit organizations access developer tools, discounted plans, and programs that connect them with the GitHub community."
 product: "GitHub for Nonprofits"
 document_type: "product"
 breadcrumbs:
@@ -11,13 +11,17 @@ breadcrumbs:
 
 # GitHub for Nonprofits documentation
 
-GitHub for Nonprofits helps you teach or learn software development with the tools and support of GitHub's platform and community.
+GitHub for Nonprofits helps nonprofit organizations access developer tools, discounted plans, and programs that connect them with the GitHub community.
 
 ## Recommended
 
 * [Quickstart for GitHub for Nonprofits](/en/nonprofit/quickstart)
 
-  Learn how to join the GitHub for Nonprofits community through exclusive discounts and GitHub programming.
+  Join GitHub for Nonprofits to access discounted plans, developer tool offers, and programs for verified nonprofit organizations.
+
+* [GitHub Nonprofit Developer Pack](/en/nonprofit/developer-pack)
+
+  Evaluate and access developer tool offers for your verified nonprofit organization.
 
 * [Getting started with the GitHub Team plan for nonprofits](/en/nonprofit/nonprofit-teams-plan/getting-started-with-the-github-team-plan-for-nonprofits)
 
@@ -45,13 +49,21 @@ GitHub for Nonprofits helps you teach or learn software development with the too
 
 * [Quickstart for GitHub for Nonprofits](/en/nonprofit/quickstart)
 
-  Learn how to join the GitHub for Nonprofits community through exclusive discounts and GitHub programming.
+  Join GitHub for Nonprofits to access discounted plans, developer tool offers, and programs for verified nonprofit organizations.
 
 ## Articles
 
 * [Quickstart for GitHub for Nonprofits](/en/nonprofit/quickstart)
 
-  Learn how to join the GitHub for Nonprofits community through exclusive discounts and GitHub programming.
+  Join GitHub for Nonprofits to access discounted plans, developer tool offers, and programs for verified nonprofit organizations.
+
+* [About the GitHub Nonprofit Developer Pack](/en/nonprofit/developer-pack/about-the-github-nonprofit-developer-pack)
+
+  The GitHub Nonprofit Developer Pack gives verified nonprofit organizations access to offers for developer tools from GitHub and its partners.
+
+* [Claiming and accessing offers from the GitHub Nonprofit Developer Pack](/en/nonprofit/developer-pack/claim-or-access-an-offer)
+
+  Claim a GitHub offer or access a partner offer for your verified nonprofit organization.
 
 * [Getting started with the GitHub Team plan for nonprofits](/en/nonprofit/nonprofit-teams-plan/getting-started-with-the-github-team-plan-for-nonprofits)
 

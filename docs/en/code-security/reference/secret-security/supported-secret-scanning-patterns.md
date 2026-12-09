@@ -392,6 +392,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | LaunchDarkly | LaunchDarkly API Token | launchdarkly_access_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Lichess | Lichess OAuth Access Token | lichess_oauth_access_token | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Lichess | Lichess Personal Access Token | lichess_personal_access_token | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
+| Lightfield | Lightfield API Key | lightfield_api_key | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Lightspeed | Lightspeed Personal Access Token | lightspeed_xs_pat | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Limbar | Limbar Token | limbar_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Linear | Linear API Key | linear_api_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |

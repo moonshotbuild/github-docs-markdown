@@ -969,7 +969,7 @@ on:
 > ```yaml
 > jobs:
 >     job_name:
->         if: $true
+>         if: ${{ github.event.registry_package.package_version.container_metadata.tag.name != '' }}
 > ```
 
 Runs your workflow when activity related to GitHub Packages occurs in your repository. For more information, see [GitHub Packages Documentation](/en/packages).

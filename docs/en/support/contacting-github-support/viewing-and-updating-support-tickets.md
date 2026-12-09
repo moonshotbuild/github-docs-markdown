@@ -24,7 +24,7 @@ You can view your support tickets and respond to GitHub Support using the GitHub
 > * Urgent priority and GitHub Premium Support SLAs only apply to tickets associated with your enterprise account.
 > * Tickets associated with an enterprise account can only be opened by owners, billing managers, and support-entitled members.
 
-You can use the [GitHub Support portal](https://support.github.com/) to view current and past support tickets and respond to GitHub Support. After 120 days, resolved tickets are archived and retained for up to three years. Archived tickets can only be viewed for enterprise accounts.
+You can use the [GitHub Support portal](https://support.github.com/) to view current and past support tickets and respond to GitHub Support. After 120 days, resolved tickets are archived. Archived tickets can only be viewed for enterprise accounts.
 
 Your capabilities in the GitHub Support portal depend on the account you select when you submit a ticket.
 

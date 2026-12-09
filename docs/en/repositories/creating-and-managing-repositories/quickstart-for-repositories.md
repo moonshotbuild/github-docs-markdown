@@ -28,7 +28,7 @@ GitHub repositories store a variety of projects. In this guide, you'll create a 
    ![Screenshot of a GitHub dropdown menu showing options to create new items. The menu item "New repository" is outlined in dark orange.](/assets/images/help/repository/repo-create-global-nav-update.png)
 2. Type a short, memorable name for your repository. For example, "hello-world".
 
-   ![Screenshot of the first step in creating a repository. The "Repository name" field contains the text "hello-world" and is outlined in dark orange.](/assets/images/help/repository/create-repository-name.png)
+   ![Screenshot of the first step in creating a repository. The "Repository name" field contains the text "hello" and is outlined in dark orange.](/assets/images/help/repository/create-repository-name.png)
 3. Optionally, add a description of your repository. For example, "My first repository on GitHub."
 4. Choose a repository visibility. For more information, see [About repositories](/en/repositories/creating-and-managing-repositories/about-repositories#about-repository-visibility).
 5. Toggle **Add README** to **On**.
