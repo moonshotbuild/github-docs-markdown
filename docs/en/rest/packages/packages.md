@@ -260,7 +260,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`org`** (string) (required)
@@ -268,7 +268,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 
 * **`visibility`** (string)
   The selected visibility of the packages.  This parameter is optional and only filters an existing result set.
-  The internal visibility is only supported for GitHub Packages registries that allow for granular permissions. For other ecosystems internal is synonymous with private.
+  The `internal` visibility is only supported for GitHub Packages registries that allow for granular permissions. For other ecosystems `internal` is synonymous with `private`.
   For the list of GitHub Packages registries that support granular permissions, see "About permissions for GitHub Packages."
   Can be one of: `public`, `private`, `internal`
 
@@ -325,7 +325,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -537,7 +537,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -595,7 +595,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -650,7 +650,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -734,7 +734,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -801,7 +801,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -862,7 +862,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -946,12 +946,12 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`visibility`** (string)
   The selected visibility of the packages.  This parameter is optional and only filters an existing result set.
-  The internal visibility is only supported for GitHub Packages registries that allow for granular permissions. For other ecosystems internal is synonymous with private.
+  The `internal` visibility is only supported for GitHub Packages registries that allow for granular permissions. For other ecosystems `internal` is synonymous with `private`.
   For the list of GitHub Packages registries that support granular permissions, see "About permissions for GitHub Packages."
   Can be one of: `public`, `private`, `internal`
 
@@ -1004,7 +1004,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1049,7 +1049,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1103,7 +1103,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1155,7 +1155,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1219,7 +1219,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1268,7 +1268,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1325,7 +1325,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1422,12 +1422,12 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`visibility`** (string)
   The selected visibility of the packages.  This parameter is optional and only filters an existing result set.
-  The internal visibility is only supported for GitHub Packages registries that allow for granular permissions. For other ecosystems internal is synonymous with private.
+  The `internal` visibility is only supported for GitHub Packages registries that allow for granular permissions. For other ecosystems `internal` is synonymous with `private`.
   For the list of GitHub Packages registries that support granular permissions, see "About permissions for GitHub Packages."
   Can be one of: `public`, `private`, `internal`
 
@@ -1487,7 +1487,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1536,7 +1536,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1594,7 +1594,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1649,7 +1649,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1703,7 +1703,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages sco
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1755,7 +1755,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)
@@ -1816,7 +1816,7 @@ OAuth app tokens and personal access tokens (classic) need the read:packages and
 #### Path and query parameters
 
 * **`package_type`** (string) (required)
-  The type of supported package. Packages in GitHub's Gradle registry have the type maven. Docker images pushed to GitHub's Container registry (ghcr.io) have the type container. You can use the type docker to find images that were pushed to GitHub's Docker registry (docker.pkg.github.com), even if these have now been migrated to the Container registry.
+  The type of supported package. Packages in GitHub's Gradle registry have the type `maven`. Docker images pushed to GitHub's Container registry (`ghcr.io`) have the type `container`. You can use the type `docker` to find images that were pushed to GitHub's Docker registry (`docker.pkg.github.com`), even if these have now been migrated to the Container registry.
   Can be one of: `npm`, `maven`, `rubygems`, `docker`, `nuget`, `container`
 
 * **`package_name`** (string) (required)

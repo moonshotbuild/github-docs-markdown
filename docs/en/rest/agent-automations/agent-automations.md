@@ -67,7 +67,7 @@ GitHub App installation access tokens are not supported for this endpoint.
   Default: `30`
 
 - **`type`** (string)
-  Filter automations by type. personal returns automations owned by their creator, shared returns automations owned by the repository. Omit to return both.
+  Filter automations by type. `personal` returns automations owned by their creator, `shared` returns automations owned by the repository. Omit to return both.
   Can be one of: `personal`, `shared`
 
 ### HTTP response status codes
@@ -820,7 +820,7 @@ The fine-grained token must have the following permission set:
   Default: `30`
 
 - **`type`** (string)
-  Filter automations by type. personal returns automations owned by their creator, shared returns automations owned by the repository. Omit to return both.
+  Filter automations by type. `personal` returns automations owned by their creator, `shared` returns automations owned by the repository. Omit to return both.
   Can be one of: `personal`, `shared`
 
 - **`tag_id`** (string)
@@ -1104,13 +1104,13 @@ The fine-grained token must have the following permission set:
   - **`interval`** (object)
     - **`cadence`** (array of strings) (required)
       One or more schedules on which the Automation runs.
-      Supported values are: hourly, daily, weekly
+      Supported values are: `hourly`, `daily`, `weekly`
     - **`hour_utc`** (integer)
-      UTC hour anchor (0 through 23) for daily and weekly schedules. Omitted daily and weekly values default to 0 (midnight UTC).
+      UTC hour anchor (0 through 23) for daily and weekly schedules. Omitted daily and weekly values default to `0` (midnight UTC).
     - **`day_of_week`** (integer)
-      UTC weekday anchor for weekly schedules, where 0 is Sunday and 6 is Saturday. Omitted weekly values default to Monday (1).
+      UTC weekday anchor for weekly schedules, where `0` is Sunday and `6` is Saturday. Omitted weekly values default to Monday (`1`).
     - **`minute_utc`** (integer)
-      UTC minute anchor for daily and weekly schedules. Omitted daily and weekly values default to 0. Must be omitted whenever cadence includes hourly.
+      UTC minute anchor for daily and weekly schedules. Omitted daily and weekly values default to `0`. Must be omitted whenever `cadence` includes `hourly`.
       Default: `0`
       Can be one of: `0`, `15`, `30`, `45`
     - **`write_scope`** (string)
@@ -1122,7 +1122,7 @@ The fine-grained token must have the following permission set:
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1132,7 +1132,7 @@ The fine-grained token must have the following permission set:
     - **`labels`** (array of strings)
       Label names matched case-insensitively against the label added by the event. Omit or use an empty array to match every added label.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1141,11 +1141,11 @@ The fine-grained token must have the following permission set:
       Workflow names matched against the name in each workflow YAML file.
     - **`conclusions`** (array of strings) (required)
       Workflow conclusions to match. The current trigger supports failure.
-      Supported values are: failure
+      Supported values are: `failure`
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1155,7 +1155,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1165,7 +1165,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1175,7 +1175,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1185,14 +1185,14 @@ The fine-grained token must have the following permission set:
     - **`body_substring`** (string)
       A case-insensitive substring matched against the event body.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
   - **`pull_request_comment`** (object)
     - **`comment_types`** (array of strings) (required)
       Pull request conversation and inline review comment types to match.
-      Supported values are: timeline_comment, review_comment
+      Supported values are: `timeline_comment`, `review_comment`
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`paths`** (array of strings)
@@ -1200,7 +1200,7 @@ The fine-grained token must have the following permission set:
     - **`body_substring`** (string)
       A case-insensitive substring matched against the event body.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1210,7 +1210,7 @@ The fine-grained token must have the following permission set:
     - **`body_substring`** (string)
       A case-insensitive substring matched against the event body.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1220,20 +1220,20 @@ The fine-grained token must have the following permission set:
     - **`body_substring`** (string)
       A case-insensitive substring matched against the event body.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
   - **`discussion_comment`** (object)
     - **`comment_types`** (array of strings)
       Top-level discussion comments and replies to match. Omit to match both.
-      Supported values are: comment, reply
+      Supported values are: `comment`, `reply`
     - **`categories`** (array of strings)
       Discussion category names matched case-insensitively.
     - **`body_substring`** (string)
       A case-insensitive substring matched against the event body.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1243,7 +1243,7 @@ The fine-grained token must have the following permission set:
     - **`assignees`** (array of strings)
       Affected assignee logins matched case-insensitively.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1255,7 +1255,7 @@ The fine-grained token must have the following permission set:
     - **`assignees`** (array of strings)
       Affected assignee logins matched case-insensitively.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1263,7 +1263,7 @@ The fine-grained token must have the following permission set:
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1273,7 +1273,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1285,7 +1285,7 @@ The fine-grained token must have the following permission set:
     - **`labels`** (array of strings)
       Label names matched case-insensitively against the label added by the event. Omit or use an empty array to match every added label.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1295,7 +1295,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1306,9 +1306,9 @@ The fine-grained token must have the following permission set:
       Gitignore-style changed-file path globs.
     - **`states`** (array of strings) (required)
       Submitted review states to match.
-      Supported values are: approved, changes_requested, commented
+      Supported values are: `approved`, `changes_requested`, `commented`
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1318,7 +1318,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1326,7 +1326,7 @@ The fine-grained token must have the following permission set:
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1334,7 +1334,7 @@ The fine-grained token must have the following permission set:
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1344,7 +1344,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1354,7 +1354,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1364,7 +1364,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1374,7 +1374,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1384,7 +1384,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1394,7 +1394,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1402,7 +1402,7 @@ The fine-grained token must have the following permission set:
     - **`automation_ids`** (array of strings) (required)
       Upstream Automation IDs in the same repository.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1411,30 +1411,30 @@ The fine-grained token must have the following permission set:
       Upstream Automation IDs in the same repository. An Automation cannot list itself, and a user-owned Automation can only be listed by its creator's user-owned Automations.
     - **`reasons`** (array of strings)
       Failure reasons to match. Omit to match only reported failures.
-      Supported values are: reported, crashed, timed_out
+      Supported values are: `reported`, `crashed`, `timed_out`
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
   - **`code_scanning_alert`** (object)
     Runs on the default branch when a security alert of this kind is created in the repository. These are system events without an issue, pull request, or human actor, and cannot be run manually.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
   - **`secret_scanning_alert`** (object)
     Runs on the default branch when a security alert of this kind is created in the repository. These are system events without an issue, pull request, or human actor, and cannot be run manually.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
   - **`dependabot_alert`** (object)
     Runs on the default branch when a security alert of this kind is created in the repository. These are system events without an issue, pull request, or human actor, and cannot be run manually.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -1456,7 +1456,7 @@ The fine-grained token must have the following permission set:
   Default: `true`
 
 - **`type`** (string)
-  The type of automation, fixed at creation. personal keeps it private to its creator and its runs act as that user. shared makes it belong to the repository, visible to anyone with read access to the repository and maintainable by anyone with write access to the repository, and its runs act as the Copilot app rather than as a person. shared is rejected when repository ownership is not available for the repository. Supported values: personal, shared. Defaults to personal.
+  The type of automation, fixed at creation. `personal` keeps it private to its creator and its runs act as that user. `shared` makes it belong to the repository, visible to anyone with read access to the repository and maintainable by anyone with write access to the repository, and its runs act as the Copilot app rather than as a person. `shared` is rejected when repository ownership is not available for the repository. Supported values: `personal`, `shared`. Defaults to `personal`.
   Default: `personal`
   Can be one of: `personal`, `shared`
 
@@ -2040,13 +2040,13 @@ The fine-grained token must have the following permission set:
   - **`interval`** (object)
     - **`cadence`** (array of strings) (required)
       One or more schedules on which the Automation runs.
-      Supported values are: hourly, daily, weekly
+      Supported values are: `hourly`, `daily`, `weekly`
     - **`hour_utc`** (integer)
-      UTC hour anchor (0 through 23) for daily and weekly schedules. Omitted daily and weekly values default to 0 (midnight UTC).
+      UTC hour anchor (0 through 23) for daily and weekly schedules. Omitted daily and weekly values default to `0` (midnight UTC).
     - **`day_of_week`** (integer)
-      UTC weekday anchor for weekly schedules, where 0 is Sunday and 6 is Saturday. Omitted weekly values default to Monday (1).
+      UTC weekday anchor for weekly schedules, where `0` is Sunday and `6` is Saturday. Omitted weekly values default to Monday (`1`).
     - **`minute_utc`** (integer)
-      UTC minute anchor for daily and weekly schedules. Omitted daily and weekly values default to 0. Must be omitted whenever cadence includes hourly.
+      UTC minute anchor for daily and weekly schedules. Omitted daily and weekly values default to `0`. Must be omitted whenever `cadence` includes `hourly`.
       Default: `0`
       Can be one of: `0`, `15`, `30`, `45`
     - **`write_scope`** (string)
@@ -2058,7 +2058,7 @@ The fine-grained token must have the following permission set:
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2068,7 +2068,7 @@ The fine-grained token must have the following permission set:
     - **`labels`** (array of strings)
       Label names matched case-insensitively against the label added by the event. Omit or use an empty array to match every added label.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2077,11 +2077,11 @@ The fine-grained token must have the following permission set:
       Workflow names matched against the name in each workflow YAML file.
     - **`conclusions`** (array of strings) (required)
       Workflow conclusions to match. The current trigger supports failure.
-      Supported values are: failure
+      Supported values are: `failure`
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2091,7 +2091,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2101,7 +2101,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2111,7 +2111,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2121,14 +2121,14 @@ The fine-grained token must have the following permission set:
     - **`body_substring`** (string)
       A case-insensitive substring matched against the event body.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
   - **`pull_request_comment`** (object)
     - **`comment_types`** (array of strings) (required)
       Pull request conversation and inline review comment types to match.
-      Supported values are: timeline_comment, review_comment
+      Supported values are: `timeline_comment`, `review_comment`
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`paths`** (array of strings)
@@ -2136,7 +2136,7 @@ The fine-grained token must have the following permission set:
     - **`body_substring`** (string)
       A case-insensitive substring matched against the event body.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2146,7 +2146,7 @@ The fine-grained token must have the following permission set:
     - **`body_substring`** (string)
       A case-insensitive substring matched against the event body.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2156,20 +2156,20 @@ The fine-grained token must have the following permission set:
     - **`body_substring`** (string)
       A case-insensitive substring matched against the event body.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
   - **`discussion_comment`** (object)
     - **`comment_types`** (array of strings)
       Top-level discussion comments and replies to match. Omit to match both.
-      Supported values are: comment, reply
+      Supported values are: `comment`, `reply`
     - **`categories`** (array of strings)
       Discussion category names matched case-insensitively.
     - **`body_substring`** (string)
       A case-insensitive substring matched against the event body.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2179,7 +2179,7 @@ The fine-grained token must have the following permission set:
     - **`assignees`** (array of strings)
       Affected assignee logins matched case-insensitively.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2191,7 +2191,7 @@ The fine-grained token must have the following permission set:
     - **`assignees`** (array of strings)
       Affected assignee logins matched case-insensitively.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2199,7 +2199,7 @@ The fine-grained token must have the following permission set:
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2209,7 +2209,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2221,7 +2221,7 @@ The fine-grained token must have the following permission set:
     - **`labels`** (array of strings)
       Label names matched case-insensitively against the label added by the event. Omit or use an empty array to match every added label.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2231,7 +2231,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2242,9 +2242,9 @@ The fine-grained token must have the following permission set:
       Gitignore-style changed-file path globs.
     - **`states`** (array of strings) (required)
       Submitted review states to match.
-      Supported values are: approved, changes_requested, commented
+      Supported values are: `approved`, `changes_requested`, `commented`
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2254,7 +2254,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2262,7 +2262,7 @@ The fine-grained token must have the following permission set:
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2270,7 +2270,7 @@ The fine-grained token must have the following permission set:
     - **`query`** (string)
       A GitHub issue or pull request search query.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2280,7 +2280,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2290,7 +2290,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2300,7 +2300,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2310,7 +2310,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2320,7 +2320,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2330,7 +2330,7 @@ The fine-grained token must have the following permission set:
     - **`paths`** (array of strings)
       Gitignore-style changed-file path globs.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2338,7 +2338,7 @@ The fine-grained token must have the following permission set:
     - **`automation_ids`** (array of strings) (required)
       Upstream Automation IDs in the same repository.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2347,30 +2347,30 @@ The fine-grained token must have the following permission set:
       Upstream Automation IDs in the same repository. An Automation cannot list itself, and a user-owned Automation can only be listed by its creator's user-owned Automations.
     - **`reasons`** (array of strings)
       Failure reasons to match. Omit to match only reported failures.
-      Supported values are: reported, crashed, timed_out
+      Supported values are: `reported`, `crashed`, `timed_out`
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
   - **`code_scanning_alert`** (object)
     Runs on the default branch when a security alert of this kind is created in the repository. These are system events without an issue, pull request, or human actor, and cannot be run manually.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
   - **`secret_scanning_alert`** (object)
     Runs on the default branch when a security alert of this kind is created in the repository. These are system events without an issue, pull request, or human actor, and cannot be run manually.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
   - **`dependabot_alert`** (object)
     Runs on the default branch when a security alert of this kind is created in the repository. These are system events without an issue, pull request, or human actor, and cannot be run manually.
     - **`write_scope`** (string)
-      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default trigger). Organization or repository policy may restrict the effective scope to trigger. Explicitly setting repository on create or edit returns 422 when policy validation is enabled and that policy applies.
+      Sets the write scope for this trigger's runs. Omit to inherit the automation's effective scope (default `trigger`). Organization or repository policy may restrict the effective scope to `trigger`. Explicitly setting `repository` on create or edit returns 422 when policy validation is enabled and that policy applies.
       Can be one of: `trigger`, `repository`
     - **`allow_copilot_triggers`** (boolean)
       When true, events Copilot creates, including from other automations and Copilot sessions, can start this automation through this trigger. Defaults to false. The Copilot coding agent app cannot turn it on: creating a trigger with true, or changing it from false to true, returns 422.
@@ -2545,7 +2545,7 @@ GitHub App installation access tokens are not supported for this endpoint.
 
 - **`cursor`** (string)
   Opaque cursor identifying where to continue reading revision history,
-  taken from the next link of a previous response. Omit to start from
+  taken from the `next` link of a previous response. Omit to start from
   the most recent revision.
 
 - **`per_page`** (integer)
@@ -3294,20 +3294,20 @@ The fine-grained token must have the following permission set:
   Default: `1`
 
 - **`sort`** (string)
-  The field to sort results by. Can be updated_at or created_at.
+  The field to sort results by. Can be `updated_at` or `created_at`.
   Default: `updated_at`
   Can be one of: `updated_at`, `created_at`
 
 - **`direction`** (string)
-  The direction to sort results. Can be asc or desc.
+  The direction to sort results. Can be `asc` or `desc`.
   Default: `desc`
   Can be one of: `asc`, `desc`
 
 - **`state`** (string)
-  Comma-separated list of task states to filter by. Can be any combination of: queued, in_progress, completed, failed, idle, waiting_for_user, timed_out, cancelled.
+  Comma-separated list of task states to filter by. Can be any combination of: `queued`, `in_progress`, `completed`, `failed`, `idle`, `waiting_for_user`, `timed_out`, `cancelled`.
 
 - **`is_archived`** (boolean)
-  Filter by archived status. When true, returns only archived tasks. When false or omitted, returns only non-archived tasks. Defaults to false.
+  Filter by archived status. When `true`, returns only archived tasks. When `false` or omitted, returns only non-archived tasks. Defaults to `false`.
   Default: `false`
 
 ### HTTP response status codes
@@ -3431,11 +3431,11 @@ The fine-grained token must have the following permission set:
 #### Body parameters
 
 - **`event`** (string) (required)
-  The event to trigger. Only manual is supported.
+  The event to trigger. Only `manual` is supported.
   Can be one of: `manual`
 
 - **`context`** (string)
-  Additional context for this automation run, up to 10,000 characters. Supported only when event is manual. The context supplements the automation's configured instructions.
+  Additional context for this automation run, up to 10,000 characters. Supported only when `event` is `manual`. The context supplements the automation's configured instructions.
 
 ### HTTP response status codes
 

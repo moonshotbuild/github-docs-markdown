@@ -46,7 +46,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -112,7 +112,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`concurrency_group_name`** (string) (required)
   The name of the concurrency group.
@@ -120,12 +120,12 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
 * **`ahead_of_run`** (integer)
   Filter to items ahead of this workflow run ID in the queue, plus the run itself.
   Matches workflow-level concurrency and reusable-workflow leases held on behalf of
-  the run. Mutually exclusive with ahead\_of\_job.
+  the run. Mutually exclusive with `ahead_of_job`.
 
 * **`ahead_of_job`** (integer)
   Filter to items ahead of this job ID in the queue, plus the job itself.
   Matches job-level concurrency and reusable-workflow leases on the job's
-  ancestor paths. Mutually exclusive with ahead\_of\_run.
+  ancestor paths. Mutually exclusive with `ahead_of_run`.
 
 ### HTTP response status codes
 
@@ -198,7 +198,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.

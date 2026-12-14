@@ -68,7 +68,7 @@ This endpoint can only be used for repositories with fewer than 10,000 commits. 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -117,7 +117,7 @@ Returns the last year of commit activity grouped by week. The days array is a gr
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -177,7 +177,7 @@ This endpoint will return 0 values for all addition and deletion counts in repos
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -258,7 +258,7 @@ The most recent week is seven days ago at UTC midnight to today at UTC midnight.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -310,7 +310,7 @@ For example, \[2, 14, 25] indicates that there were 25 total commits, during the
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 

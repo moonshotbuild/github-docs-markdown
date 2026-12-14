@@ -303,7 +303,7 @@ To use this endpoint, the authenticated GitHub App must have the organization\_e
   * **`repository_name`** (string) (required)
     The name of the repository
   * **`value`** (string or null) (required)
-    The value assigned to the repository. Set to null to unset the value for this repository.
+    The value assigned to the repository. Set to `null` to unset the value for this repository.
 
 ### HTTP response status codes
 
@@ -498,7 +498,7 @@ A user, or a user on a team, with the fine-grained permission of custom\_propert
     Can be one of: `org_actors`, `org_and_repo_actors`, `null`
   * **`regex`** (string or null)
     A regular expression (RE2 syntax) that values of the property must match.
-    Only supported for properties with a value\_type of string.
+    Only supported for properties with a `value_type` of `string`.
   * **`require_explicit_values`** (boolean)
     Whether setting properties values is mandatory
 
@@ -663,7 +663,7 @@ A user, or a user on a team, with the fine-grained permission of custom\_propert
 
 * **`regex`** (string or null)
   A regular expression (RE2 syntax) that values of the property must match.
-  Only supported for properties with a value\_type of string.
+  Only supported for properties with a `value_type` of `string`.
 
 * **`require_explicit_values`** (boolean)
   Whether setting properties values is mandatory

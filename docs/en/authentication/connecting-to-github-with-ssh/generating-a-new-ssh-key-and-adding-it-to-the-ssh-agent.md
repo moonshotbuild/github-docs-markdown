@@ -43,11 +43,11 @@ You can generate a new SSH key on your local machine. After you generate the key
 2. Paste the text below, replacing the email used in the example with your GitHub email address.
 
    ```shell
-   ssh-keygen -t ed25519 -C "your_email@example.com"
+   ssh-keygen -t ecdsa -b 384 -C "your_email@example.com"
    ```
 
    > [!NOTE]
-   > If you are using a legacy system that doesn't support the Ed25519 algorithm, use:
+   > If your system doesn't support ECDSA with the P-384 curve, use:
    >
    > ```shell
    > ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
@@ -128,7 +128,7 @@ Before adding a new SSH key to the ssh-agent to manage your keys, you should hav
      Host github.com
        AddKeysToAgent yes
        UseKeychain yes
-       IdentityFile ~/.ssh/id_ed25519
+       IdentityFile ~/.ssh/id_ecdsa
      ```
 
      > [!NOTE]
@@ -141,10 +141,10 @@ Before adding a new SSH key to the ssh-agent to manage your keys, you should hav
      >   IgnoreUnknown UseKeychain
      > ```
 
-3. Add your SSH private key to the ssh-agent and store your passphrase in the keychain. If you created your key with a different name, or if you are adding an existing key that has a different name, replace *id\_ed25519* in the command with the name of your private key file.
+3. Add your SSH private key to the ssh-agent and store your passphrase in the keychain. If you created your key with a different name, or if you are adding an existing key that has a different name, replace *id\_ecdsa* in the command with the name of your private key file.
 
    ```shell
-   ssh-add --apple-use-keychain ~/.ssh/id_ed25519
+   ssh-add --apple-use-keychain ~/.ssh/id_ecdsa
    ```
 
    > [!NOTE]
@@ -173,10 +173,10 @@ If you have [GitHub Desktop](https://desktop.github.com/) installed, you can use
    ```
 
 2. In a terminal window without elevated permissions, add your SSH private key to the ssh-agent.
-   If you created your key with a different name, or if you are adding an existing key that has a different name, replace *id\_ed25519* in the command with the name of your private key file.
+   If you created your key with a different name, or if you are adding an existing key that has a different name, replace *id\_ecdsa* in the command with the name of your private key file.
 
    ```powershell
-   ssh-add c:/Users/YOU/.ssh/id_ed25519
+   ssh-add c:/Users/YOU/.ssh/id_ecdsa
    ```
 
 3. Add the SSH public key to your account on GitHub. For more information, see [Adding a new SSH key to your GitHub account](/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
@@ -216,10 +216,10 @@ If you have [GitHub Desktop](https://desktop.github.com/) installed, you can use
 
 2. Add your SSH private key to the ssh-agent.
 
-   If you created your key with a different name, or if you are adding an existing key that has a different name, replace *id\_ed25519* in the command with the name of your private key file.
+   If you created your key with a different name, or if you are adding an existing key that has a different name, replace *id\_ecdsa* in the command with the name of your private key file.
 
    ```shell
-   ssh-add ~/.ssh/id_ed25519
+   ssh-add ~/.ssh/id_ecdsa
    ```
 
 3. Add the SSH public key to your account on GitHub. For more information, see [Adding a new SSH key to your GitHub account](/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).

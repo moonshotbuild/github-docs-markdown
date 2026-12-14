@@ -251,7 +251,7 @@ Fine-grained tokens and GitHub App user access tokens must have been granted acc
 #### Body parameters
 
 - **`role`** (string) (required)
-  The new role to grant to the collaborator. Use no_access to remove the collaborator.
+  The new role to grant to the collaborator. Use `no_access` to remove the collaborator.
   Can be one of: `reader`, `writer`, `admin`, `no_access`
 
 ### HTTP response status codes
@@ -434,7 +434,7 @@ OAuth app tokens and personal access tokens (classic) need the user scope to use
 #### Body parameters
 
 - **`actor_type`** (string) (required)
-  The type of actor (must be User for user-owned spaces; Team will be rejected).
+  The type of actor (must be `User` for user-owned spaces; `Team` will be rejected).
   Can be one of: `User`, `Team`
 
 - **`actor_identifier`** (string) (required)
@@ -500,7 +500,7 @@ OAuth app tokens and personal access tokens (classic) need the user scope to use
   The unique identifier of the Copilot Space.
 
 - **`actor_type`** (string) (required)
-  The type of actor (must be User for user-owned spaces; Team will be rejected).
+  The type of actor (must be `User` for user-owned spaces; `Team` will be rejected).
   Can be one of: `User`, `Team`
 
 - **`actor_identifier`** (string) (required)
@@ -509,7 +509,7 @@ OAuth app tokens and personal access tokens (classic) need the user scope to use
 #### Body parameters
 
 - **`role`** (string) (required)
-  The new role to grant to the collaborator. Use no_access to remove the collaborator.
+  The new role to grant to the collaborator. Use `no_access` to remove the collaborator.
   Can be one of: `reader`, `writer`, `admin`, `no_access`
 
 ### HTTP response status codes
@@ -568,7 +568,7 @@ OAuth app tokens and personal access tokens (classic) need the user scope to use
   The unique identifier of the Copilot Space.
 
 - **`actor_type`** (string) (required)
-  The type of actor (must be User for user-owned spaces; Team will be rejected).
+  The type of actor (must be `User` for user-owned spaces; `Team` will be rejected).
   Can be one of: `User`, `Team`
 
 - **`actor_identifier`** (string) (required)

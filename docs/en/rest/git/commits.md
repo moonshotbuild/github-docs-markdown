@@ -52,7 +52,7 @@ ValueDescriptionexpired\_keyThe key that made the signature is expired.not\_sign
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -66,25 +66,25 @@ ValueDescriptionexpired\_keyThe key that made the signature is expired.not\_sign
   The full SHAs of the commits that were the parents of this commit. If omitted or empty, the commit will be written as a root commit. For a single parent, an array of one SHA should be provided; for a merge commit, an array of more than one should be provided.
 
 * **`author`** (object)
-  Information about the author of the commit. By default, the author will be the authenticated user and the current date. See the author and committer object below for details.
+  Information about the author of the commit. By default, the `author` will be the authenticated user and the current date. See the `author` and `committer` object below for details.
   * **`name`** (string) (required)
     The name of the author (or committer) of the commit
   * **`email`** (string) (required)
     The email of the author (or committer) of the commit
   * **`date`** (string)
-    Indicates when this commit was authored (or committed). This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+    Indicates when this commit was authored (or committed). This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`committer`** (object)
-  Information about the person who is making the commit. By default, committer will use the information set in author. See the author and committer object below for details.
+  Information about the person who is making the commit. By default, `committer` will use the information set in `author`. See the `author` and `committer` object below for details.
   * **`name`** (string)
     The name of the author (or committer) of the commit
   * **`email`** (string)
     The email of the author (or committer) of the commit
   * **`date`** (string)
-    Indicates when this commit was authored (or committed). This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+    Indicates when this commit was authored (or committed). This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`signature`** (string)
-  The PGP signature of the commit. GitHub adds the signature to the gpgsig header of the created commit. For a commit signature to be verifiable by Git or GitHub, it must be an ASCII-armored detached PGP signature over the string commit as it would be written to the object database. To pass a signature parameter, you need to first manually create a valid PGP signature, which can be complicated. You may find it easier to use the command line to create signed commits.
+  The PGP signature of the commit. GitHub adds the signature to the `gpgsig` header of the created commit. For a commit signature to be verifiable by Git or GitHub, it must be an ASCII-armored detached PGP signature over the string commit as it would be written to the object database. To pass a `signature` parameter, you need to first manually create a valid PGP signature, which can be complicated. You may find it easier to use the command line to create signed commits.
 
 ### HTTP response status codes
 
@@ -179,7 +179,7 @@ ValueDescriptionexpired\_keyThe key that made the signature is expired.not\_sign
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`commit_sha`** (string) (required)
   The SHA of the commit.

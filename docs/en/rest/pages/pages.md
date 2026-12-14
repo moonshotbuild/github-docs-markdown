@@ -13,7 +13,7 @@ breadcrumbs:
     href: "/en/rest/pages/pages"
 ---
 
-# REST API endpoints for GitHub Pages
+# REST API endpoints for {% data variables.product.prodname_pages %}
 
 Use the REST API to interact with GitHub Pages sites and builds.
 
@@ -42,7 +42,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -106,12 +106,12 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 - **`build_type`** (string)
-  The process in which the Page will be built. Possible values are "legacy" and "workflow".
+  The process in which the Page will be built. Possible values are `"legacy"` and `"workflow"`.
   Can be one of: `legacy`, `workflow`
 
 - **`source`** (object)
@@ -119,7 +119,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   - **`branch`** (string) (required)
     The repository branch used to publish your site's source files.
   - **`path`** (string)
-    The repository directory that includes the source files for the Pages site. Allowed paths are / or /docs. Default: /
+    The repository directory that includes the source files for the Pages site. Allowed paths are `/` or `/docs`. Default: `/`
     Default: `/`
     Can be one of: `/`, `/docs`
 
@@ -176,18 +176,18 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 - **`cname`** (string or null)
-  Specify a custom domain for the repository. Sending a null value will remove the custom domain. For more about custom domains, see "Using a custom domain with GitHub Pages."
+  Specify a custom domain for the repository. Sending a `null` value will remove the custom domain. For more about custom domains, see "Using a custom domain with GitHub Pages."
 
 - **`https_enforced`** (boolean)
   Specify whether HTTPS should be enforced for the repository.
 
 - **`build_type`** (string)
-  The process by which the GitHub Pages site will be built. workflow means that the site is built by a custom GitHub Actions workflow. legacy means that the site is built by GitHub when changes are pushed to a specific branch.
+  The process by which the GitHub Pages site will be built. `workflow` means that the site is built by a custom GitHub Actions workflow. `legacy` means that the site is built by GitHub when changes are pushed to a specific branch.
   Can be one of: `legacy`, `workflow`
 
 - **`source`** (object)
@@ -195,7 +195,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   - **`branch`** (string) (required)
     The repository branch used to publish your site's source files.
   - **`path`** (string) (required)
-    The repository directory that includes the source files for the Pages site. Allowed paths are / or /docs.
+    The repository directory that includes the source files for the Pages site. Allowed paths are `/` or `/docs`.
     Can be one of: `/`, `/docs`
 
 ### HTTP response status codes
@@ -252,7 +252,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -300,7 +300,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -385,11 +385,13 @@ Build requests are limited to one concurrent build per repository and one concur
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
 - **201** - Created
+
+- **422** - Validation failed, or the endpoint has been spammed.
 
 ### Code examples
 
@@ -430,7 +432,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -506,7 +508,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`build_id`** (integer) (required)
 
@@ -552,15 +554,15 @@ The authenticated user must have write permission to the repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 - **`artifact_id`** (number)
-  The ID of an artifact that contains the .zip or .tar of static assets to deploy. The artifact belongs to the repository. Either artifact_id or artifact_url are required.
+  The ID of an artifact that contains the .zip or .tar of static assets to deploy. The artifact belongs to the repository. Either `artifact_id` or `artifact_url` are required.
 
 - **`artifact_url`** (string)
-  The URL of an artifact that contains the .zip or .tar of static assets to deploy. The artifact belongs to the repository. Either artifact_id or artifact_url are required.
+  The URL of an artifact that contains the .zip or .tar of static assets to deploy. The artifact belongs to the repository. Either `artifact_id` or `artifact_url` are required.
 
 - **`environment`** (string)
   The target environment for this GitHub Pages deployment.
@@ -632,7 +634,7 @@ The authenticated user must have read permission for the GitHub Pages site.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pages_deployment_id`** (integer or string) (required)
   The ID of the Pages deployment. You can also give the commit SHA of the deployment.
@@ -681,7 +683,7 @@ The authenticated user must have write permissions for the GitHub Pages site.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pages_deployment_id`** (integer or string) (required)
   The ID of the Pages deployment. You can also give the commit SHA of the deployment.
@@ -730,7 +732,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 

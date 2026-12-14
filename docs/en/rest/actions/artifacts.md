@@ -47,7 +47,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -121,7 +121,7 @@ If the repository is private, OAuth tokens and personal access tokens (classic) 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`artifact_id`** (integer) (required)
   The unique identifier of the artifact.
@@ -184,7 +184,7 @@ OAuth tokens and personal access tokens (classic) need the repo scope to use thi
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`artifact_id`** (integer) (required)
   The unique identifier of the artifact.
@@ -230,7 +230,7 @@ OAuth tokens and personal access tokens (classic) need the repo scope to use thi
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`artifact_id`** (integer) (required)
   The unique identifier of the artifact.
@@ -280,7 +280,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.

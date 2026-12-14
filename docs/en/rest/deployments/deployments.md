@@ -91,7 +91,7 @@ Simple filtering of deployments is available via query parameters:
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`sha`** (string)
   The SHA recorded at creation time.
@@ -102,11 +102,11 @@ Simple filtering of deployments is available via query parameters:
   Default: `none`
 
 * **`task`** (string)
-  The name of the task for the deployment (e.g., deploy or deploy:migrations).
+  The name of the task for the deployment (e.g., `deploy` or `deploy:migrations`).
   Default: `none`
 
 * **`environment`** (string or null)
-  The name of the environment that was deployed to (e.g., staging or production).
+  The name of the environment that was deployed to (e.g., `staging` or `production`).
   Default: `none`
 
 * **`per_page`** (integer)
@@ -271,7 +271,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or repo\_dep
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -279,7 +279,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or repo\_dep
   The ref to deploy. This can be a branch, tag, or SHA.
 
 * **`task`** (string)
-  Specifies a task to execute (e.g., deploy or deploy:migrations).
+  Specifies a task to execute (e.g., `deploy` or `deploy:migrations`).
   Default: `deploy`
 
 * **`auto_merge`** (boolean)
@@ -293,7 +293,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or repo\_dep
   JSON payload with extra information about the deployment.
 
 * **`environment`** (string)
-  Name for the target deployment environment (e.g., production, staging, qa).
+  Name for the target deployment environment (e.g., `production`, `staging`, `qa`).
   Default: `production`
 
 * **`description`** (string or null)
@@ -301,11 +301,11 @@ OAuth app tokens and personal access tokens (classic) need the repo or repo\_dep
   Default: \`\`
 
 * **`transient_environment`** (boolean)
-  Specifies if the given environment is specific to the deployment and will no longer exist at some point in the future. Default: false
+  Specifies if the given environment is specific to the deployment and will no longer exist at some point in the future. Default: `false`
   Default: `false`
 
 * **`production_environment`** (boolean)
-  Specifies if the given environment is one that end-users directly interact with. Default: true when environment is production and false otherwise.
+  Specifies if the given environment is one that end-users directly interact with. Default: `true` when `environment` is `production` and `false` otherwise.
 
 ### HTTP response status codes
 
@@ -433,7 +433,7 @@ GET /repos/{owner}/{repo}/deployments/{deployment_id}
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`deployment_id`** (integer) (required)
   deployment\_id parameter
@@ -488,7 +488,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or repo\_dep
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`deployment_id`** (integer) (required)
   deployment\_id parameter

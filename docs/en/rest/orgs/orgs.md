@@ -262,7 +262,7 @@ OAuth app tokens and personal access tokens (classic) need the admin:org or repo
   Can be one of: `read`, `write`, `admin`, `none`
 
 - **`members_can_create_repositories`** (boolean)
-  Whether of non-admin organization members can create repositories. Note: A parameter can override this parameter. See members_allowed_repository_creation_type in this table for details.
+  Whether of non-admin organization members can create repositories. Note: A parameter can override this parameter. See `members_allowed_repository_creation_type` in this table for details.
   Default: `true`
 
 - **`members_can_create_internal_repositories`** (boolean)
@@ -275,8 +275,8 @@ OAuth app tokens and personal access tokens (classic) need the admin:org or repo
   Whether organization members can create public repositories, which are visible to anyone. For more information, see "Restricting repository creation in your organization" in the GitHub Help documentation.
 
 - **`members_allowed_repository_creation_type`** (string)
-  Specifies which types of repositories non-admin organization members can create. private is only available to repositories that are part of an organization on GitHub Enterprise Cloud.
-  Note: This parameter is closing down and will be removed in the future. Its return value ignores internal repositories. Using this parameter overrides values set in members_can_create_repositories. See the parameter deprecation notice in the operation description for details.
+  Specifies which types of repositories non-admin organization members can create. `private` is only available to repositories that are part of an organization on GitHub Enterprise Cloud.
+  Note: This parameter is closing down and will be removed in the future. Its return value ignores internal repositories. Using this parameter overrides values set in `members_can_create_repositories`. See the parameter deprecation notice in the operation description for details.
   Can be one of: `all`, `private`, `none`
 
 - **`members_can_create_pages`** (boolean)
@@ -305,40 +305,40 @@ OAuth app tokens and personal access tokens (classic) need the admin:org or repo
   Endpoint closing down notice. Please use code security configurations instead.
   Whether GitHub Advanced Security is automatically enabled for new repositories and repositories transferred to this organization.
   To use this parameter, you must have admin permissions for the repository or be an owner or security manager for the organization that owns the repository. For more information, see "Managing security managers in your organization."
-  You can check which security and analysis features are currently enabled by using a GET /orgs/{org} request.
+  You can check which security and analysis features are currently enabled by using a `GET /orgs/{org}` request.
 
 - **`dependabot_alerts_enabled_for_new_repositories`** (boolean)
   Endpoint closing down notice. Please use code security configurations instead.
   Whether Dependabot alerts are automatically enabled for new repositories and repositories transferred to this organization.
   To use this parameter, you must have admin permissions for the repository or be an owner or security manager for the organization that owns the repository. For more information, see "Managing security managers in your organization."
-  You can check which security and analysis features are currently enabled by using a GET /orgs/{org} request.
+  You can check which security and analysis features are currently enabled by using a `GET /orgs/{org}` request.
 
 - **`dependabot_security_updates_enabled_for_new_repositories`** (boolean)
   Endpoint closing down notice. Please use code security configurations instead.
   Whether Dependabot security updates are automatically enabled for new repositories and repositories transferred to this organization.
   To use this parameter, you must have admin permissions for the repository or be an owner or security manager for the organization that owns the repository. For more information, see "Managing security managers in your organization."
-  You can check which security and analysis features are currently enabled by using a GET /orgs/{org} request.
+  You can check which security and analysis features are currently enabled by using a `GET /orgs/{org}` request.
 
 - **`dependency_graph_enabled_for_new_repositories`** (boolean)
   Endpoint closing down notice. Please use code security configurations instead.
   Whether dependency graph is automatically enabled for new repositories and repositories transferred to this organization.
   To use this parameter, you must have admin permissions for the repository or be an owner or security manager for the organization that owns the repository. For more information, see "Managing security managers in your organization."
-  You can check which security and analysis features are currently enabled by using a GET /orgs/{org} request.
+  You can check which security and analysis features are currently enabled by using a `GET /orgs/{org}` request.
 
 - **`secret_scanning_enabled_for_new_repositories`** (boolean)
   Endpoint closing down notice. Please use code security configurations instead.
   Whether secret scanning is automatically enabled for new repositories and repositories transferred to this organization.
   To use this parameter, you must have admin permissions for the repository or be an owner or security manager for the organization that owns the repository. For more information, see "Managing security managers in your organization."
-  You can check which security and analysis features are currently enabled by using a GET /orgs/{org} request.
+  You can check which security and analysis features are currently enabled by using a `GET /orgs/{org}` request.
 
 - **`secret_scanning_push_protection_enabled_for_new_repositories`** (boolean)
   Endpoint closing down notice. Please use code security configurations instead.
   Whether secret scanning push protection is automatically enabled for new repositories and repositories transferred to this organization.
   To use this parameter, you must have admin permissions for the repository or be an owner or security manager for the organization that owns the repository. For more information, see "Managing security managers in your organization."
-  You can check which security and analysis features are currently enabled by using a GET /orgs/{org} request.
+  You can check which security and analysis features are currently enabled by using a `GET /orgs/{org}` request.
 
 - **`secret_scanning_push_protection_custom_link`** (string)
-  If secret_scanning_push_protection_custom_link_enabled is true, the URL that will be displayed to contributors who are blocked from pushing a secret.
+  If `secret_scanning_push_protection_custom_link_enabled` is true, the URL that will be displayed to contributors who are blocked from pushing a secret.
 
 - **`deploy_keys_enabled_for_repositories`** (boolean)
   Controls whether or not deploy keys may be added and used for repositories in the organization.
@@ -664,7 +664,7 @@ OAuth tokens and personal access tokens (classic) need the admin:org or repo sco
   Can be one of: `all`, `none`, `selected`
 
 - **`selected_repository_ids`** (array of integers)
-  An array of repository ids for which immutable releases enforcement should be applied. You can only provide a list of repository ids when the enforced_repositories is set to selected. You can add and remove individual repositories using the Enable a selected repository for immutable releases in an organization and Disable a selected repository for immutable releases in an organization endpoints.
+  An array of repository ids for which immutable releases enforcement should be applied. You can only provide a list of repository ids when the `enforced_repositories` is set to `selected`. You can add and remove individual repositories using the Enable a selected repository for immutable releases in an organization and Disable a selected repository for immutable releases in an organization endpoints.
 
 ### HTTP response status codes
 
@@ -910,7 +910,7 @@ OAuth tokens and personal access tokens (classic) need the admin:org or repo sco
 #### Body parameters
 
 - **`selected_repository_ids`** (array of integers) (required)
-  An array of repository ids for which immutable releases enforcement should be applied. You can only provide a list of repository ids when the enforced_repositories is set to selected. You can add and remove individual repositories using the Enable a selected repository for immutable releases in an organization and Disable a selected repository for immutable releases in an organization endpoints.
+  An array of repository ids for which immutable releases enforcement should be applied. You can only provide a list of repository ids when the `enforced_repositories` is set to `selected`. You can add and remove individual repositories using the Enable a selected repository for immutable releases in an organization and Disable a selected repository for immutable releases in an organization endpoints.
 
 ### HTTP response status codes
 
@@ -1051,15 +1051,15 @@ OAuth app tokens and personal access tokens (classic) need the admin:org, write:
 
 - **`enablement`** (string) (required)
   The action to take.
-  enable_all means to enable the specified security feature for all repositories in the organization.
-  disable_all means to disable the specified security feature for all repositories in the organization.
+  `enable_all` means to enable the specified security feature for all repositories in the organization.
+  `disable_all` means to disable the specified security feature for all repositories in the organization.
   Can be one of: `enable_all`, `disable_all`
 
 #### Body parameters
 
 - **`query_suite`** (string)
-  CodeQL query suite to be used. If you specify the query_suite parameter, the default setup will be configured with this query suite only on all repositories that didn't have default setup already configured. It will not change the query suite on repositories that already have default setup configured.
-  If you don't specify any query_suite in your request, the preferred query suite of the organization will be applied.
+  CodeQL query suite to be used. If you specify the `query_suite` parameter, the default setup will be configured with this query suite only on all repositories that didn't have default setup already configured. It will not change the query suite on repositories that already have default setup configured.
+  If you don't specify any `query_suite` in your request, the preferred query suite of the organization will be applied.
   Can be one of: `default`, `extended`
 
 ### HTTP response status codes

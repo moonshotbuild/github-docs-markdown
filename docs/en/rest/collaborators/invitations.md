@@ -51,7 +51,7 @@ When authenticating as a user with admin rights to a repository, this endpoint w
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -261,7 +261,7 @@ PATCH /repos/{owner}/{repo}/invitations/{invitation_id}
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`invitation_id`** (integer) (required)
   The unique identifier of the invitation.
@@ -269,7 +269,7 @@ PATCH /repos/{owner}/{repo}/invitations/{invitation_id}
 #### Body parameters
 
 * **`permissions`** (string)
-  The permissions that the associated user will have on the repository. Valid values are read, write, maintain, triage, moderate, and admin.
+  The permissions that the associated user will have on the repository. Valid values are `read`, `write`, `maintain`, `triage`, `moderate`, and `admin`.
   Can be one of: `read`, `write`, `maintain`, `triage`, `moderate`, `admin`
 
 ### HTTP response status codes
@@ -476,7 +476,7 @@ DELETE /repos/{owner}/{repo}/invitations/{invitation_id}
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`invitation_id`** (integer) (required)
   The unique identifier of the invitation.

@@ -54,3 +54,7 @@ Build skills to help you prevent vulnerabilities and address alerts in your orga
 * [Responding to a security incident](/en/code-security/tutorials/secure-your-organization/respond-to-a-security-incident)
 
   Respond strategically to a security incident affecting organizations or repositories in your GitHub enterprise.
+
+* [Responding when a dependency or GitHub action you use is compromised](/en/code-security/tutorials/secure-your-organization/supply-chain-compromise)
+
+  Investigate a suspected compromise of a dependency or GitHub action used by your project. Determine your exposure, contain the threat, and remediate the impact.

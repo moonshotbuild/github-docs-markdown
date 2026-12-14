@@ -46,7 +46,7 @@ All prices are **per 1 million tokens**.
 
 > [!NOTE] Models with a **Long context** tier, offer extended capabilities and longer context windows. See [Supported AI models in GitHub Copilot](/en/copilot/reference/ai-models/supported-models#models-with-extended-capabilities)
 
-GPT-5.6 Sol, GPT-5.6 Luna, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6.2 Astra, and GPT-6.2 Sol include a cache write cost in addition to cached input. Earlier OpenAI models have no cache write cost.
+GPT-5.6 Sol, GPT-5.6 Luna, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6.2 Astra, GPT-6.2 Sol, and GPT-6.3 Astra include a cache write cost in addition to cached input. Earlier OpenAI models have no cache write cost.
 
 <div class="table-nowrap-first-column" role="region" aria-label="OpenAI model pricing" tabindex="0">
 
@@ -92,6 +92,10 @@ GPT-5.6 Sol, GPT-5.6 Luna, GPT-6 Astra, GPT-6 Luna, GPT-6 Sol, GPT-6.1 Sol, GPT-
 | GPT-6.2 Sol   | GA             | Powerful    | Default      | ≤ 272K                   |  $2.00 |        $0.10 |          $2.50 | $10.00 |
 |               |                |             |              |                          |        |              |                |        |
 | GPT-6.2 Sol   | GA             | Powerful    | Long context | > 272K                   |  $4.00 |        $0.20 |          $5.00 | $15.00 |
+|               |                |             |              |                          |        |              |                |        |
+| GPT-6.3 Astra | GA             | Powerful    | Default      | ≤ 272K                   |  $8.00 |        $0.40 |         $10.00 | $40.00 |
+|               |                |             |              |                          |        |              |                |        |
+| GPT-6.3 Astra | GA             | Powerful    | Long context | > 272K                   | $16.00 |        $0.80 |         $20.00 | $60.00 |
 |               |                |             |              |                          |        |              |                |        |
 
 </div>

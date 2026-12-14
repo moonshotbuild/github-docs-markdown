@@ -59,7 +59,7 @@ Please note: in order to offer meaningful security benefits, an attestation's si
 
 - **`predicate_type`** (string)
   Optional filter for fetching attestations with a given predicate type.
-  This option accepts provenance, sbom, release, or freeform text
+  This option accepts `provenance`, `sbom`, `release`, or freeform text
   for custom predicate types.
 
 ### HTTP response status codes
@@ -252,7 +252,7 @@ Results will be sorted in ascending order by repository ID.
 
 - **`predicate_type`** (string)
   Optional filter for fetching attestations with a given predicate type.
-  This option accepts provenance, sbom, release, or freeform text
+  This option accepts `provenance`, `sbom`, `release`, or freeform text
   for custom predicate types.
 
 ### HTTP response status codes
@@ -369,11 +369,11 @@ Please note: in order to offer meaningful security benefits, an attestation's si
   The organization name. The name is not case sensitive.
 
 - **`subject_digest`** (string) (required)
-  The parameter should be set to the attestation's subject's SHA256 digest, in the form sha256:HEX_DIGEST.
+  The parameter should be set to the attestation's subject's SHA256 digest, in the form `sha256:HEX_DIGEST`.
 
 - **`predicate_type`** (string)
   Optional filter for fetching attestations with a given predicate type.
-  This option accepts provenance, sbom, release, or freeform text
+  This option accepts `provenance`, `sbom`, `release`, or freeform text
   for custom predicate types.
 
 ### HTTP response status codes

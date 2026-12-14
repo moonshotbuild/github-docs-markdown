@@ -62,7 +62,7 @@ Greater than 100 MB: This endpoint is not supported.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`path`** (string) (required)
   path parameter
@@ -448,7 +448,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`path`** (string) (required)
   path parameter
@@ -470,17 +470,17 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
 - **`committer`** (object)
   The person that committed the file. Default: the authenticated user.
   - **`name`** (string) (required)
-    The name of the author or committer of the commit. You'll receive a 422 status code if name is omitted.
+    The name of the author or committer of the commit. You'll receive a `422` status code if `name` is omitted.
   - **`email`** (string) (required)
-    The email of the author or committer of the commit. You'll receive a 422 status code if email is omitted.
+    The email of the author or committer of the commit. You'll receive a `422` status code if `email` is omitted.
   - **`date`** (string)
 
 - **`author`** (object)
-  The author of the file. Default: The committer or the authenticated user if you omit committer.
+  The author of the file. Default: The `committer` or the authenticated user if you omit `committer`.
   - **`name`** (string) (required)
-    The name of the author or committer of the commit. You'll receive a 422 status code if name is omitted.
+    The name of the author or committer of the commit. You'll receive a `422` status code if `name` is omitted.
   - **`email`** (string) (required)
-    The email of the author or committer of the commit. You'll receive a 422 status code if email is omitted.
+    The email of the author or committer of the commit. You'll receive a `422` status code if `email` is omitted.
   - **`date`** (string)
 
 ### HTTP response status codes
@@ -649,7 +649,7 @@ If you use this endpoint and the "Create or update file contents" endpoint in pa
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`path`** (string) (required)
   path parameter
@@ -740,7 +740,7 @@ application/vnd.github.html+json: Returns the README in HTML. Markup languages a
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ref`** (string)
   The name of the commit/branch/tag. Default: the repository’s default branch.
@@ -812,7 +812,7 @@ application/vnd.github.html+json: Returns the README in HTML. Markup languages a
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`dir`** (string) (required)
   The alternate path to look for a README file
@@ -870,7 +870,7 @@ For private repositories, these links are temporary and expire after five minute
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ref`** (string) (required)
 
@@ -918,7 +918,7 @@ For private repositories, these links are temporary and expire after five minute
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ref`** (string) (required)
 

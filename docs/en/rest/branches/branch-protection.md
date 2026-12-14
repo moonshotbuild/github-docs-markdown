@@ -41,7 +41,7 @@ Protected branches are available in public repositories with GitHub Free and Git
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -308,7 +308,7 @@ The list of users, apps, and teams in total is limited to 100 items.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -316,11 +316,11 @@ The list of users, apps, and teams in total is limited to 100 items.
 #### Body parameters
 
 - **`required_status_checks`** (object or null) (required)
-  Require status checks to pass before merging. Set to null to disable.
+  Require status checks to pass before merging. Set to `null` to disable.
   - **`strict`** (boolean) (required)
     Require branches to be up to date before merging.
   - **`contexts`** (array of strings) (required)
-    Closing down notice: The list of status checks to require in order to merge into this branch. If any of these checks have recently been set by a particular GitHub App, they will be required to come from that app in future for the branch to merge. Use checks instead of contexts for more fine-grained control.
+    Closing down notice: The list of status checks to require in order to merge into this branch. If any of these checks have recently been set by a particular GitHub App, they will be required to come from that app in future for the branch to merge. Use `checks` instead of `contexts` for more fine-grained control.
   - **`checks`** (array of objects)
     The list of status checks to require in order to merge into this branch.
     - **`context`** (string) (required)
@@ -329,66 +329,66 @@ The list of users, apps, and teams in total is limited to 100 items.
       The ID of the GitHub App that must provide this check. Omit this field to automatically select the GitHub App that has recently provided this check, or any app if it was not set by a GitHub App. Pass -1 to explicitly allow any app to set the status.
 
 - **`enforce_admins`** (boolean or null) (required)
-  Enforce all configured restrictions for administrators. Set to true to enforce required status checks for repository administrators. Set to null to disable.
+  Enforce all configured restrictions for administrators. Set to `true` to enforce required status checks for repository administrators. Set to `null` to disable.
 
 - **`required_pull_request_reviews`** (object or null) (required)
-  Require at least one approving review on a pull request, before merging. Set to null to disable.
+  Require at least one approving review on a pull request, before merging. Set to `null` to disable.
   - **`dismissal_restrictions`** (object)
-    Specify which users, teams, and apps can dismiss pull request reviews. Pass an empty dismissal_restrictions object to disable. User and team dismissal_restrictions are only available for organization-owned repositories. Omit this parameter for personal repositories.
+    Specify which users, teams, and apps can dismiss pull request reviews. Pass an empty `dismissal_restrictions` object to disable. User and team `dismissal_restrictions` are only available for organization-owned repositories. Omit this parameter for personal repositories.
     - **`users`** (array of strings)
-      The list of user logins with dismissal access
+      The list of user `login`s with dismissal access
     - **`teams`** (array of strings)
-      The list of team slugs with dismissal access
+      The list of team `slug`s with dismissal access
     - **`apps`** (array of strings)
-      The list of app slugs with dismissal access
+      The list of app `slug`s with dismissal access
   - **`dismiss_stale_reviews`** (boolean)
-    Set to true if you want to automatically dismiss approving reviews when someone pushes a new commit.
+    Set to `true` if you want to automatically dismiss approving reviews when someone pushes a new commit.
   - **`require_code_owner_reviews`** (boolean)
     Blocks merging pull requests until code owners review them.
   - **`required_approving_review_count`** (integer)
     Specify the number of reviewers required to approve pull requests. Use a number between 1 and 6 or 0 to not require reviewers.
   - **`require_last_push_approval`** (boolean)
-    Whether the most recent push must be approved by someone other than the person who pushed it. Default: false.
+    Whether the most recent push must be approved by someone other than the person who pushed it. Default: `false`.
     Default: `false`
   - **`bypass_pull_request_allowances`** (object)
     Allow specific users, teams, or apps to bypass pull request requirements.
     - **`users`** (array of strings)
-      The list of user logins allowed to bypass pull request requirements.
+      The list of user `login`s allowed to bypass pull request requirements.
     - **`teams`** (array of strings)
-      The list of team slugs allowed to bypass pull request requirements.
+      The list of team `slug`s allowed to bypass pull request requirements.
     - **`apps`** (array of strings)
-      The list of app slugs allowed to bypass pull request requirements.
+      The list of app `slug`s allowed to bypass pull request requirements.
 
 - **`restrictions`** (object or null) (required)
-  Restrict who can push to the protected branch. User, app, and team restrictions are only available for organization-owned repositories. Set to null to disable.
+  Restrict who can push to the protected branch. User, app, and team `restrictions` are only available for organization-owned repositories. Set to `null` to disable.
   - **`users`** (array of strings) (required)
-    The list of user logins with push access
+    The list of user `login`s with push access
   - **`teams`** (array of strings) (required)
-    The list of team slugs with push access
+    The list of team `slug`s with push access
   - **`apps`** (array of strings)
-    The list of app slugs with push access
+    The list of app `slug`s with push access
 
 - **`required_linear_history`** (boolean)
-  Enforces a linear commit Git history, which prevents anyone from pushing merge commits to a branch. Set to true to enforce a linear commit history. Set to false to disable a linear commit Git history. Your repository must allow squash merging or rebase merging before you can enable a linear commit history. Default: false. For more information, see "Requiring a linear commit history" in the GitHub Help documentation.
+  Enforces a linear commit Git history, which prevents anyone from pushing merge commits to a branch. Set to `true` to enforce a linear commit history. Set to `false` to disable a linear commit Git history. Your repository must allow squash merging or rebase merging before you can enable a linear commit history. Default: `false`. For more information, see "Requiring a linear commit history" in the GitHub Help documentation.
 
 - **`allow_force_pushes`** (boolean or null)
-  Permits force pushes to the protected branch by anyone with write access to the repository. Set to true to allow force pushes. Set to false or null to block force pushes. Default: false. For more information, see "Enabling force pushes to a protected branch" in the GitHub Help documentation."
+  Permits force pushes to the protected branch by anyone with write access to the repository. Set to `true` to allow force pushes. Set to `false` or `null` to block force pushes. Default: `false`. For more information, see "Enabling force pushes to a protected branch" in the GitHub Help documentation."
 
 - **`allow_deletions`** (boolean)
-  Allows deletion of the protected branch by anyone with write access to the repository. Set to false to prevent deletion of the protected branch. Default: false. For more information, see "Enabling force pushes to a protected branch" in the GitHub Help documentation.
+  Allows deletion of the protected branch by anyone with write access to the repository. Set to `false` to prevent deletion of the protected branch. Default: `false`. For more information, see "Enabling force pushes to a protected branch" in the GitHub Help documentation.
 
 - **`block_creations`** (boolean)
-  If set to true, the restrictions branch protection settings which limits who can push will also block pushes which create new branches, unless the push is initiated by a user, team, or app which has the ability to push. Set to true to restrict new branch creation. Default: false.
+  If set to `true`, the `restrictions` branch protection settings which limits who can push will also block pushes which create new branches, unless the push is initiated by a user, team, or app which has the ability to push. Set to `true` to restrict new branch creation. Default: `false`.
 
 - **`required_conversation_resolution`** (boolean)
-  Requires all conversations on code to be resolved before a pull request can be merged into a branch that matches this rule. Set to false to disable. Default: false.
+  Requires all conversations on code to be resolved before a pull request can be merged into a branch that matches this rule. Set to `false` to disable. Default: `false`.
 
 - **`lock_branch`** (boolean)
-  Whether to set the branch as read-only. If this is true, users will not be able to push to the branch. Default: false.
+  Whether to set the branch as read-only. If this is true, users will not be able to push to the branch. Default: `false`.
   Default: `false`
 
 - **`allow_fork_syncing`** (boolean)
-  Whether users can pull changes from upstream when the branch is locked. Set to true to allow fork syncing. Set to false to prevent fork syncing. Default: false.
+  Whether users can pull changes from upstream when the branch is locked. Set to `true` to allow fork syncing. Set to `false` to prevent fork syncing. Default: `false`.
   Default: `false`
 
 ### HTTP response status codes
@@ -694,7 +694,7 @@ Protected branches are available in public repositories with GitHub Free and Git
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -740,7 +740,7 @@ Protected branches are available in public repositories with GitHub Free and Git
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -788,7 +788,7 @@ Adding admin enforcement requires admin or owner permissions to the repository a
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -835,7 +835,7 @@ Removing admin enforcement requires admin or owner permissions to the repository
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -881,7 +881,7 @@ Protected branches are available in public repositories with GitHub Free and Git
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1040,7 +1040,7 @@ Passing new arrays of users and teams replaces their previous values.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1048,16 +1048,16 @@ Passing new arrays of users and teams replaces their previous values.
 #### Body parameters
 
 - **`dismissal_restrictions`** (object)
-  Specify which users, teams, and apps can dismiss pull request reviews. Pass an empty dismissal_restrictions object to disable. User and team dismissal_restrictions are only available for organization-owned repositories. Omit this parameter for personal repositories.
+  Specify which users, teams, and apps can dismiss pull request reviews. Pass an empty `dismissal_restrictions` object to disable. User and team `dismissal_restrictions` are only available for organization-owned repositories. Omit this parameter for personal repositories.
   - **`users`** (array of strings)
-    The list of user logins with dismissal access
+    The list of user `login`s with dismissal access
   - **`teams`** (array of strings)
-    The list of team slugs with dismissal access
+    The list of team `slug`s with dismissal access
   - **`apps`** (array of strings)
-    The list of app slugs with dismissal access
+    The list of app `slug`s with dismissal access
 
 - **`dismiss_stale_reviews`** (boolean)
-  Set to true if you want to automatically dismiss approving reviews when someone pushes a new commit.
+  Set to `true` if you want to automatically dismiss approving reviews when someone pushes a new commit.
 
 - **`require_code_owner_reviews`** (boolean)
   Blocks merging pull requests until code owners have reviewed.
@@ -1066,17 +1066,17 @@ Passing new arrays of users and teams replaces their previous values.
   Specifies the number of reviewers required to approve pull requests. Use a number between 1 and 6 or 0 to not require reviewers.
 
 - **`require_last_push_approval`** (boolean)
-  Whether the most recent push must be approved by someone other than the person who pushed it. Default: false
+  Whether the most recent push must be approved by someone other than the person who pushed it. Default: `false`
   Default: `false`
 
 - **`bypass_pull_request_allowances`** (object)
   Allow specific users, teams, or apps to bypass pull request requirements.
   - **`users`** (array of strings)
-    The list of user logins allowed to bypass pull request requirements.
+    The list of user `login`s allowed to bypass pull request requirements.
   - **`teams`** (array of strings)
-    The list of team slugs allowed to bypass pull request requirements.
+    The list of team `slug`s allowed to bypass pull request requirements.
   - **`apps`** (array of strings)
-    The list of app slugs allowed to bypass pull request requirements.
+    The list of app `slug`s allowed to bypass pull request requirements.
 
 ### HTTP response status codes
 
@@ -1149,7 +1149,7 @@ Protected branches are available in public repositories with GitHub Free and Git
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1199,7 +1199,7 @@ You must enable branch protection to require signed commits.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1248,7 +1248,7 @@ When authenticated with admin or owner permissions to the repository, you can us
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1297,7 +1297,7 @@ When authenticated with admin or owner permissions to the repository, you can us
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1343,7 +1343,7 @@ Protected branches are available in public repositories with GitHub Free and Git
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1398,7 +1398,7 @@ Updating required status checks requires admin or owner permissions to the repos
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1409,7 +1409,7 @@ Updating required status checks requires admin or owner permissions to the repos
   Require branches to be up to date before merging.
 
 - **`contexts`** (array of strings)
-  Closing down notice: The list of status checks to require in order to merge into this branch. If any of these checks have recently been set by a particular GitHub App, they will be required to come from that app in future for the branch to merge. Use checks instead of contexts for more fine-grained control.
+  Closing down notice: The list of status checks to require in order to merge into this branch. If any of these checks have recently been set by a particular GitHub App, they will be required to come from that app in future for the branch to merge. Use `checks` instead of `contexts` for more fine-grained control.
 
 - **`checks`** (array of objects)
   The list of status checks to require in order to merge into this branch.
@@ -1469,7 +1469,7 @@ Protected branches are available in public repositories with GitHub Free and Git
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1513,7 +1513,7 @@ Protected branches are available in public repositories with GitHub Free and Git
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1561,7 +1561,7 @@ Protected branches are available in public repositories with GitHub Free and Git
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1624,7 +1624,7 @@ Protected branches are available in public repositories with GitHub Free and Git
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1684,7 +1684,7 @@ Protected branches are available in public repositories with GitHub Free and Git
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1748,7 +1748,7 @@ Users, apps, and teams restrictions are only available for organization-owned re
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1904,7 +1904,7 @@ Disables the ability to restrict who can push to this branch.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -1949,7 +1949,7 @@ Lists the GitHub Apps that have push access to this branch. Only GitHub Apps tha
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -2051,7 +2051,7 @@ Grants the specified apps push access for this branch. Only GitHub Apps that are
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -2110,7 +2110,7 @@ Replaces the list of apps that have push access to this branch. This removes all
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -2169,7 +2169,7 @@ Removes the ability of an app to push to this branch. Only GitHub Apps that are 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -2228,7 +2228,7 @@ Lists the teams who have push access to this branch. The list includes child tea
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -2318,7 +2318,7 @@ Grants the specified teams push access for this branch. You can also give push a
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -2377,7 +2377,7 @@ Replaces the list of teams that have push access to this branch. This removes al
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -2436,7 +2436,7 @@ Removes the ability of a team to push to this branch. You can also remove push a
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -2495,7 +2495,7 @@ Lists the people who have push access to this branch.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -2568,7 +2568,7 @@ TypeDescriptionarrayUsernames for people who can have push access. Note: The lis
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -2629,7 +2629,7 @@ TypeDescriptionarrayUsernames for people who can have push access. Note: The lis
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -2690,7 +2690,7 @@ TypeDescriptionarrayUsernames of the people who should no longer have push acces
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.

@@ -95,7 +95,7 @@ OAuth app tokens and personal access tokens (classic) need the user scope to use
   Can be one of: `text`, `date`, `single_select`, `multi_select`, `number`
 
 - **`visibility`** (string)
-  The visibility of the issue field. Can be restricted (visible only to the owner and to collaborators on the repository the field is read through) or all (visible to all users who can see issues). Defaults to restricted.
+  The visibility of the issue field. Can be `restricted` (visible only to the owner and to collaborators on the repository the field is read through) or `all` (visible to all users who can see issues). Defaults to `restricted`.
   Can be one of: `restricted`, `all`
 
 - **`options`** (array of objects or null)
@@ -206,11 +206,11 @@ need the user scope to use this endpoint.
   Description of the issue field.
 
 - **`visibility`** (string)
-  The visibility of the issue field. Can be restricted (visible only to the owner and to collaborators on the repository the field is read through) or all (visible to all users who can see issues).
+  The visibility of the issue field. Can be `restricted` (visible only to the owner and to collaborators on the repository the field is read through) or `all` (visible to all users who can see issues).
   Can be one of: `restricted`, `all`
 
 - **`options`** (array of objects)
-  Options for select fields. Only applicable when updating single_select or multi_select fields. When provided, this array replaces the entire existing set of options rather than adding to or updating individual options. To retain or update an existing option, include it in the array with its id. Options sent without an id are treated as new options and may cause existing options to be deleted and recreated.
+  Options for select fields. Only applicable when updating single_select or multi_select fields. When provided, this array replaces the entire existing set of options rather than adding to or updating individual options. To retain or update an existing option, include it in the array with its `id`. Options sent without an `id` are treated as new options and may cause existing options to be deleted and recreated.
   - **`id`** (integer)
     The id of an existing option to retain or update. Omit this when creating a new option.
   - **`name`** (string) (required)

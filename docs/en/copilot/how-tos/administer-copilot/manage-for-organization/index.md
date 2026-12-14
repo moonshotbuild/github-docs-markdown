@@ -57,6 +57,10 @@ Organization owners can subscribe to Copilot, manage Copilot for their organizat
 
   Configure which default Copilot models are available to members of your organization.
 
+* [Configuring plugins for organization teams](/en/copilot/how-tos/administer-copilot/manage-for-organization/configure-plugins-for-organization-teams)
+
+  Choose plugins that direct members of an organization team can use without repeating setup.
+
 * [Reviewing activity related to GitHub Copilot in your organization](/en/copilot/how-tos/administer-copilot/manage-for-organization/review-activity)
 
   Organization owners can review Copilot usage in their organization.

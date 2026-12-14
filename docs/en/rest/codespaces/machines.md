@@ -48,7 +48,7 @@ OAuth app tokens and personal access tokens (classic) need the codespace scope t
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`location`** (string)
   The location to check for available machines. Assigned by IP if not provided.

@@ -67,20 +67,20 @@ GitHub App installation access tokens are not supported for this endpoint.
   Default: `1`
 
 - **`sort`** (string)
-  The field to sort results by. Can be updated_at or created_at.
+  The field to sort results by. Can be `updated_at` or `created_at`.
   Default: `updated_at`
   Can be one of: `updated_at`, `created_at`
 
 - **`direction`** (string)
-  The direction to sort results. Can be asc or desc.
+  The direction to sort results. Can be `asc` or `desc`.
   Default: `desc`
   Can be one of: `asc`, `desc`
 
 - **`state`** (string)
-  Comma-separated list of task states to filter by. Can be any combination of: queued, in_progress, completed, failed, idle, waiting_for_user, timed_out, cancelled.
+  Comma-separated list of task states to filter by. Can be any combination of: `queued`, `in_progress`, `completed`, `failed`, `idle`, `waiting_for_user`, `timed_out`, `cancelled`.
 
 - **`is_archived`** (boolean)
-  Filter by archived status. When true, returns only archived tasks. When false or omitted, returns only non-archived tasks. Defaults to false.
+  Filter by archived status. When `true`, returns only archived tasks. When `false` or omitted, returns only non-archived tasks. Defaults to `false`.
   Default: `false`
 
 - **`since`** (string)
@@ -197,10 +197,10 @@ GitHub App installation access tokens are not supported for this endpoint.
   The user's prompt for the agent
 
 - **`model`** (string)
-  The model to use for this task. The allowed models may change over time and depend on the user's GitHub Copilot plan and organization policies. Currently supported values: claude-sonnet-4.6, claude-opus-4.6, gpt-5.2-codex, gpt-5.3-codex, gpt-5.4, claude-sonnet-4.5, claude-opus-4.5
+  The model to use for this task. The allowed models may change over time and depend on the user's GitHub Copilot plan and organization policies. Currently supported values: `claude-sonnet-4.6`, `claude-opus-4.6`, `gpt-5.2-codex`, `gpt-5.3-codex`, `gpt-5.4`, `claude-sonnet-4.5`, `claude-opus-4.5`
 
 - **`custom_agent`** (string)
-  Optional identifier for a custom agent to use for this task. Use the custom agent's filename without the extension - for example, for a .github/agents/performance-optimizer.agent.md custom agent, use performance-optimizer.
+  Optional identifier for a custom agent to use for this task. Use the custom agent's filename without the extension - for example, for a `.github/agents/performance-optimizer.agent.md` custom agent, use `performance-optimizer`.
 
 - **`create_pull_request`** (boolean)
   Whether to create a PR.
@@ -210,7 +210,7 @@ GitHub App installation access tokens are not supported for this endpoint.
   Base ref for new branch/PR
 
 - **`head_ref`** (string)
-  Head ref for existing branch/PR. If provided with base_ref, the agent looks up open PR context for head_ref targeting base_ref and commits to head_ref instead of creating a new branch.
+  Head ref for existing branch/PR. If provided with `base_ref`, the agent looks up open PR context for `head_ref` targeting `base_ref` and commits to `head_ref` instead of creating a new branch.
 
 ### HTTP response status codes
 
@@ -491,20 +491,20 @@ GitHub App installation access tokens are not supported for this endpoint.
   Default: `1`
 
 - **`sort`** (string)
-  The field to sort results by. Can be updated_at or created_at.
+  The field to sort results by. Can be `updated_at` or `created_at`.
   Default: `updated_at`
   Can be one of: `updated_at`, `created_at`
 
 - **`direction`** (string)
-  The direction to sort results. Can be asc or desc.
+  The direction to sort results. Can be `asc` or `desc`.
   Default: `desc`
   Can be one of: `asc`, `desc`
 
 - **`state`** (string)
-  Comma-separated list of task states to filter by. Can be any combination of: queued, in_progress, completed, failed, idle, waiting_for_user, timed_out, cancelled.
+  Comma-separated list of task states to filter by. Can be any combination of: `queued`, `in_progress`, `completed`, `failed`, `idle`, `waiting_for_user`, `timed_out`, `cancelled`.
 
 - **`is_archived`** (boolean)
-  Filter by archived status. When true, returns only archived tasks. When false or omitted, returns only non-archived tasks. Defaults to false.
+  Filter by archived status. When `true`, returns only archived tasks. When `false` or omitted, returns only non-archived tasks. Defaults to `false`.
   Default: `false`
 
 - **`since`** (string)

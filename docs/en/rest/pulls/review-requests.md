@@ -45,7 +45,7 @@ Gets the users or teams whose review is requested for a pull request. Once a req
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -156,7 +156,7 @@ This endpoint triggers notifications. Creating content too quickly using this en
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -164,10 +164,10 @@ This endpoint triggers notifications. Creating content too quickly using this en
 #### Body parameters
 
 - **`reviewers`** (array of strings)
-  An array of user logins that will be requested.
+  An array of user `login`s that will be requested.
 
 - **`team_reviewers`** (array of strings)
-  An array of team slugs that will be requested.
+  An array of team `slug`s that will be requested.
 
 ### HTTP response status codes
 
@@ -498,7 +498,7 @@ Removes review requests from a pull request for a given set of users and/or team
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -506,10 +506,10 @@ Removes review requests from a pull request for a given set of users and/or team
 #### Body parameters
 
 - **`reviewers`** (array of strings) (required)
-  An array of user logins that will be removed.
+  An array of user `login`s that will be removed.
 
 - **`team_reviewers`** (array of strings)
-  An array of team slugs that will be removed.
+  An array of team `slug`s that will be removed.
 
 ### HTTP response status codes
 
@@ -565,7 +565,7 @@ This endpoint triggers notifications. Creating content too quickly using this en
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -573,10 +573,10 @@ This endpoint triggers notifications. Creating content too quickly using this en
 #### Body parameters
 
 - **`reviewers`** (array of strings)
-  An array of user logins whose reviews will be rerequested.
+  An array of user `login`s whose reviews will be rerequested.
 
 - **`team_reviewers`** (array of strings)
-  An array of team slugs whose reviews will be rerequested.
+  An array of team `slug`s whose reviews will be rerequested.
 
 ### HTTP response status codes
 

@@ -49,10 +49,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -109,16 +109,16 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 #### Body parameters
 
 * **`name`** (string) (required)
   The name pattern that branches or tags must match in order to deploy to the environment.
-  Wildcard characters will not match /. For example, to match branches that begin with release/ and contain an additional single slash, use release/*/*.
+  Wildcard characters will not match `/`. For example, to match branches that begin with `release/` and contain an additional single slash, use `release/*/*`.
   For more information about pattern matching syntax, see the Ruby File.fnmatch documentation.
 
 * **`type`** (string)
@@ -220,10 +220,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 * **`branch_policy_id`** (integer) (required)
   The unique identifier of the branch policy.
@@ -270,10 +270,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 * **`branch_policy_id`** (integer) (required)
   The unique identifier of the branch policy.
@@ -282,7 +282,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
 
 * **`name`** (string) (required)
   The name pattern that branches must match in order to deploy to the environment.
-  Wildcard characters will not match /. For example, to match branches that begin with release/ and contain an additional single slash, use release/*/*.
+  Wildcard characters will not match `/`. For example, to match branches that begin with `release/` and contain an additional single slash, use `release/*/*`.
   For more information about pattern matching syntax, see the Ruby File.fnmatch documentation.
 
 ### HTTP response status codes
@@ -330,10 +330,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 * **`branch_policy_id`** (integer) (required)
   The unique identifier of the branch policy.

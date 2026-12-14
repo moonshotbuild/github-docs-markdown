@@ -42,7 +42,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -131,7 +131,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`finding_number`** (integer) (required)
   The number that identifies a finding.
@@ -203,7 +203,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -259,7 +259,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -276,7 +276,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
 
 - **`languages`** (array of strings)
   Languages to be analyzed.
-  Supported values are: csharp, go, java-kotlin, javascript-typescript, python, ruby
+  Supported values are: `csharp`, `go`, `java-kotlin`, `javascript-typescript`, `python`, `ruby`
 
 - **`ai_findings_option`** (string)
   Whether AI findings run for Code Quality on this repository.

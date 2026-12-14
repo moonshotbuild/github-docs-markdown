@@ -41,20 +41,20 @@ Lists milestones for a repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`state`** (string)
-  The state of the milestone. Either open, closed, or all.
+  The state of the milestone. Either `open`, `closed`, or `all`.
   Default: `open`
   Can be one of: `open`, `closed`, `all`
 
 - **`sort`** (string)
-  What to sort results by. Either due_on or completeness.
+  What to sort results by. Either `due_on` or `completeness`.
   Default: `due_on`
   Can be one of: `due_on`, `completeness`
 
 - **`direction`** (string)
-  The direction of the sort. Either asc or desc.
+  The direction of the sort. Either `asc` or `desc`.
   Default: `asc`
   Can be one of: `asc`, `desc`
 
@@ -149,7 +149,7 @@ Creates a milestone.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -157,7 +157,7 @@ Creates a milestone.
   The title of the milestone.
 
 - **`state`** (string)
-  The state of the milestone. Either open or closed.
+  The state of the milestone. Either `open` or `closed`.
   Default: `open`
   Can be one of: `open`, `closed`
 
@@ -165,7 +165,7 @@ Creates a milestone.
   A description of the milestone.
 
 - **`due_on`** (string)
-  The milestone due date. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The milestone due date. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 ### HTTP response status codes
 
@@ -257,7 +257,7 @@ Gets a milestone using the given milestone number.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`milestone_number`** (integer) (required)
   The number that identifies the milestone.
@@ -303,7 +303,7 @@ PATCH /repos/{owner}/{repo}/milestones/{milestone_number}
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`milestone_number`** (integer) (required)
   The number that identifies the milestone.
@@ -314,7 +314,7 @@ PATCH /repos/{owner}/{repo}/milestones/{milestone_number}
   The title of the milestone.
 
 - **`state`** (string)
-  The state of the milestone. Either open or closed.
+  The state of the milestone. Either `open` or `closed`.
   Default: `open`
   Can be one of: `open`, `closed`
 
@@ -322,7 +322,7 @@ PATCH /repos/{owner}/{repo}/milestones/{milestone_number}
   A description of the milestone.
 
 - **`due_on`** (string)
-  The milestone due date. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The milestone due date. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 ### HTTP response status codes
 
@@ -371,7 +371,7 @@ Deletes a milestone using the given milestone number.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`milestone_number`** (integer) (required)
   The number that identifies the milestone.

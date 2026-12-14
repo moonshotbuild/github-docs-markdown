@@ -43,7 +43,7 @@ Artifact attestations are meant to be created using the attest action. For more 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -161,7 +161,7 @@ Please note: in order to offer meaningful security benefits, an attestation's si
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -174,11 +174,11 @@ Please note: in order to offer meaningful security benefits, an attestation's si
   A cursor, as given in the Link header. If specified, the query only searches for results after this cursor. For more information, see "Using pagination in the REST API."
 
 - **`subject_digest`** (string) (required)
-  The parameter should be set to the attestation's subject's SHA256 digest, in the form sha256:HEX_DIGEST.
+  The parameter should be set to the attestation's subject's SHA256 digest, in the form `sha256:HEX_DIGEST`.
 
 - **`predicate_type`** (string)
   Optional filter for fetching attestations with a given predicate type.
-  This option accepts provenance, sbom, release, or freeform text
+  This option accepts `provenance`, `sbom`, `release`, or freeform text
   for custom predicate types.
 
 ### HTTP response status codes

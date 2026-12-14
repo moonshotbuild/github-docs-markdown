@@ -50,7 +50,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
 #### Path and query parameters
 
 - **`filter`** (string)
-  Indicates which sorts of issues to return. assigned means issues assigned to you. created means issues created by you. mentioned means issues mentioning you. subscribed means issues you're subscribed to updates for. all or repos means all issues you can see, regardless of participation or creation.
+  Indicates which sorts of issues to return. `assigned` means issues assigned to you. `created` means issues created by you. `mentioned` means issues mentioning you. `subscribed` means issues you're subscribed to updates for. `all` or `repos` means all issues you can see, regardless of participation or creation.
   Default: `assigned`
   Can be one of: `assigned`, `created`, `mentioned`, `subscribed`, `repos`, `all`
 
@@ -60,7 +60,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Can be one of: `open`, `closed`, `all`
 
 - **`labels`** (string)
-  A list of comma separated label names. Example: bug,ui,@high
+  A list of comma separated label names. Example: `bug,ui,@high`
 
 - **`sort`** (string)
   What to sort results by.
@@ -73,7 +73,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Can be one of: `asc`, `desc`
 
 - **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`collab`** (boolean)
 
@@ -469,7 +469,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The organization name. The name is not case sensitive.
 
 - **`filter`** (string)
-  Indicates which sorts of issues to return. assigned means issues assigned to you. created means issues created by you. mentioned means issues mentioning you. subscribed means issues you're subscribed to updates for. all or repos means all issues you can see, regardless of participation or creation.
+  Indicates which sorts of issues to return. `assigned` means issues assigned to you. `created` means issues created by you. `mentioned` means issues mentioning you. `subscribed` means issues you're subscribed to updates for. `all` or `repos` means all issues you can see, regardless of participation or creation.
   Default: `assigned`
   Can be one of: `assigned`, `created`, `mentioned`, `subscribed`, `repos`, `all`
 
@@ -479,7 +479,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Can be one of: `open`, `closed`, `all`
 
 - **`labels`** (string)
-  A list of comma separated label names. Example: bug,ui,@high
+  A list of comma separated label names. Example: `bug,ui,@high`
 
 - **`type`** (string)
   Can be the name of an issue type.
@@ -495,7 +495,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Can be one of: `asc`, `desc`
 
 - **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -558,10 +558,10 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`milestone`** (string)
-  If an integer is passed, it should refer to a milestone by its number field. If the string * is passed, issues with any milestone are accepted. If the string none is passed, issues without milestones are returned.
+  If an `integer` is passed, it should refer to a milestone by its `number` field. If the string `*` is passed, issues with any milestone are accepted. If the string `none` is passed, issues without milestones are returned.
 
 - **`state`** (string)
   Indicates the state of the issues to return.
@@ -569,10 +569,10 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Can be one of: `open`, `closed`, `all`
 
 - **`assignee`** (string)
-  Can be the name of a user. Pass in none for issues with no assigned user, and * for issues assigned to any user.
+  Can be the name of a user. Pass in `none` for issues with no assigned user, and `*` for issues assigned to any user.
 
 - **`type`** (string)
-  Can be the name of an issue type. If the string * is passed, issues with any type are accepted. If the string none is passed, issues without type are returned.
+  Can be the name of an issue type. If the string `*` is passed, issues with any type are accepted. If the string `none` is passed, issues without type are returned.
 
 - **`creator`** (string)
   The user that created the issue.
@@ -581,17 +581,17 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   A user that's mentioned in the issue.
 
 - **`issue_field_values`** (string)
-  A comma-separated list of issue field filters in field_slug:value format.
+  A comma-separated list of issue field filters in `field_slug:value` format.
   Only issues matching all specified field values are returned.
   Requires issue fields to be enabled for the repository. Supports both
   user-owned and organization-owned repositories. Field availability depends
   on the owner's issue field visibility settings and the caller's access.
-  For example, priority:Urgent,severity:High filters
-  issues where the priority field is Urgent AND the severity field is
-  High.
+  For example, `priority:Urgent,severity:High` filters
+  issues where the `priority` field is `Urgent` AND the `severity` field is
+  `High`.
 
 - **`labels`** (string)
-  A list of comma separated label names. Example: bug,ui,@high
+  A list of comma separated label names. Example: `bug,ui,@high`
 
 - **`sort`** (string)
   What to sort results by.
@@ -604,7 +604,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Can be one of: `asc`, `desc`
 
 - **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -669,7 +669,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -680,10 +680,10 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The contents of the issue.
 
 - **`status`** (string)
-  The initial status of the issue. Can be Backlog, Todo, In progress, or In review. If omitted, the issue starts in Backlog. If you do not have permission to set the status, the supplied value is ignored and the issue starts in Backlog. Cannot be null or an empty string. Ignored when issue statuses aren't available in the repository. Issue statuses are in public preview and subject to change.
+  The initial status of the issue. Can be `Draft`, `Backlog`, `Todo`, `In progress`, or `In review`. If omitted, the issue starts in `Backlog`. If you do not have permission to set the status, the supplied value is ignored and the issue starts in `Backlog`. Cannot be `null` or an empty string. Ignored when issue statuses aren't available in the repository. Issue statuses are in public preview and subject to change.
 
 - **`milestone`** (null or string or integer)
-  The number of the milestone to associate this issue with. NOTE: Only users with push access can set the milestone for new issues. The milestone is silently dropped otherwise.
+  The `number` of the milestone to associate this issue with. NOTE: Only users with push access can set the milestone for new issues. The milestone is silently dropped otherwise.
 
 - **`labels`** (array)
   Labels to associate with this issue. NOTE: Only users with push access can set labels for new issues. Labels are silently dropped otherwise.
@@ -1103,7 +1103,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -1177,7 +1177,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -1195,23 +1195,23 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Can be one of: `open`, `closed`
 
 - **`status`** (string)
-  The status to give the issue. Can be Backlog, Todo, In progress, In review, Done, Not planned, or Duplicate. If omitted, the current status is preserved unless state or state_reason changes. Setting a status also updates state and state_reason as needed. If provided, state and state_reason must be consistent with the requested status. Changing the status to Duplicate requires duplicate_issue_id. Cannot be null or an empty string. The status and other applied field changes are saved together. If the status cannot be saved, those field changes are rolled back. Ignored when issue statuses aren't available in the repository. Issue statuses are in public preview and subject to change.
+  The status to give the issue. Can be `Draft`, `Backlog`, `Todo`, `In progress`, `In review`, `Done`, `Not planned`, or `Duplicate`. If omitted, the current status is preserved unless `state` or `state_reason` changes. Setting a status also updates `state` and `state_reason` as needed. If provided, `state` and `state_reason` must be consistent with the requested status. Changing the status to `Duplicate` requires `duplicate_issue_id`. Cannot be `null` or an empty string. The status and other applied field changes are saved together. If the status cannot be saved, those field changes are rolled back. Ignored when issue statuses aren't available in the repository. Issue statuses are in public preview and subject to change.
 
 - **`state_reason`** (string or null)
-  The reason for the state change. Ignored unless state is changed.
+  The reason for the state change. Ignored unless `state` is changed.
   Can be one of: `completed`, `not_planned`, `duplicate`, `reopened`, `null`
 
 - **`duplicate_issue_id`** (integer)
-  The ID of the issue that this issue duplicates, used when marking this issue as a duplicate with status: Duplicate or state_reason: duplicate. The issue must exist and be accessible to the authenticated user.
+  The ID of the issue that this issue duplicates, used when marking this issue as a duplicate with `status: Duplicate` or `state_reason: duplicate`. The issue must exist and be accessible to the authenticated user.
 
 - **`milestone`** (null or string or integer)
-  The number of the milestone to associate this issue with or use null to remove the current milestone. Only users with push access can set the milestone for issues. Without push access to the repository, milestone changes are silently dropped.
+  The `number` of the milestone to associate this issue with or use `null` to remove the current milestone. Only users with push access can set the milestone for issues. Without push access to the repository, milestone changes are silently dropped.
 
 - **`labels`** (array)
-  Labels to associate with this issue. Pass one or more labels to replace the set of labels on this issue. Send an empty array ([]) to clear all labels from the issue. Only users with push access can set labels for issues. Without push access to the repository, label changes are silently dropped.
+  Labels to associate with this issue. Pass one or more labels to replace the set of labels on this issue. Send an empty array (`[]`) to clear all labels from the issue. Only users with push access can set labels for issues. Without push access to the repository, label changes are silently dropped.
 
 - **`assignees`** (array)
-  Usernames to assign to this issue. Pass one or more user logins to replace the set of assignees on this issue. Send an empty array ([]) to clear all assignees from the issue. Only users with push access can set assignees for new issues. Without push access to the repository, assignee changes are silently dropped.
+  Usernames to assign to this issue. Pass one or more user logins to replace the set of assignees on this issue. Send an empty array (`[]`) to clear all assignees from the issue. Only users with push access can set assignees for new issues. Without push access to the repository, assignee changes are silently dropped.
 
 - **`issue_field_values`** (array of objects)
   An array of issue field values to set on this issue. Each field value must include the field ID and the value to set. Only users with push access can set field values for issues
@@ -1222,7 +1222,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   - **`rationale`** (string)
     Optional reasoning for setting this field value.
   - **`suggest`** (boolean)
-    If true, the change is stored as a pending suggestion for human review rather than applied directly.
+    If `true`, the change is stored as a pending suggestion for human review rather than applied directly.
   - **`confidence`** (string)
     The confidence level for this field value choice.
     Can be one of: `low`, `medium`, `high`
@@ -1661,7 +1661,7 @@ Note that, if you choose not to pass any parameters, you'll need to set Content-
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -1671,10 +1671,10 @@ Note that, if you choose not to pass any parameters, you'll need to set Content-
 - **`lock_reason`** (string)
   The reason for locking the issue or pull request conversation. Lock will fail if you don't use one of these reasons:
 
-  off-topic
-  too heated
-  resolved
-  spam
+  `off-topic`
+  `too heated`
+  `resolved`
+  `spam`
   Can be one of: `off-topic`, `too heated`, `resolved`, `spam`
 
 ### HTTP response status codes
@@ -1727,7 +1727,7 @@ Users with push access can unlock an issue's conversation.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -1781,7 +1781,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -1850,7 +1850,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -1923,7 +1923,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -1985,7 +1985,7 @@ Requires triage access to the repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -2070,7 +2070,7 @@ Requires triage access to the repository. Approving a suggestion also requires p
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -2142,7 +2142,7 @@ Requires triage access to the repository. This endpoint only supports issues, no
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -2204,7 +2204,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
 #### Path and query parameters
 
 - **`filter`** (string)
-  Indicates which sorts of issues to return. assigned means issues assigned to you. created means issues created by you. mentioned means issues mentioning you. subscribed means issues you're subscribed to updates for. all or repos means all issues you can see, regardless of participation or creation.
+  Indicates which sorts of issues to return. `assigned` means issues assigned to you. `created` means issues created by you. `mentioned` means issues mentioning you. `subscribed` means issues you're subscribed to updates for. `all` or `repos` means all issues you can see, regardless of participation or creation.
   Default: `assigned`
   Can be one of: `assigned`, `created`, `mentioned`, `subscribed`, `repos`, `all`
 
@@ -2214,7 +2214,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Can be one of: `open`, `closed`, `all`
 
 - **`labels`** (string)
-  A list of comma separated label names. Example: bug,ui,@high
+  A list of comma separated label names. Example: `bug,ui,@high`
 
 - **`sort`** (string)
   What to sort results by.
@@ -2227,7 +2227,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Can be one of: `asc`, `desc`
 
 - **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."

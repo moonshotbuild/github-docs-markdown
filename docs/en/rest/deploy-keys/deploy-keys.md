@@ -56,7 +56,7 @@ GET /repos/{owner}/{repo}/keys
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -118,7 +118,7 @@ You can create a read-only deploy key.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -129,7 +129,7 @@ You can create a read-only deploy key.
   The contents of the key.
 
 * **`read_only`** (boolean)
-  If true, the key will only be able to read repository contents. Otherwise, the key will be able to read and write.
+  If `true`, the key will only be able to read repository contents. Otherwise, the key will be able to read and write.
   Deploy keys with write access can perform the same actions as an organization member with admin access, or a collaborator on a personal repository. For more information, see "Repository permission levels for an organization" and "Permission levels for a user account repository."
 
 ### HTTP response status codes
@@ -187,7 +187,7 @@ GET /repos/{owner}/{repo}/keys/{key_id}
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`key_id`** (integer) (required)
   The unique identifier of the key.
@@ -235,7 +235,7 @@ Deploy keys are immutable. If you need to update a key, remove the key and creat
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`key_id`** (integer) (required)
   The unique identifier of the key.

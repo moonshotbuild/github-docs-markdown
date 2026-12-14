@@ -53,7 +53,7 @@ Users with pull access can view deployment statuses for a deployment:
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`deployment_id`** (integer) (required)
   deployment\_id parameter
@@ -183,7 +183,7 @@ OAuth app tokens and personal access tokens (classic) need the repo\_deployment 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`deployment_id`** (integer) (required)
   deployment\_id parameter
@@ -191,18 +191,18 @@ OAuth app tokens and personal access tokens (classic) need the repo\_deployment 
 #### Body parameters
 
 * **`state`** (string) (required)
-  The state of the status. When you set a transient deployment to inactive, the deployment will be shown as destroyed in GitHub.
+  The state of the status. When you set a transient deployment to `inactive`, the deployment will be shown as `destroyed` in GitHub.
   Can be one of: `error`, `failure`, `inactive`, `in_progress`, `queued`, `pending`, `success`
 
 * **`target_url`** (string)
   The target URL to associate with this status. This URL should contain output to keep the user updated while the task is running or serve as historical information for what happened in the deployment.
   Note
 
-  It's recommended to use the log\_url parameter, which replaces target\_url.
+  It's recommended to use the `log_url` parameter, which replaces `target_url`.
   Default: \`\`
 
 * **`log_url`** (string)
-  The full URL of the deployment's output. This parameter replaces target\_url. We will continue to accept target\_url to support legacy uses, but we recommend replacing target\_url with log\_url. Setting log\_url will automatically set target\_url to the same value. Default: ""
+  The full URL of the deployment's output. This parameter replaces `target_url`. We will continue to accept `target_url` to support legacy uses, but we recommend replacing `target_url` with `log_url`. Setting `log_url` will automatically set `target_url` to the same value. Default: `""`
   Default: \`\`
 
 * **`description`** (string)
@@ -210,14 +210,14 @@ OAuth app tokens and personal access tokens (classic) need the repo\_deployment 
   Default: \`\`
 
 * **`environment`** (string)
-  Name for the target deployment environment, which can be changed when setting a deploy status. For example, production, staging, or qa. If not defined, the environment of the previous status on the deployment will be used, if it exists. Otherwise, the environment of the deployment will be used.
+  Name for the target deployment environment, which can be changed when setting a deploy status. For example, `production`, `staging`, or `qa`. If not defined, the environment of the previous status on the deployment will be used, if it exists. Otherwise, the environment of the deployment will be used.
 
 * **`environment_url`** (string)
-  Sets the URL for accessing your environment. Default: ""
+  Sets the URL for accessing your environment. Default: `""`
   Default: \`\`
 
 * **`auto_inactive`** (boolean)
-  Adds a new inactive status to all prior non-transient, non-production environment deployments with the same repository and environment name as the created status's deployment. An inactive status is only added to deployments that had a success state. Default: true
+  Adds a new `inactive` status to all prior non-transient, non-production environment deployments with the same repository and `environment` name as the created status's deployment. An `inactive` status is only added to deployments that had a `success` state. Default: `true`
 
 ### HTTP response status codes
 
@@ -339,7 +339,7 @@ Users with pull access can view a deployment status for a deployment:
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`deployment_id`** (integer) (required)
   deployment\_id parameter

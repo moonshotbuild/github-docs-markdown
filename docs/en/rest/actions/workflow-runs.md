@@ -46,7 +46,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`job_id`** (integer) (required)
   The unique identifier of the job.
@@ -105,19 +105,19 @@ This endpoint will return up to 1,000 results for each search when using the fol
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`actor`** (string)
-  Returns someone's workflow runs. Use the login for the user who created the push associated with the check suite or workflow run.
+  Returns someone's workflow runs. Use the login for the user who created the `push` associated with the check suite or workflow run.
 
 * **`branch`** (string)
-  Returns workflow runs associated with a branch. Use the name of the branch of the push.
+  Returns workflow runs associated with a branch. Use the name of the branch of the `push`.
 
 * **`event`** (string)
-  Returns workflow run triggered by the event you specify. For example, push, pull\_request or issue. For more information, see "Events that trigger workflows."
+  Returns workflow run triggered by the event you specify. For example, `push`, `pull_request` or `issue`. For more information, see "Events that trigger workflows."
 
 * **`status`** (string)
-  Returns workflow runs with the check run status or conclusion that you specify. For example, a conclusion can be success or a status can be in\_progress. Only GitHub Actions can set a status of waiting, pending, or requested.
+  Returns workflow runs with the check run `status` or `conclusion` that you specify. For example, a conclusion can be `success` or a status can be `in_progress`. Only GitHub Actions can set a status of `waiting`, `pending`, or `requested`.
   Can be one of: `completed`, `action_required`, `cancelled`, `failure`, `neutral`, `skipped`, `stale`, `success`, `timed_out`, `in_progress`, `queued`, `requested`, `waiting`, `pending`
 
 * **`per_page`** (integer)
@@ -132,14 +132,14 @@ This endpoint will return up to 1,000 results for each search when using the fol
   Returns workflow runs created within the given date-time range. For more information on the syntax, see "Understanding the search syntax."
 
 * **`exclude_pull_requests`** (boolean)
-  If true pull requests are omitted from the response (empty array).
+  If `true` pull requests are omitted from the response (empty array).
   Default: `false`
 
 * **`check_suite_id`** (integer)
-  Returns workflow runs with the check\_suite\_id that you specify.
+  Returns workflow runs with the `check_suite_id` that you specify.
 
 * **`head_sha`** (string)
-  Only returns workflow runs that are associated with the specified head\_sha.
+  Only returns workflow runs that are associated with the specified `head_sha`.
 
 ### HTTP response status codes
 
@@ -401,13 +401,13 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
 
 * **`exclude_pull_requests`** (boolean)
-  If true pull requests are omitted from the response (empty array).
+  If `true` pull requests are omitted from the response (empty array).
   Default: `false`
 
 ### HTTP response status codes
@@ -669,7 +669,7 @@ If the repository is private, OAuth tokens and personal access tokens (classic) 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -714,7 +714,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -795,7 +795,7 @@ OAuth tokens and personal access tokens (classic) need the repo scope to use thi
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -845,7 +845,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -854,7 +854,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The attempt number of the workflow run.
 
 * **`exclude_pull_requests`** (boolean)
-  If true pull requests are omitted from the response (empty array).
+  If `true` pull requests are omitted from the response (empty array).
   Default: `false`
 
 ### HTTP response status codes
@@ -901,7 +901,7 @@ If the repository is private, OAuth tokens and personal access tokens (classic) 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -949,7 +949,7 @@ OAuth tokens and personal access tokens (classic) need the repo scope to use thi
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -1000,7 +1000,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -1063,7 +1063,7 @@ OAuth tokens and personal access tokens (classic) need the repo scope to use thi
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -1112,7 +1112,7 @@ If the repository is private, OAuth tokens and personal access tokens (classic) 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -1157,7 +1157,7 @@ OAuth tokens and personal access tokens (classic) need the repo scope to use thi
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -1207,7 +1207,7 @@ If the repository is private, OAuth tokens and personal access tokens (classic) 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -1333,7 +1333,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -1477,7 +1477,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -1528,7 +1528,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -1584,7 +1584,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -1652,22 +1652,22 @@ This endpoint will return up to 1,000 results for each search when using the fol
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`workflow_id`** (integer or string) (required)
   The ID of the workflow. You can also pass the workflow file name as a string.
 
 * **`actor`** (string)
-  Returns someone's workflow runs. Use the login for the user who created the push associated with the check suite or workflow run.
+  Returns someone's workflow runs. Use the login for the user who created the `push` associated with the check suite or workflow run.
 
 * **`branch`** (string)
-  Returns workflow runs associated with a branch. Use the name of the branch of the push.
+  Returns workflow runs associated with a branch. Use the name of the branch of the `push`.
 
 * **`event`** (string)
-  Returns workflow run triggered by the event you specify. For example, push, pull\_request or issue. For more information, see "Events that trigger workflows."
+  Returns workflow run triggered by the event you specify. For example, `push`, `pull_request` or `issue`. For more information, see "Events that trigger workflows."
 
 * **`status`** (string)
-  Returns workflow runs with the check run status or conclusion that you specify. For example, a conclusion can be success or a status can be in\_progress. Only GitHub Actions can set a status of waiting, pending, or requested.
+  Returns workflow runs with the check run `status` or `conclusion` that you specify. For example, a conclusion can be `success` or a status can be `in_progress`. Only GitHub Actions can set a status of `waiting`, `pending`, or `requested`.
   Can be one of: `completed`, `action_required`, `cancelled`, `failure`, `neutral`, `skipped`, `stale`, `success`, `timed_out`, `in_progress`, `queued`, `requested`, `waiting`, `pending`
 
 * **`per_page`** (integer)
@@ -1682,14 +1682,14 @@ This endpoint will return up to 1,000 results for each search when using the fol
   Returns workflow runs created within the given date-time range. For more information on the syntax, see "Understanding the search syntax."
 
 * **`exclude_pull_requests`** (boolean)
-  If true pull requests are omitted from the response (empty array).
+  If `true` pull requests are omitted from the response (empty array).
   Default: `false`
 
 * **`check_suite_id`** (integer)
-  Returns workflow runs with the check\_suite\_id that you specify.
+  Returns workflow runs with the `check_suite_id` that you specify.
 
 * **`head_sha`** (string)
-  Only returns workflow runs that are associated with the specified head\_sha.
+  Only returns workflow runs that are associated with the specified `head_sha`.
 
 ### HTTP response status codes
 

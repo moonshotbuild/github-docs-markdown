@@ -45,7 +45,7 @@ Information about published releases are available to everyone. Only users with 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -177,7 +177,7 @@ This endpoint triggers notifications. Creating content too quickly using this en
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -194,22 +194,22 @@ This endpoint triggers notifications. Creating content too quickly using this en
   Text describing the contents of the tag.
 
 - **`draft`** (boolean)
-  true to create a draft (unpublished) release, false to create a published one.
+  `true` to create a draft (unpublished) release, `false` to create a published one.
   Default: `false`
 
 - **`prerelease`** (boolean)
-  true to identify the release as a prerelease. false to identify the release as a full release.
+  `true` to identify the release as a prerelease. `false` to identify the release as a full release.
   Default: `false`
 
 - **`discussion_category_name`** (string)
   If specified, a discussion of the specified category is created and linked to the release. The value must be a category that already exists in the repository. For more information, see "Managing categories for discussions in your repository."
 
 - **`generate_release_notes`** (boolean)
-  Whether to automatically generate the name and body for this release. If name is specified, the specified name will be used; otherwise, a name will be automatically generated. If body is specified, the body will be pre-pended to the automatically generated notes.
+  Whether to automatically generate the name and body for this release. If `name` is specified, the specified name will be used; otherwise, a name will be automatically generated. If `body` is specified, the body will be pre-pended to the automatically generated notes.
   Default: `false`
 
 - **`make_latest`** (string)
-  Specifies whether this release should be set as the latest release for the repository. Drafts and prereleases cannot be set as latest. Defaults to true for newly published releases. legacy specifies that the latest release should be determined based on the release creation date and higher semantic version.
+  Specifies whether this release should be set as the latest release for the repository. Drafts and prereleases cannot be set as latest. Defaults to `true` for newly published releases. `legacy` specifies that the latest release should be determined based on the release creation date and higher semantic version.
   Default: `true`
   Can be one of: `true`, `false`, `legacy`
 
@@ -339,7 +339,7 @@ Generate a name and body describing a release. The body content will be markdown
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -406,7 +406,7 @@ The latest release is the most recent non-prerelease, non-draft release, sorted 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -451,7 +451,7 @@ Get a published release with the specified tag.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`tag`** (string) (required)
   tag parameter
@@ -502,7 +502,7 @@ This returns an upload_url key corresponding to the endpoint for uploading relea
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`release_id`** (integer) (required)
   The unique identifier of the release.
@@ -555,7 +555,7 @@ OAuth app tokens and personal access tokens (classic) need the workflow scope wh
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`release_id`** (integer) (required)
   The unique identifier of the release.
@@ -575,13 +575,13 @@ OAuth app tokens and personal access tokens (classic) need the workflow scope wh
   Text describing the contents of the tag.
 
 - **`draft`** (boolean)
-  true makes the release a draft, and false publishes the release.
+  `true` makes the release a draft, and `false` publishes the release.
 
 - **`prerelease`** (boolean)
-  true to identify the release as a prerelease, false to identify the release as a full release.
+  `true` to identify the release as a prerelease, `false` to identify the release as a full release.
 
 - **`make_latest`** (string)
-  Specifies whether this release should be set as the latest release for the repository. Drafts and prereleases cannot be set as latest. Defaults to true for newly published releases. legacy specifies that the latest release should be determined based on the release creation date and higher semantic version.
+  Specifies whether this release should be set as the latest release for the repository. Drafts and prereleases cannot be set as latest. Defaults to `true` for newly published releases. `legacy` specifies that the latest release should be determined based on the release creation date and higher semantic version.
   Default: `true`
   Can be one of: `true`, `false`, `legacy`
 
@@ -639,7 +639,7 @@ Users with push access to the repository can delete a release.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`release_id`** (integer) (required)
   The unique identifier of the release.

@@ -192,18 +192,18 @@ and "Best practices for using the REST API."
 #### Body parameters
 
 - **`invitee_id`** (integer)
-  Required unless you provide email. GitHub user ID for the person you are inviting.
+  Required unless you provide `email`. GitHub user ID for the person you are inviting.
 
 - **`email`** (string)
-  Required unless you provide invitee_id. Email address of the person you are inviting, which can be an existing GitHub user.
+  Required unless you provide `invitee_id`. Email address of the person you are inviting, which can be an existing GitHub user.
 
 - **`role`** (string)
   The role for the new member.
 
-  admin - Organization owners with full administrative rights to the organization and complete access to all repositories and teams.
-  direct_member - Non-owner organization members with ability to see other members and join teams by invitation.
-  billing_manager - Non-owner organization members with ability to manage the billing settings of your organization.
-  reinstate - The previous role assigned to the invitee before they were removed from your organization. Can be one of the roles listed above. Only works if the invitee was previously part of your organization.
+  `admin` - Organization owners with full administrative rights to the organization and complete access to all repositories and teams.
+  `direct_member` - Non-owner organization members with ability to see other members and join teams by invitation.
+  `billing_manager` - Non-owner organization members with ability to manage the billing settings of your organization.
+  `reinstate` - The previous role assigned to the invitee before they were removed from your organization. Can be one of the roles listed above. Only works if the invitee was previously part of your organization.
   Default: `direct_member`
   Can be one of: `admin`, `direct_member`, `billing_manager`, `reinstate`
 
@@ -436,7 +436,7 @@ List all users who are members of an organization. If the authenticated user is 
   The organization name. The name is not case sensitive.
 
 - **`filter`** (string)
-  Filter members returned in the list. 2fa_disabled means that only members without two-factor authentication enabled will be returned. 2fa_insecure means that only members with insecure 2FA methods will be returned. These options are only available for organization owners.
+  Filter members returned in the list. `2fa_disabled` means that only members without two-factor authentication enabled will be returned. `2fa_insecure` means that only members with insecure 2FA methods will be returned. These options are only available for organization owners.
   Default: `all`
   Can be one of: `2fa_disabled`, `2fa_insecure`, `all`
 
@@ -717,8 +717,8 @@ To prevent abuse, organization owners are limited to creating 50 organization in
 - **`role`** (string)
   The role to give the user in the organization. Can be one of:
 
-  admin - The user will become an owner of the organization.
-  member - The user will become a non-owner member of the organization.
+  `admin` - The user will become an owner of the organization.
+  `member` - The user will become a non-owner member of the organization.
   Default: `member`
   Can be one of: `admin`, `member`
 
@@ -1146,7 +1146,7 @@ Converts the authenticated user to an active member of the organization, if that
 #### Body parameters
 
 - **`state`** (string) (required)
-  The state that the membership should be in. Only "active" will be accepted.
+  The state that the membership should be in. Only `"active"` will be accepted.
   Can be one of: `active`
 
 ### HTTP response status codes

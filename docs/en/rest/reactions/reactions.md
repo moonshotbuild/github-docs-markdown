@@ -88,7 +88,7 @@ List the reactions to a commit comment.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -177,7 +177,7 @@ Create a reaction to a commit comment. A response with an HTTP 200 status means 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -313,7 +313,7 @@ Delete a reaction to a commit comment.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -360,7 +360,7 @@ List the reactions to an issue comment.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -420,7 +420,7 @@ Create a reaction to an issue comment. A response with an HTTP 200 status means 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -500,7 +500,7 @@ Delete a reaction to an issue comment.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -547,7 +547,7 @@ List the reactions to an issue.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -609,7 +609,7 @@ Create a reaction to an issue. A response with an HTTP 200 status means that you
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -689,7 +689,7 @@ Delete a reaction to an issue.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -736,7 +736,7 @@ List the reactions to a pull request review comment.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -796,7 +796,7 @@ Create a reaction to a pull request review comment. A response with an HTTP 200 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -876,7 +876,7 @@ Delete a reaction to a pull request review comment.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -923,7 +923,7 @@ List the reactions to a release.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`release_id`** (integer) (required)
   The unique identifier of the release.
@@ -983,7 +983,7 @@ Create a reaction to a release. A response with a Status: 200 OK means that you 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`release_id`** (integer) (required)
   The unique identifier of the release.
@@ -1063,7 +1063,7 @@ Delete a reaction to a release.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`release_id`** (integer) (required)
   The unique identifier of the release.

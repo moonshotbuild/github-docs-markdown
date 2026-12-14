@@ -219,11 +219,11 @@ This endpoint requires you to authenticate and limits you to 10 requests per min
   The query contains one or more search keywords and qualifiers. Qualifiers allow you to limit your search to specific areas of GitHub. The REST API supports the same qualifiers as the web interface for GitHub. To learn more about the format of the query, see Constructing a search query. See "Searching code" for a detailed list of qualifiers.
 
 * **`sort`** (string)
-  This field is closing down. Sorts the results of your query. Can only be indexed, which indicates how recently a file has been indexed by the GitHub search infrastructure. Default: best match
+  This field is closing down. Sorts the results of your query. Can only be `indexed`, which indicates how recently a file has been indexed by the GitHub search infrastructure. Default: best match
   Can be one of: `indexed`
 
 * **`order`** (string)
-  This field is closing down. Determines whether the first search result returned is the highest number of matches (desc) or lowest number of matches (asc). This parameter is ignored unless you provide sort.
+  This field is closing down. Determines whether the first search result returned is the highest number of matches (`desc`) or lowest number of matches (`asc`). This parameter is ignored unless you provide `sort`.
   Default: `desc`
   Can be one of: `desc`, `asc`
 
@@ -456,11 +456,11 @@ q=repo:octocat/Spoon-Knife+css
   The query contains one or more search keywords and qualifiers. Qualifiers allow you to limit your search to specific areas of GitHub. The REST API supports the same qualifiers as the web interface for GitHub. To learn more about the format of the query, see Constructing a search query. See "Searching commits" for a detailed list of qualifiers.
 
 * **`sort`** (string)
-  Sorts the results of your query by author-date or committer-date. Default: best match
+  Sorts the results of your query by `author-date` or `committer-date`. Default: best match
   Can be one of: `author-date`, `committer-date`
 
 * **`order`** (string)
-  Determines whether the first search result returned is the highest number of matches (desc) or lowest number of matches (asc). This parameter is ignored unless you provide sort.
+  Determines whether the first search result returned is the highest number of matches (`desc`) or lowest number of matches (`asc`). This parameter is ignored unless you provide `sort`.
   Default: `desc`
   Can be one of: `desc`, `asc`
 
@@ -719,11 +719,11 @@ For requests made by GitHub Apps with a user access token, you can't retrieve a 
   The query contains one or more search keywords and qualifiers. Qualifiers allow you to limit your search to specific areas of GitHub. The REST API supports the same qualifiers as the web interface for GitHub. To learn more about the format of the query, see Constructing a search query. See "Searching issues and pull requests" for a detailed list of qualifiers.
 
 * **`sort`** (string)
-  Sorts the results of your query by the number of comments, reactions, reactions-+1, reactions--1, reactions-smile, reactions-thinking\_face, reactions-heart, reactions-tada, or interactions. You can also sort results by how recently the items were created or updated, Default: best match
+  Sorts the results of your query by the number of `comments`, `reactions`, `reactions-+1`, `reactions--1`, `reactions-smile`, `reactions-thinking_face`, `reactions-heart`, `reactions-tada`, or `interactions`. You can also sort results by how recently the items were `created` or `updated`, Default: best match
   Can be one of: `comments`, `reactions`, `reactions-+1`, `reactions--1`, `reactions-smile`, `reactions-thinking_face`, `reactions-heart`, `reactions-tada`, `interactions`, `created`, `updated`
 
 * **`order`** (string)
-  Determines whether the first search result returned is the highest number of matches (desc) or lowest number of matches (asc). This parameter is ignored unless you provide sort.
+  Determines whether the first search result returned is the highest number of matches (`desc`) or lowest number of matches (`asc`). This parameter is ignored unless you provide `sort`.
   Default: `desc`
   Can be one of: `desc`, `asc`
 
@@ -736,17 +736,17 @@ For requests made by GitHub Apps with a user access token, you can't retrieve a 
   Default: `1`
 
 * **`advanced_search`** (string)
-  Set to true to use advanced search.
-  Example: <http://api.github.com/search/issues?q={query}&advanced_search=true>
+  Set to `true` to use advanced search.
+  Example: `http://api.github.com/search/issues?q={query}&advanced_search=true`
 
 * **`search_type`** (string)
   The type of search to perform on issues. When not specified, the default is lexical search.
 
-  semantic — performs a pure semantic (vector) search using embedding-based understanding.
-  hybrid — combines semantic search with lexical search for best results.
+  `semantic` — performs a pure semantic (vector) search using embedding-based understanding.
+  `hybrid` — combines semantic search with lexical search for best results.
 
   Semantic and hybrid search require authentication and are rate limited to 10 requests per minute.
-  Only applies to issue searches (/search/issues).
+  Only applies to issue searches (`/search/issues`).
   Can be one of: `semantic`, `hybrid`
 
 ### HTTP response status codes
@@ -1479,11 +1479,11 @@ The labels that best match the query appear first in the search results.
   The search keywords. This endpoint does not accept qualifiers in the query. To learn more about the format of the query, see Constructing a search query.
 
 * **`sort`** (string)
-  Sorts the results of your query by when the label was created or updated. Default: best match
+  Sorts the results of your query by when the label was `created` or `updated`. Default: best match
   Can be one of: `created`, `updated`
 
 * **`order`** (string)
-  Determines whether the first search result returned is the highest number of matches (desc) or lowest number of matches (asc). This parameter is ignored unless you provide sort.
+  Determines whether the first search result returned is the highest number of matches (`desc`) or lowest number of matches (`asc`). This parameter is ignored unless you provide `sort`.
   Default: `desc`
   Can be one of: `desc`, `asc`
 
@@ -1591,11 +1591,11 @@ This query searches for repositories with the word tetris in the name, the descr
   The query contains one or more search keywords and qualifiers. Qualifiers allow you to limit your search to specific areas of GitHub. The REST API supports the same qualifiers as the web interface for GitHub. To learn more about the format of the query, see Constructing a search query. See "Searching for repositories" for a detailed list of qualifiers.
 
 * **`sort`** (string)
-  Sorts the results of your query by number of stars, forks, or help-wanted-issues or how recently the items were updated. Default: best match
+  Sorts the results of your query by number of `stars`, `forks`, or `help-wanted-issues` or how recently the items were `updated`. Default: best match
   Can be one of: `stars`, `forks`, `help-wanted-issues`, `updated`
 
 * **`order`** (string)
-  Determines whether the first search result returned is the highest number of matches (desc) or lowest number of matches (asc). This parameter is ignored unless you provide sort.
+  Determines whether the first search result returned is the highest number of matches (`desc`) or lowest number of matches (`asc`). This parameter is ignored unless you provide `sort`.
   Default: `desc`
   Can be one of: `desc`, `asc`
 
@@ -1885,11 +1885,11 @@ This endpoint does not accept authentication and will only include publicly visi
   The query contains one or more search keywords and qualifiers. Qualifiers allow you to limit your search to specific areas of GitHub. The REST API supports the same qualifiers as the web interface for GitHub. To learn more about the format of the query, see Constructing a search query. See "Searching users" for a detailed list of qualifiers.
 
 * **`sort`** (string)
-  Sorts the results of your query by number of followers or repositories, or when the person joined GitHub. Default: best match
+  Sorts the results of your query by number of `followers` or `repositories`, or when the person `joined` GitHub. Default: best match
   Can be one of: `followers`, `repositories`, `joined`
 
 * **`order`** (string)
-  Determines whether the first search result returned is the highest number of matches (desc) or lowest number of matches (asc). This parameter is ignored unless you provide sort.
+  Determines whether the first search result returned is the highest number of matches (`desc`) or lowest number of matches (`asc`). This parameter is ignored unless you provide `sort`.
   Default: `desc`
   Can be one of: `desc`, `asc`
 

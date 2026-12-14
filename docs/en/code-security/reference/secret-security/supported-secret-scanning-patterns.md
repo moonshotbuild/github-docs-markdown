@@ -205,6 +205,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Azure | Microsoft Azure Entra ID Token | microsoft_azure_entra_id_token | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Baidu | Baidu AI API Key | baiduai_api_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Baidu | Baidu Cloud API Access Key | baiducloud_api_accesskey | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
+| Baseten | Baseten API Key | baseten_api_key, [Token versions](#token-versions) | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
 | Beamer | Beamer API Key | beamer_api_key | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Bitbucket | Bitbucket Server Personal Access Token | bitbucket_server_personal_access_token | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Bitrise | Bitrise Personal Access Token | bitrise_personal_access_token | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
@@ -263,7 +264,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Databricks | Databricks Token | databricks_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Databricks | Databricks Workspace Session Token | databricks_workspace_session_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Datadog | Datadog API Key | datadog_api_key | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
-| Datadog | Datadog Application Key | datadog_app_key, [Token versions](#token-versions) | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Datadog | Datadog Application Key | datadog_app_key, [Token versions](#token-versions) | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Datadog | Datadog Personal Access Token | datadog_pat | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
 | Datadog | Datadog RCM | datadog_rcm | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Datadog | Datadog Service Account Token | datadog_sat | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
@@ -403,6 +404,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Localstack | Localstack API Key | localstack_api_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | LogicMonitor | LogicMonitor Bearer Token | logicmonitor_bearer_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | LogicMonitor | LogicMonitor LMv1 Access Key | logicmonitor_lmv1_access_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
+| LogicMonitor | LogicMonitor SCIM Token | logicmonitor_scim_token | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
 | Login with Amazon | Login with Amazon OAuth Client ID | amazon_oauth_client_id, amazon_oauth_client_secret | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Lovable Labs | Lovable API Key | lovable_api_key | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Mailchimp | Mailchimp API Key | mailchimp_api_key | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
@@ -545,7 +547,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Shopify | Shopify Partner API Token | shopify_partner_api_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Shopify | Shopify Private App Password | shopify_private_app_password | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Siemens | Siemens API Token | siemens_api_token | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
-| Siemens | Siemens Code Token | siemens_code_token | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Siemens | Siemens Code Token | siemens_code_token | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Sindri | Sindri API Key | sindri_api_key, [Token versions](#token-versions) | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Slack | Slack API Token | slack_api_token, [Token versions](#token-versions) | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | Slack | Slack Incoming Webhook URL | slack_incoming_webhook_url | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |

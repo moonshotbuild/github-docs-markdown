@@ -88,7 +88,7 @@ deployed artifact can change over time.
 
 * **`runtime_risks`** (array of strings)
   A list of runtime risks associated with the deployment.
-  Supported values are: critical-resource, internet-exposed, lateral-movement, sensitive-data
+  Supported values are: `critical-resource`, `internet-exposed`, `lateral-movement`, `sensitive-data`
 
 * **`github_repository`** (string)
   The name of the GitHub repository associated with the artifact. This should be used
@@ -214,12 +214,12 @@ only have one name and version.
     Key-value pairs to tag the deployment record.
   * **`runtime_risks`** (array of strings)
     A list of runtime risks associated with the deployment.
-    Supported values are: critical-resource, internet-exposed, lateral-movement, sensitive-data
+    Supported values are: `critical-resource`, `internet-exposed`, `lateral-movement`, `sensitive-data`
 
 * **`partial_success`** (boolean)
   When enabled, deployments associated with repositories the actor can write to are processed
   while deployments associated with repositories that cannot be resolved or written to by the actor
-  are skipped and reported in the errors array. When false (the default), the endpoint returns
+  are skipped and reported in the `errors` array. When false (the default), the endpoint returns
   an error if any targeted repository cannot be resolved, the actor lacks write access, or no matching attestation can be found.
   Default: `false`
 
@@ -385,7 +385,7 @@ deployment updates. Use the companion GET endpoint to poll for job status.
     Key-value pairs to tag the deployment record.
   * **`runtime_risks`** (array of strings)
     A list of runtime risks associated with the deployment.
-    Supported values are: critical-resource, internet-exposed, lateral-movement, sensitive-data
+    Supported values are: `critical-resource`, `internet-exposed`, `lateral-movement`, `sensitive-data`
 
 ### HTTP response status codes
 
@@ -612,7 +612,7 @@ List deployment records for an artifact metadata associated with an organization
   The organization name. The name is not case sensitive.
 
 * **`subject_digest`** (string) (required)
-  The SHA256 digest of the artifact, in the form sha256:HEX\_DIGEST.
+  The SHA256 digest of the artifact, in the form `sha256:HEX_DIGEST`.
 
 ### HTTP response status codes
 
@@ -668,7 +668,7 @@ Results are filtered by the authenticated user's permissions; records for reposi
   The organization name. The name is not case sensitive.
 
 * **`subject_digest`** (string) (required)
-  The parameter should be set to the attestation's subject's SHA256 digest, in the form sha256:HEX\_DIGEST.
+  The parameter should be set to the attestation's subject's SHA256 digest, in the form `sha256:HEX_DIGEST`.
 
 ### HTTP response status codes
 

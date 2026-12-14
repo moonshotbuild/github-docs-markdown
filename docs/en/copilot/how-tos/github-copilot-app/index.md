@@ -47,6 +47,10 @@ A desktop application for agent-driven development that brings parallel workstre
 
   Use a project to give Copilot an ongoing goal and let it coordinate the work across repositories, sessions, and recurring tasks.
 
+* [Creating and editing Office files in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/working-with-office-files)
+
+  Create and edit Word documents, Excel workbooks, and PowerPoint presentations with an agent in the GitHub Copilot app.
+
 * [Using the GitHub Copilot app to interact with your browser](/en/copilot/how-tos/github-copilot-app/browser-use)
 
   Test web applications and complete browser-based tasks from the GitHub Copilot app.
@@ -57,7 +61,7 @@ A desktop application for agent-driven development that brings parallel workstre
 
 * [Working with canvas extensions in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions)
 
-  Use canvases in the GitHub Copilot app to build shared, agent-driven artifacts and interfaces for human-agent collaboration.
+  Find or create a canvas for working with an agent in the GitHub Copilot app.
 
 * [Viewing and fixing security alerts in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/view-and-fix-security-alerts)
 

@@ -143,11 +143,11 @@ Personal access tokens (classic) need the write:org scope to use this endpoint.
     The regular expression of the custom pattern.
   - **`start_delimiter`** (string)
     The start delimiter regex for the custom pattern.
-    Defaults to \A|[^0-9A-Za-z] when not specified.
+    Defaults to `\A|[^0-9A-Za-z]` when not specified.
     Default: `\A|[^0-9A-Za-z]`
   - **`end_delimiter`** (string)
     The end delimiter regex for the custom pattern.
-    Defaults to \z|[^0-9A-Za-z] when not specified.
+    Defaults to `\z|[^0-9A-Za-z]` when not specified.
     Default: `\z|[^0-9A-Za-z]`
   - **`must_match`** (array of strings)
     List of regexes that the secret must match.
@@ -247,9 +247,9 @@ Personal access tokens (classic) need the write:org scope to use this endpoint.
 
 - **`post_delete_action`** (string)
   What to do with alerts associated with the deleted patterns.
-  delete_alerts permanently removes the alerts.
-  resolve_alerts resolves the alerts as "pattern deleted".
-  Defaults to delete_alerts when not specified.
+  `delete_alerts` permanently removes the alerts.
+  `resolve_alerts` resolves the alerts as "pattern deleted".
+  Defaults to `delete_alerts` when not specified.
   Default: `delete_alerts`
   Can be one of: `delete_alerts`, `resolve_alerts`
 
@@ -608,7 +608,7 @@ Fine-grained access tokens require the administration:write repository permissio
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`state`** (string)
   Filter custom patterns by state. When absent, returns patterns in all states.
@@ -685,7 +685,7 @@ Fine-grained access tokens require the administration:write repository permissio
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -697,11 +697,11 @@ Fine-grained access tokens require the administration:write repository permissio
     The regular expression of the custom pattern.
   - **`start_delimiter`** (string)
     The start delimiter regex for the custom pattern.
-    Defaults to \A|[^0-9A-Za-z] when not specified.
+    Defaults to `\A|[^0-9A-Za-z]` when not specified.
     Default: `\A|[^0-9A-Za-z]`
   - **`end_delimiter`** (string)
     The end delimiter regex for the custom pattern.
-    Defaults to \z|[^0-9A-Za-z] when not specified.
+    Defaults to `\z|[^0-9A-Za-z]` when not specified.
     Default: `\z|[^0-9A-Za-z]`
   - **`must_match`** (array of strings)
     List of regexes that the secret must match.
@@ -779,7 +779,7 @@ Fine-grained access tokens require the administration:write repository permissio
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -792,9 +792,9 @@ Fine-grained access tokens require the administration:write repository permissio
 
 - **`post_delete_action`** (string)
   What to do with alerts associated with the deleted patterns.
-  delete_alerts permanently removes the alerts.
-  resolve_alerts resolves the alerts as "pattern deleted".
-  Defaults to delete_alerts when not specified.
+  `delete_alerts` permanently removes the alerts.
+  `resolve_alerts` resolves the alerts as "pattern deleted".
+  Defaults to `delete_alerts` when not specified.
   Default: `delete_alerts`
   Can be one of: `delete_alerts`, `resolve_alerts`
 
@@ -856,7 +856,7 @@ Fine-grained access tokens require the administration:write repository permissio
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -930,7 +930,7 @@ Fine-grained access tokens require the administration:write repository permissio
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`dry_run_id`** (integer) (required)
   The ID of the dry run, as returned when the dry run was started.
@@ -986,7 +986,7 @@ Fine-grained access tokens require the administration:write repository permissio
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`dry_run_id`** (integer) (required)
   The ID of the dry run, as returned when the dry run was started.
@@ -1042,7 +1042,7 @@ Fine-grained access tokens require the administration:write repository permissio
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pattern_id`** (integer) (required)
   The ID of the custom pattern.

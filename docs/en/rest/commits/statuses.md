@@ -58,10 +58,10 @@ success if the latest status for all contexts is success
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`ref`** (string) (required)
-  The commit reference. Can be a commit SHA, branch name (heads/BRANCH\_NAME), or tag name (tags/TAG\_NAME). For more information, see "Git References" in the Git documentation.
+  The commit reference. Can be a commit SHA, branch name (`heads/BRANCH_NAME`), or tag name (`tags/TAG_NAME`). For more information, see "Git References" in the Git documentation.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -281,10 +281,10 @@ This resource is also available via a legacy route: GET /repos/:owner/:repo/stat
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`ref`** (string) (required)
-  The commit reference. Can be a commit SHA, branch name (heads/BRANCH\_NAME), or tag name (tags/TAG\_NAME). For more information, see "Git References" in the Git documentation.
+  The commit reference. Can be a commit SHA, branch name (`heads/BRANCH_NAME`), or tag name (`tags/TAG_NAME`). For more information, see "Git References" in the Git documentation.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -374,7 +374,7 @@ Note: there is a limit of 1000 statuses per sha and context within a repository.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`sha`** (string) (required)
 
@@ -387,7 +387,7 @@ Note: there is a limit of 1000 statuses per sha and context within a repository.
 * **`target_url`** (string or null)
   The target URL to associate with this status. This URL will be linked from the GitHub UI to allow users to easily see the source of the status.
   For example, if your continuous integration system is posting build status, you would want to provide the deep link for the build output for this specific SHA:
-  <http://ci.example.com/user/repo/build/sha>
+  `http://ci.example.com/user/repo/build/sha`
 
 * **`description`** (string or null)
   A short description of the status.

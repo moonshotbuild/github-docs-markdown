@@ -50,7 +50,7 @@ Administration read permission. Workflow GITHUB_TOKEN access is not supported.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -111,19 +111,19 @@ permission. Workflow GITHUB_TOKEN access is not supported.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 - **`runner_type`** (string) (required)
-  labeled for labeled runners, standard for standard GitHub-hosted runners.
+  `labeled` for labeled runners, `standard` for standard GitHub-hosted runners.
   Can be one of: `standard`, `labeled`
 
 - **`runner_labels`** (array of strings)
-  Required for labeled. Exactly one non-blank runner label. Not allowed for standard.
+  Required for `labeled`. Exactly one non-blank runner label. Not allowed for `standard`.
 
 - **`runner_group`** (string or null)
-  Optional for labeled. Omitted, null or blank means no group. Not allowed for standard.
+  Optional for `labeled`. Omitted, `null` or blank means no group. Not allowed for `standard`.
 
 ### HTTP response status codes
 

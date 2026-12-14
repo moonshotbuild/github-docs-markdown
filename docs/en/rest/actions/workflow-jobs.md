@@ -47,7 +47,7 @@ If the repository is private, OAuth tokens and personal access tokens (classic) 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`job_id`** (integer) (required)
   The unique identifier of the job.
@@ -124,7 +124,7 @@ If the repository is private, OAuth tokens and personal access tokens (classic) 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`job_id`** (integer) (required)
   The unique identifier of the job.
@@ -173,13 +173,13 @@ If the repository is private, OAuth tokens and personal access tokens (classic) 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`job_id`** (integer) (required)
   The unique identifier of the job.
 
 * **`step_number`** (integer) (required)
-  The number assigned to the step, as shown in the number field of the workflow job's steps array.
+  The number assigned to the step, as shown in the `number` field of the workflow job's `steps` array.
 
 ### HTTP response status codes
 
@@ -223,7 +223,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
@@ -315,13 +315,13 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`run_id`** (integer) (required)
   The unique identifier of the workflow run.
 
 * **`filter`** (string)
-  Filters jobs by their completed\_at timestamp. latest returns jobs from the most recent execution of the workflow run. all returns all jobs for a workflow run, including from old executions of the workflow run.
+  Filters jobs by their `completed_at` timestamp. `latest` returns jobs from the most recent execution of the workflow run. `all` returns all jobs for a workflow run, including from old executions of the workflow run.
   Default: `latest`
   Can be one of: `latest`, `all`
 

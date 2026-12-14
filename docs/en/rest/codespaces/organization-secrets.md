@@ -207,11 +207,11 @@ OAuth app tokens and personal access tokens (classic) need the admin:org scope t
   The ID of the key you used to encrypt the secret.
 
 - **`visibility`** (string) (required)
-  Which type of organization repositories have access to the organization secret. selected means only the repositories specified by selected_repository_ids can access the secret.
+  Which type of organization repositories have access to the organization secret. `selected` means only the repositories specified by `selected_repository_ids` can access the secret.
   Can be one of: `all`, `private`, `selected`
 
 - **`selected_repository_ids`** (array of integers)
-  An array of repository IDs that can access the organization secret. You can only provide a list of repository IDs when the visibility is set to selected. You can manage the list of selected repositories using the List selected repositories for an organization secret, Set selected repositories for an organization secret, and Remove selected repository from an organization secret endpoints.
+  An array of repository IDs that can access the organization secret. You can only provide a list of repository IDs when the `visibility` is set to `selected`. You can manage the list of selected repositories using the List selected repositories for an organization secret, Set selected repositories for an organization secret, and Remove selected repository from an organization secret endpoints.
 
 ### HTTP response status codes
 
@@ -545,7 +545,7 @@ OAuth app tokens and personal access tokens (classic) need the admin:org scope t
 #### Body parameters
 
 - **`selected_repository_ids`** (array of integers) (required)
-  An array of repository ids that can access the organization secret. You can only provide a list of repository ids when the visibility is set to selected. You can add and remove individual repositories using the Set selected repositories for an organization secret and Remove selected repository from an organization secret endpoints.
+  An array of repository ids that can access the organization secret. You can only provide a list of repository ids when the `visibility` is set to `selected`. You can add and remove individual repositories using the Set selected repositories for an organization secret and Remove selected repository from an organization secret endpoints.
 
 ### HTTP response status codes
 

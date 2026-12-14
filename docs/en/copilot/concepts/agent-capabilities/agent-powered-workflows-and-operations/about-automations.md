@@ -202,6 +202,10 @@ Automations run Copilot without a person initiating each task, so they carry som
 
 For more information about how GitHub mitigates the risks of Copilot cloud agent, see [Risks and mitigations for GitHub Copilot cloud agent](/en/copilot/concepts/agents/cloud-agent/risks-and-mitigations).
 
+## See it in action
+
+To see complete workflows built from several automations, see [Automate workflows](/en/copilot/tutorials/automate-workflows).
+
 ## Further reading
 
 * [Creating automations with Copilot cloud agent](/en/copilot/how-tos/use-copilot-agents/cloud-agent/create-automations)

@@ -273,7 +273,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or repositor
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`direction`** (string)
   The direction to sort the results by.
@@ -346,7 +346,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or repositor
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -387,11 +387,11 @@ OAuth app tokens and personal access tokens (classic) need the repo or repositor
     Can be one of: `analyst`, `finder`, `reporter`, `coordinator`, `remediation_developer`, `remediation_reviewer`, `remediation_verifier`, `tool`, `sponsor`, `other`
 
 - **`severity`** (string or null)
-  The severity of the advisory. You must choose between setting this field or cvss_vector_string.
+  The severity of the advisory. You must choose between setting this field or `cvss_vector_string`.
   Can be one of: `critical`, `high`, `medium`, `low`, `null`
 
 - **`cvss_vector_string`** (string or null)
-  The CVSS vector that calculates the severity of the advisory. You must choose between setting this field or severity.
+  The CVSS vector that calculates the severity of the advisory. You must choose between setting this field or `severity`.
 
 - **`start_private_fork`** (boolean)
   Whether to create a temporary private fork of the repository to collaborate on a fix.
@@ -637,7 +637,7 @@ See "Privately reporting a security vulnerability" for more information about pr
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -667,11 +667,11 @@ See "Privately reporting a security vulnerability" for more information about pr
   A list of Common Weakness Enumeration (CWE) IDs.
 
 - **`severity`** (string or null)
-  The severity of the advisory. You must choose between setting this field or cvss_vector_string.
+  The severity of the advisory. You must choose between setting this field or `cvss_vector_string`.
   Can be one of: `critical`, `high`, `medium`, `low`, `null`
 
 - **`cvss_vector_string`** (string or null)
-  The CVSS vector that calculates the severity of the advisory. You must choose between setting this field or severity.
+  The CVSS vector that calculates the severity of the advisory. You must choose between setting this field or `severity`.
 
 - **`start_private_fork`** (boolean)
   Whether to create a temporary private fork of the repository to collaborate on a fix. The fork is created only if you are permitted to create one; otherwise, this parameter is ignored and the report is still created.
@@ -749,7 +749,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or repositor
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ghsa_id`** (string) (required)
   The GHSA (GitHub Security Advisory) identifier of the advisory.
@@ -803,7 +803,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or repositor
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ghsa_id`** (string) (required)
   The GHSA (GitHub Security Advisory) identifier of the advisory.
@@ -847,11 +847,11 @@ OAuth app tokens and personal access tokens (classic) need the repo or repositor
     Can be one of: `analyst`, `finder`, `reporter`, `coordinator`, `remediation_developer`, `remediation_reviewer`, `remediation_verifier`, `tool`, `sponsor`, `other`
 
 - **`severity`** (string or null)
-  The severity of the advisory. You must choose between setting this field or cvss_vector_string.
+  The severity of the advisory. You must choose between setting this field or `cvss_vector_string`.
   Can be one of: `critical`, `high`, `medium`, `low`, `null`
 
 - **`cvss_vector_string`** (string or null)
-  The CVSS vector that calculates the severity of the advisory. You must choose between setting this field or severity.
+  The CVSS vector that calculates the severity of the advisory. You must choose between setting this field or `severity`.
 
 - **`state`** (string)
   The state of the advisory.
@@ -938,13 +938,13 @@ Callers with read-only access to the advisory receive only eligible post-publica
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ghsa_id`** (string) (required)
   The GHSA (GitHub Security Advisory) identifier of the advisory.
 
 - **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -1034,7 +1034,7 @@ In order to create a comment, the authenticated user must be an advisory collabo
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ghsa_id`** (string) (required)
   The GHSA (GitHub Security Advisory) identifier of the advisory.
@@ -1131,7 +1131,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or repositor
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ghsa_id`** (string) (required)
   The GHSA (GitHub Security Advisory) identifier of the advisory.
@@ -1186,7 +1186,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or repositor
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ghsa_id`** (string) (required)
   The GHSA (GitHub Security Advisory) identifier of the advisory.
@@ -1252,7 +1252,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or repositor
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ghsa_id`** (string) (required)
   The GHSA (GitHub Security Advisory) identifier of the advisory.
@@ -1311,7 +1311,7 @@ Forking a repository happens asynchronously. You may have to wait up to 5 minute
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ghsa_id`** (string) (required)
   The GHSA (GitHub Security Advisory) identifier of the advisory.

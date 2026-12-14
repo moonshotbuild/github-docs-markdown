@@ -21,7 +21,7 @@ You can create a new repository on your personal account or any organization whe
 > Owners can restrict repository creation permissions in an organization. For more information, see [Restricting repository creation in your organization](/en/organizations/managing-organization-settings/restricting-repository-creation-in-your-organization).
 
 > [!TIP]
-> You can also create a repository using the GitHub CLI. For more information, see [`gh repo create`](https://cli.github.com/manual/gh_repo_create) in the GitHub CLI documentation.
+> You can also create a repository using the GitHub CLI. For more information, see [`gh repo create`](https://cli.github.com/manual/gh_repo_create) in the GitHub CLI documentation. With GitHub CLI version 2.107.0 or later, you can create a SHA-256 repository by passing `--hash-algorithm sha256` to `gh repo create`.
 
 ## Creating a new repository from the web UI
 

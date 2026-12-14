@@ -111,4 +111,4 @@ For more information, see [REST API endpoints for code scanning](/en/rest/code-s
 
 ## Next steps
 
-To run a scan and manage the resulting alerts, see [Viewing and managing AI Scan alerts on your repository''s default branch](/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/viewing-and-managing-ai-scan-alerts).
+To run a scan and manage the resulting alerts, see [Viewing and managing AI Scan alerts on your repository's default branch](/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/viewing-and-managing-ai-scan-alerts).

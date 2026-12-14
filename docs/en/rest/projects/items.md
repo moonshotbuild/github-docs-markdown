@@ -48,7 +48,7 @@ List all items for a specific organization-owned project accessible by the authe
 
 - **`fields`** (string or array of strings)
   Limit results to specific fields, by their IDs. If not specified, the title field will be returned.
-  Example: fields[]=123&fields[]=456&fields[]=789 or fields=123,456,789
+  Example: `fields[]=123&fields[]=456&fields[]=789` or `fields=123,456,789`
 
 - **`before`** (string)
   A cursor, as given in the Link header. If specified, the query only searches for results before this cursor. For more information, see "Using pagination in the REST API."
@@ -2436,7 +2436,7 @@ List items in an organization project with the saved view's filter applied.
 - **`fields`** (string or array of strings)
   Limit results to specific fields, by their IDs. If not specified, the
   title field will be returned.
-  Example: fields[]=123&fields[]=456&fields[]=789 or fields=123,456,789
+  Example: `fields[]=123&fields[]=456&fields[]=789` or `fields=123,456,789`
 
 - **`before`** (string)
   A cursor, as given in the Link header. If specified, the query only searches for results before this cursor. For more information, see "Using pagination in the REST API."
@@ -2514,7 +2514,7 @@ List all items for a specific user-owned project accessible by the authenticated
 
 - **`fields`** (string or array of strings)
   Limit results to specific fields, by their IDs. If not specified, the title field will be returned.
-  Example: fields[]=123&fields[]=456&fields[]=789 or fields=123,456,789
+  Example: `fields[]=123&fields[]=456&fields[]=789` or `fields=123,456,789`
 
 ### HTTP response status codes
 
@@ -2967,7 +2967,7 @@ List items in a user project with the saved view's filter applied.
 - **`fields`** (string or array of strings)
   Limit results to specific fields, by their IDs. If not specified, the
   title field will be returned.
-  Example: fields[]=123&fields[]=456&fields[]=789 or fields=123,456,789
+  Example: `fields[]=123&fields[]=456&fields[]=789` or `fields=123,456,789`
 
 - **`before`** (string)
   A cursor, as given in the Link header. If specified, the query only searches for results before this cursor. For more information, see "Using pagination in the REST API."

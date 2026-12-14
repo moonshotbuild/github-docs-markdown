@@ -45,7 +45,7 @@ Lists webhooks for a repository. last response may return null if there have not
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -122,30 +122,30 @@ share the same config as long as those webhooks do not have any events that over
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 * **`name`** (string)
-  Use web to create a webhook. Default: web. This parameter only accepts the value web.
+  Use `web` to create a webhook. Default: `web`. This parameter only accepts the value `web`.
 
 * **`config`** (object)
   Key/value pairs to provide settings for this webhook.
   * **`url`** (string)
     The URL to which the payloads will be delivered.
   * **`content_type`** (string)
-    The media type used to serialize the payloads. Supported values include json and form. The default is form.
+    The media type used to serialize the payloads. Supported values include `json` and `form`. The default is `form`.
   * **`secret`** (string)
-    If provided, the secret will be used as the key to generate the HMAC hex digest value for delivery signature headers.
+    If provided, the `secret` will be used as the `key` to generate the HMAC hex digest value for delivery signature headers.
   * **`insecure_ssl`** (string or number)
-    Determines whether the SSL certificate of the host for url will be verified when delivering payloads. Supported values include 0 (verification is performed) and 1 (verification is not performed). The default is 0. We strongly recommend not setting this to 1 as you are subject to man-in-the-middle and other attacks.
+    Determines whether the SSL certificate of the host for `url` will be verified when delivering payloads. Supported values include `0` (verification is performed) and `1` (verification is not performed). The default is `0`. We strongly recommend not setting this to `1` as you are subject to man-in-the-middle and other attacks.
 
 * **`events`** (array of strings)
   Determines what events the hook is triggered for.
   Default: `push`
 
 * **`active`** (boolean)
-  Determines if notifications are sent when the webhook is triggered. Set to true to send notifications.
+  Determines if notifications are sent when the webhook is triggered. Set to `true` to send notifications.
   Default: `true`
 
 ### HTTP response status codes
@@ -229,10 +229,10 @@ Returns a webhook configured in a repository. To get only the webhook config pro
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 ### HTTP response status codes
 
@@ -277,10 +277,10 @@ Updates a webhook configured in a repository. If you previously had a secret set
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 #### Body parameters
 
@@ -289,11 +289,11 @@ Updates a webhook configured in a repository. If you previously had a secret set
   * **`url`** (string)
     The URL to which the payloads will be delivered.
   * **`content_type`** (string)
-    The media type used to serialize the payloads. Supported values include json and form. The default is form.
+    The media type used to serialize the payloads. Supported values include `json` and `form`. The default is `form`.
   * **`secret`** (string)
-    If provided, the secret will be used as the key to generate the HMAC hex digest value for delivery signature headers.
+    If provided, the `secret` will be used as the `key` to generate the HMAC hex digest value for delivery signature headers.
   * **`insecure_ssl`** (string or number)
-    Determines whether the SSL certificate of the host for url will be verified when delivering payloads. Supported values include 0 (verification is performed) and 1 (verification is not performed). The default is 0. We strongly recommend not setting this to 1 as you are subject to man-in-the-middle and other attacks.
+    Determines whether the SSL certificate of the host for `url` will be verified when delivering payloads. Supported values include `0` (verification is performed) and `1` (verification is not performed). The default is `0`. We strongly recommend not setting this to `1` as you are subject to man-in-the-middle and other attacks.
 
 * **`events`** (array of strings)
   Determines what events the hook is triggered for. This replaces the entire array of events.
@@ -306,7 +306,7 @@ Updates a webhook configured in a repository. If you previously had a secret set
   Determines a list of events to be removed from the list of events that the Hook triggers for.
 
 * **`active`** (boolean)
-  Determines if notifications are sent when the webhook is triggered. Set to true to send notifications.
+  Determines if notifications are sent when the webhook is triggered. Set to `true` to send notifications.
   Default: `true`
 
 ### HTTP response status codes
@@ -361,10 +361,10 @@ The authenticated user must be a repository owner, or have admin access in the r
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 ### HTTP response status codes
 
@@ -408,10 +408,10 @@ OAuth app tokens and personal access tokens (classic) need the read:repo\_hook o
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 ### HTTP response status codes
 
@@ -460,10 +460,10 @@ OAuth app tokens and personal access tokens (classic) need the write:repo\_hook 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 #### Body parameters
 
@@ -471,13 +471,13 @@ OAuth app tokens and personal access tokens (classic) need the write:repo\_hook 
   The URL to which the payloads will be delivered.
 
 * **`content_type`** (string)
-  The media type used to serialize the payloads. Supported values include json and form. The default is form.
+  The media type used to serialize the payloads. Supported values include `json` and `form`. The default is `form`.
 
 * **`secret`** (string)
-  If provided, the secret will be used as the key to generate the HMAC hex digest value for delivery signature headers.
+  If provided, the `secret` will be used as the `key` to generate the HMAC hex digest value for delivery signature headers.
 
 * **`insecure_ssl`** (string or number)
-  Determines whether the SSL certificate of the host for url will be verified when delivering payloads. Supported values include 0 (verification is performed) and 1 (verification is not performed). The default is 0. We strongly recommend not setting this to 1 as you are subject to man-in-the-middle and other attacks.
+  Determines whether the SSL certificate of the host for `url` will be verified when delivering payloads. Supported values include `0` (verification is performed) and `1` (verification is not performed). The default is `0`. We strongly recommend not setting this to `1` as you are subject to man-in-the-middle and other attacks.
 
 ### HTTP response status codes
 
@@ -524,20 +524,20 @@ Returns a list of webhook deliveries for a webhook configured in a repository.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
   Default: `30`
 
 * **`cursor`** (string)
-  Used for pagination: the starting delivery from which the page of deliveries is fetched. Refer to the link header for the next and previous page cursors.
+  Used for pagination: the starting delivery from which the page of deliveries is fetched. Refer to the `link` header for the next and previous page cursors.
 
 * **`status`** (string)
-  Returns webhook deliveries filtered by delivery outcome classification based on status\_code range. A status of success returns deliveries with a status\_code in the 200-399 range (inclusive). A status of failure returns deliveries with a status\_code in the 400-599 range (inclusive).
+  Returns webhook deliveries filtered by delivery outcome classification based on `status_code` range. A `status` of `success` returns deliveries with a `status_code` in the 200-399 range (inclusive). A `status` of `failure` returns deliveries with a `status_code` in the 400-599 range (inclusive).
   Can be one of: `success`, `failure`
 
 ### HTTP response status codes
@@ -598,10 +598,10 @@ Returns a delivery for a webhook configured in a repository.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 * **`delivery_id`** (integer) (required)
 
@@ -668,10 +668,10 @@ Redeliver a webhook delivery for a webhook configured in a repository.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 * **`delivery_id`** (integer) (required)
 
@@ -720,10 +720,10 @@ This will trigger a ping event to be sent to the hook.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 ### HTTP response status codes
 
@@ -769,10 +769,10 @@ Previously /repos/:owner/:repo/hooks/:hook\_id/test
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 ### HTTP response status codes
 

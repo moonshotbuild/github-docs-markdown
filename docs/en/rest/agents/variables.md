@@ -109,11 +109,11 @@ OAuth tokens and personal access tokens (classic) need the admin:org scope to us
   The value of the variable.
 
 - **`visibility`** (string) (required)
-  The type of repositories in the organization that can access the variable. selected means only the repositories specified by selected_repository_ids can access the variable.
+  The type of repositories in the organization that can access the variable. `selected` means only the repositories specified by `selected_repository_ids` can access the variable.
   Can be one of: `all`, `private`, `selected`
 
 - **`selected_repository_ids`** (array of integers)
-  An array of repository ids that can access the organization variable. You can only provide a list of repository ids when the visibility is set to selected.
+  An array of repository ids that can access the organization variable. You can only provide a list of repository ids when the `visibility` is set to `selected`.
 
 ### HTTP response status codes
 
@@ -226,11 +226,11 @@ OAuth app tokens and personal access tokens (classic) need the admin:org scope t
   The value of the variable.
 
 - **`visibility`** (string)
-  The type of repositories in the organization that can access the variable. selected means only the repositories specified by selected_repository_ids can access the variable.
+  The type of repositories in the organization that can access the variable. `selected` means only the repositories specified by `selected_repository_ids` can access the variable.
   Can be one of: `all`, `private`, `selected`
 
 - **`selected_repository_ids`** (array of integers)
-  An array of repository ids that can access the organization variable. You can only provide a list of repository ids when the visibility is set to selected.
+  An array of repository ids that can access the organization variable. You can only provide a list of repository ids when the `visibility` is set to `selected`.
 
 ### HTTP response status codes
 
@@ -685,7 +685,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 30). For more information, see "Using pagination in the REST API."
@@ -743,7 +743,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 30). For more information, see "Using pagination in the REST API."
@@ -796,7 +796,7 @@ OAuth tokens and personal access tokens (classic) need the repo scope to use thi
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -851,7 +851,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`name`** (string) (required)
   The name of the variable.
@@ -902,7 +902,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`name`** (string) (required)
   The name of the variable.
@@ -960,7 +960,7 @@ OAuth tokens and personal access tokens (classic) need the repo scope to use thi
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`name`** (string) (required)
   The name of the variable.

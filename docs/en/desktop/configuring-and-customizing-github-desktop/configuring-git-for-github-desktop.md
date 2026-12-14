@@ -19,32 +19,43 @@ You can manage Git configuration settings for your local repositories with GitHu
 
 ## About Git configuration for GitHub Desktop
 
-GitHub Desktop uses your local Git configuration settings and provides the option to configure some of these settings, such as the global author information and the default branch that is used when creating a new repository.
+You can choose how GitHub Desktop sets the name and email address on your commits. In the **Git** settings pane, on the **Author** tab, choose one of these options:
 
-GitHub Desktop allows you to set the name and email address you would like associated with the commits you make in your repositories. If your name and email address have already been set in the global Git configuration for your computer, GitHub Desktop will detect and use those values. GitHub Desktop also allows you to set a different name and email address for an individual repository. This is useful when you need to use a separate work email address for a specific repository.
+* **Use Git configuration** is the default. Commits use your existing Git name and email address, including any repository-specific settings. Editing this identity in GitHub Desktop changes your global Git configuration, which other applications also use.
+* **Use a separate identity for each account** lets you keep work and personal commit identities separate. For commits made in GitHub Desktop, the repository's assigned account selects the name and email address, instead of your Git configuration. Repositories without an assigned account continue using Git configuration.
 
-If the email address that has been set in your Git configuration does not match an email address associated with the GitHub account you are currently logged in to, GitHub Desktop will show a warning prior to committing.
+The account used to authenticate to a repository and the author recorded on a commit serve different purposes. Choosing an account identity does not guarantee attribution on GitHub. Use a verified email address associated with the intended account, or that account's GitHub-provided `noreply` email address.
+
+GitHub Desktop warns you before committing if the commit email address does not match the repository account's verified or `noreply` addresses. If the account is signed out, sign in again to check attribution.
 
 GitHub Desktop also allows you to change the default branch name that you would like to use when creating new repositories. By default, GitHub Desktop uses `main` as the default branch name in any new repositories you create.
 
 > [!TIP]
-> Anyone will be able to see the email address in your Git configuration if you make public commits. For more information, see [Setting your commit email address](/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address).
+> Anyone can see the email address on your public commits. To keep your email address private, use your GitHub-provided `noreply` email address. See [Setting your commit email address](/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address).
 
 ## Configuring your global author information
 
-Configuring your global author information in GitHub Desktop will update the name and email address in your global Git configuration. This will be the default name and email address for all new local repositories you create in GitHub Desktop.
+Configuring your global author information in GitHub Desktop updates the name and email address in your global Git configuration. Git uses these defaults unless repository-specific settings or other Git overrides take precedence.
 
 <div class="ghd-tool mac">
 
 1. In the menu bar, select **GitHub Desktop**, then click **Settings**.
 
    ![Screenshot of the menu bar on a Mac. Under the open "GitHub Desktop" dropdown menu, the cursor hovers over "Settings", which is highlighted in blue.](/assets/images/help/desktop/mac-choose-settings.png)
+
 2. In the "Settings" window, click **Git**.
 
-   ![Screenshot of the "Git" pane in the "Settings" window. In the left sidebar, an option labeled "Git" is highlighted in blue and outlined in orange.](/assets/images/help/desktop/mac-select-git-pane.png)
-3. In the "Name" field, type the name you'd like to use for your Git configuration.
-4. In the "Email" dropdown menu, select the email address you would like to use for your commits. You can select an email address associated with your GitHub account, or select "Other" and enter another email address.
-5. Click **Save**.
+3. Click the **Author** tab.
+
+4. Select **Use Git configuration**, then next to the global identity, click **Edit**.
+
+   ![Screenshot of the "Author" tab on a Mac. The expanded global identity editor is outlined in dark orange.](/assets/images/help/desktop/mac-git-global-identity.png)
+
+5. In the "Name" field, type the name you'd like to use for your Git configuration.
+
+6. Select or type the email address you want to use for your commits. If the "Email" dropdown menu is shown, you can select an address from your signed-in accounts, or select **Other** and type a different address.
+
+7. Click **Save**.
 
 </div>
 
@@ -56,19 +67,108 @@ Configuring your global author information in GitHub Desktop will update the nam
 
 2. In the "Options" window, click **Git**.
 
-   ![Screenshot of the "Git" pane in the "Options" window. In the left sidebar, an option labeled "Git" is highlighted in blue.](/assets/images/help/desktop/windows-select-git-pane.png)
+3. Click the **Author** tab.
 
-3. In the "Name" field, type the name you'd like to use for your Git configuration.
+4. Select **Use Git configuration**, then next to the global identity, click **Edit**.
 
-4. In the "Email" dropdown menu, select the email address you would like to use for your commits. You can select an email address associated with your GitHub account, or select "Other" and enter another email address.
+   ![Screenshot of the "Author" tab in Windows Options. The expanded global identity editor is outlined in dark orange.](/assets/images/help/desktop/windows-git-global-identity.png)
 
-5. Click **Save**.
+5. In the "Name" field, type the name you'd like to use for your Git configuration.
+
+6. Select or type the email address you want to use for your commits. If the "Email" dropdown menu is shown, you can select an address from your signed-in accounts, or select **Other** and type a different address.
+
+7. Click **Save**.
 
 </div>
 
+## Using a separate commit identity for each account
+
+Use account identities when you want GitHub Desktop to choose your commit name and email address based on the account assigned to each repository. First, sign in to your accounts and assign an account to each repository. See [Using multiple accounts in GitHub Desktop](/en/desktop/installing-and-authenticating-to-github-desktop/using-multiple-accounts-in-github-desktop).
+
+Each identity starts with the account's profile name, or username if no profile name is set, and preferred email address. These values follow account profile updates until you edit them. Editing one field does not stop updates to the other field.
+
+<div class="ghd-tool mac">
+
+1. In the menu bar, select **GitHub Desktop**, then click **Settings**.
+
+   ![Screenshot of the menu bar on a Mac. Under the open "GitHub Desktop" dropdown menu, the cursor hovers over "Settings", which is highlighted in blue.](/assets/images/help/desktop/mac-choose-settings.png)
+
+2. In the "Settings" window, click **Git**.
+
+3. Click the **Author** tab.
+
+4. Under "Commit name and email", select **Use a separate identity for each account**.
+
+5. Next to an account's identity, click **Edit**.
+
+   ![Screenshot of account identities on a Mac. The expanded @octocat editor is outlined in dark orange, with @mona below it.](/assets/images/help/desktop/mac-git-account-identities.png)
+
+6. In the "Name" and "Email" fields, type the name and email address you want to use for that account's commits.
+
+7. To edit another account's identity, click **Done**, then click **Edit** next to the other account.
+
+8. Click **Save**.
+
+</div>
+
+<div class="ghd-tool windows">
+
+1. Use the **File** menu, then click **Options**.
+
+   ![Screenshot of the "GitHub Desktop" menu bar on Windows. In the expanded "File" dropdown menu, the "Options" item is outlined in orange.](/assets/images/help/desktop/windows-choose-options.png)
+
+2. In the "Options" window, click **Git**.
+
+3. Click the **Author** tab.
+
+4. Under "Commit name and email", select **Use a separate identity for each account**.
+
+5. Next to an account's identity, click **Edit**.
+
+   ![Screenshot of Windows Options. The @octocat editor is outlined in dark orange, with @mona and the unchecked external app option also visible.](/assets/images/help/desktop/windows-git-account-identities.png)
+
+6. In the "Name" and "Email" fields, type the name and email address you want to use for that account's commits.
+
+7. To edit another account's identity, click **Done**, then click **Edit** next to the other account.
+
+8. Click **Save**.
+
+</div>
+
+**Done** only closes an identity editor. **Save** applies your changes, and **Cancel** discards unsaved changes.
+
+Changes to an account's identity apply to all repositories assigned to that account. The saved name and email address remain available after you sign out, so you can continue making local commits in repositories that keep their account assignment. Signing out still removes the account's authentication credentials.
+
+By default, account identities only affect commits made in GitHub Desktop. They do not change your Git configuration or the identity used by other applications.
+
+Account identities do not rewrite existing commits. Git preserves the original author when you amend, rebase, or cherry-pick a commit.
+
+## Using account identities in external applications
+
+To use your account identities as defaults in command-line Git or other Git applications, enable **Manage authorship for external applications**. This additional setting is off by default and is only shown when **Use a separate identity for each account** is selected.
+
+1. In the **Git** settings pane, on the **Author** tab, select **Use a separate identity for each account**.
+2. Select **Manage authorship for external applications**.
+3. Click **Save**.
+
+GitHub Desktop adds an include to your global Git configuration. This supplies default names and email addresses for repositories tracked by GitHub Desktop that have an assigned account, including their linked worktrees. Nested repositories and submodules do not inherit an identity just because they are inside a tracked repository.
+
+These are Git defaults, not enforced identities. Repository-local and worktree-specific Git settings, explicit author or committer settings, and environment or command-line overrides retain their normal precedence. An external application can therefore use a different identity from GitHub Desktop.
+
+> [!IMPORTANT]
+> Assign the same account to tracked checkouts that share linked worktrees. If their assignments differ, the last matching entry in the generated Git configuration supplies the external defaults for the entire worktree network, including unassigned worktrees.
+
+GitHub Desktop synchronizes identity and repository assignment changes while it is running. Existing defaults remain in Git configuration when you close the app, but changes are not synchronized until it is running again.
+
+To stop managing external applications, deselect **Manage authorship for external applications** and click **Save**. This removes the managed include and reveals your current Git settings, rather than restoring an older name or email address. GitHub Desktop continues using your per-account identities.
+
+Selecting **Use Git configuration** and saving also deactivates external management, but remembers the checkbox selection. If you switch back to separate account identities and save, the saved selection takes effect again.
+
 ## Configuring different author information for an individual repository
 
-You can change the name and email address used to author commits in a specific repository. This local Git configuration will override your global Git configuration settings for this one repository only.
+When **Use Git configuration** is selected, you can change the name and email address used to author commits in a specific repository. This local Git configuration overrides your global Git configuration settings for this repository only.
+
+If you use a separate identity for each account and the repository has an assigned account, GitHub Desktop uses that account's identity instead of repository-specific Git author settings. To change it, follow [Using a separate commit identity for each account](#using-a-separate-commit-identity-for-each-account). To use repository-specific Git author settings in GitHub Desktop instead, select **Use Git configuration** in the **Git** settings pane and save.
 
 <div class="ghd-tool mac">
 
@@ -87,7 +187,7 @@ You can change the name and email address used to author commits in a specific r
 
 5. In the "Name" field, type the name you'd like to use for your local Git configuration.
 
-6. In the "Email" dropdown menu, select the email address you would like to use for your commits. You can select an email address associated with your GitHub account, or select "Other" and enter another email address.
+6. Select or type the email address you want to use for your commits. If the "Email" dropdown menu is shown, you can select an address from your signed-in accounts, or select **Other** and type a different address.
 
 7. Click **Save**.
 
@@ -102,7 +202,7 @@ You can change the name and email address used to author commits in a specific r
 3. Under "For this repository I wish to", select **Use a local Git config**.
    ![Screenshot of the "Git Config" pane in the "Repository Settings" window. The "Use a local Git config" radio button is selected and outlined in orange.](/assets/images/help/desktop/use-local-git-config.png)
 4. In the "Name" field, type the name you'd like to use for your local Git configuration.
-5. In the "Email" dropdown menu, select the email address you would like to use for your commits. You can select an email address associated with your GitHub account, or select "Other" and enter another email address.
+5. Select or type the email address you want to use for your commits. If the "Email" dropdown menu is shown, you can select an address from your signed-in accounts, or select **Other** and type a different address.
 6. Click **Save**.
 
 </div>
@@ -117,8 +217,6 @@ You can configure the default branch that will be used when you create a new rep
 
    ![Screenshot of the menu bar on a Mac. Under the open "GitHub Desktop" dropdown menu, the cursor hovers over "Settings", which is highlighted in blue.](/assets/images/help/desktop/mac-choose-settings.png)
 2. In the "Settings" window, click **Git**.
-
-   ![Screenshot of the "Git" pane in the "Settings" window. In the left sidebar, an option labeled "Git" is highlighted in blue and outlined in orange.](/assets/images/help/desktop/mac-select-git-pane.png)
 3. Click the **Default branch** tab.
 4. Edit the name of the default branch as needed.
 5. Click **Save**.
@@ -131,12 +229,9 @@ You can configure the default branch that will be used when you create a new rep
 
    ![Screenshot of the "GitHub Desktop" menu bar on Windows. In the expanded "File" dropdown menu, the "Options" item is outlined in orange.](/assets/images/help/desktop/windows-choose-options.png)
 2. In the "Options" window, click **Git**.
-
-![Screenshot of the "Git" pane in the "Options" window. In the left sidebar, an option labeled "Git" is highlighted in blue.](/assets/images/help/desktop/windows-select-git-pane.png)
-
-1. Click the **Default branch** tab.
-2. Edit the name of the default branch as needed.
-3. Click **Save**.
+3. Click the **Default branch** tab.
+4. Edit the name of the default branch as needed.
+5. Click **Save**.
 
 </div>
 
@@ -152,8 +247,6 @@ You can configure hook environment settings in the **Hooks** tab of the **Git** 
 
    ![Screenshot of the menu bar on a Mac. Under the open "GitHub Desktop" dropdown menu, the cursor hovers over "Settings", which is highlighted in blue.](/assets/images/help/desktop/mac-choose-settings.png)
 2. In the "Settings" window, click **Git**.
-
-   ![Screenshot of the "Git" pane in the "Settings" window. In the left sidebar, an option labeled "Git" is highlighted in blue and outlined in orange.](/assets/images/help/desktop/mac-select-git-pane.png)
 3. Click the **Hooks** tab.
 
 </div>
@@ -164,10 +257,7 @@ You can configure hook environment settings in the **Hooks** tab of the **Git** 
 
    ![Screenshot of the "GitHub Desktop" menu bar on Windows. In the expanded "File" dropdown menu, the "Options" item is outlined in orange.](/assets/images/help/desktop/windows-choose-options.png)
 2. In the "Options" window, click **Git**.
-
-![Screenshot of the "Git" pane in the "Options" window. In the left sidebar, an option labeled "Git" is highlighted in blue.](/assets/images/help/desktop/windows-select-git-pane.png)
-
-1. Click the **Hooks** tab.
+3. Click the **Hooks** tab.
 
 </div>
 

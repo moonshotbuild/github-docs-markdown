@@ -44,7 +44,7 @@ POST /repos/{owner}/{repo}/git/blobs
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -52,7 +52,7 @@ POST /repos/{owner}/{repo}/git/blobs
   The new blob's content.
 
 * **`encoding`** (string)
-  The encoding used for content. Currently, "utf-8" and "base64" are supported.
+  The encoding used for `content`. Currently, `"utf-8"` and `"base64"` are supported.
   Default: `utf-8`
 
 ### HTTP response status codes
@@ -115,7 +115,7 @@ Note This endpoint supports blobs up to 100 megabytes in size.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`file_sha`** (string) (required)
 

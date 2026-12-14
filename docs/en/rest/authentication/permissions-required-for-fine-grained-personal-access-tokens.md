@@ -95,8 +95,8 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `PATCH /orgs/{org}/interaction-limits/pulls/creation-cap` | write | PAT | ✗ |
 | `GET /orgs/{org}/rulesets` | write | PAT | ✗ |
 | `POST /orgs/{org}/rulesets` | write | PAT | ✗ |
-| `GET /orgs/{org}/rulesets/rule-suites` | write | PAT | ✗ |
-| `GET /orgs/{org}/rulesets/rule-suites/{rule_suite_id}` | write | PAT | ✗ |
+| `GET /orgs/{org}/rulesets/rule-suites` | write | PAT | ✓ |
+| `GET /orgs/{org}/rulesets/rule-suites/{rule_suite_id}` | write | PAT | ✓ |
 | `GET /orgs/{org}/rulesets/{ruleset_id}` | write | PAT | ✗ |
 | `PUT /orgs/{org}/rulesets/{ruleset_id}` | write | PAT | ✗ |
 | `DELETE /orgs/{org}/rulesets/{ruleset_id}` | write | PAT | ✗ |
@@ -1156,8 +1156,6 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /repos/{owner}/{repo}/private-vulnerability-reporting` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/properties/values` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/rules/branches/{branch}` | read | PAT | ✗ |
-| `GET /repos/{owner}/{repo}/rulesets` | read | PAT | ✗ |
-| `GET /repos/{owner}/{repo}/rulesets/{ruleset_id}` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/stargazers/count` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/stargazers/history` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/stats/code_frequency` | read | PAT | ✗ |

@@ -44,7 +44,7 @@ enforcement statuses are not returned.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -123,7 +123,7 @@ Get all the rulesets for a repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -140,7 +140,7 @@ Get all the rulesets for a repository.
 - **`targets`** (string)
   A comma-separated list of rule targets to filter by.
   If provided, only rulesets that apply to the specified targets will be returned.
-  For example, branch,tag,push.
+  For example, `branch,tag,push`.
 
 ### HTTP response status codes
 
@@ -352,7 +352,7 @@ Create a ruleset for a repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -365,18 +365,18 @@ Create a ruleset for a repository.
   Can be one of: `branch`, `tag`, `push`
 
 - **`enforcement`** (string) (required)
-  The enforcement level of the ruleset. evaluate allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (evaluate is only available with GitHub Enterprise).
+  The enforcement level of the ruleset. `evaluate` allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (`evaluate` is only available with GitHub Enterprise).
   Can be one of: `disabled`, `active`, `evaluate`
 
 - **`bypass_actors`** (array of objects)
   The actors that can bypass the rules in this ruleset
   - **`actor_id`** (integer or null)
-    The ID of the actor that can bypass a ruleset. Required for Integration, RepositoryRole, Team, and User actor types. If actor_type is OrganizationAdmin, actor_id is ignored. If actor_type is DeployKey, this should be null. OrganizationAdmin is not applicable for personal repositories.
+    The ID of the actor that can bypass a ruleset. Required for `Integration`, `RepositoryRole`, `Team`, and `User` actor types. If `actor_type` is `OrganizationAdmin`, `actor_id` is ignored. If `actor_type` is `DeployKey`, this should be null. `OrganizationAdmin` is not applicable for personal repositories.
   - **`actor_type`** (string) (required)
     The type of actor that can bypass a ruleset.
     Can be one of: `Integration`, `OrganizationAdmin`, `RepositoryRole`, `Team`, `DeployKey`, `User`
   - **`bypass_mode`** (string)
-    When the specified actor can bypass the ruleset. pull_request means that an actor can only bypass rules on pull requests. pull_request is not applicable for the DeployKey actor type. Also, pull_request is only applicable to branch rulesets. When bypass_mode is exempt, rules will not be run for that actor and a bypass audit entry will not be created.
+    When the specified actor can bypass the ruleset. `pull_request` means that an actor can only bypass rules on pull requests. `pull_request` is not applicable for the `DeployKey` actor type. Also, `pull_request` is only applicable to branch rulesets. When `bypass_mode` is `exempt`, rules will not be run for that actor and a bypass audit entry will not be created.
     Default: `always`
     Can be one of: `always`, `pull_request`, `exempt`
 
@@ -384,7 +384,7 @@ Create a ruleset for a repository.
   Parameters for a repository ruleset ref name condition
   - **`ref_name`** (object)
     - **`include`** (array of strings)
-      Array of ref names or patterns to include. One of these patterns must match for the condition to pass. Also accepts ~DEFAULT_BRANCH to include the default branch or ~ALL to include all branches.
+      Array of ref names or patterns to include. One of these patterns must match for the condition to pass. Also accepts `~DEFAULT_BRANCH` to include the default branch or `~ALL` to include all branches.
     - **`exclude`** (array of strings)
       Array of ref names or patterns to exclude. The condition will not pass if any of these patterns match.
 
@@ -447,8 +447,8 @@ Create a ruleset for a repository.
       Can be one of: `pull_request`
     - **`parameters`** (object)
       - **`allowed_merge_methods`** (array of strings)
-        Array of allowed merge methods. Allowed values include merge, squash, and rebase. At least one option must be enabled.
-        Supported values are: merge, squash, rebase
+        Array of allowed merge methods. Allowed values include `merge`, `squash`, and `rebase`. At least one option must be enabled.
+        Supported values are: `merge`, `squash`, `rebase`
       - **`dismiss_stale_reviews_on_push`** (boolean) (required)
         New, reviewable commits pushed will dismiss previous pull request review approvals.
       - **`dismissal_restriction`** (object)
@@ -918,7 +918,7 @@ making the API request has write access to the ruleset.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ruleset_id`** (integer) (required)
   The ID of the ruleset.
@@ -972,7 +972,7 @@ Update a ruleset for a repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ruleset_id`** (integer) (required)
   The ID of the ruleset.
@@ -987,18 +987,18 @@ Update a ruleset for a repository.
   Can be one of: `branch`, `tag`, `push`
 
 - **`enforcement`** (string)
-  The enforcement level of the ruleset. evaluate allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (evaluate is only available with GitHub Enterprise).
+  The enforcement level of the ruleset. `evaluate` allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (`evaluate` is only available with GitHub Enterprise).
   Can be one of: `disabled`, `active`, `evaluate`
 
 - **`bypass_actors`** (array of objects)
   The actors that can bypass the rules in this ruleset
   - **`actor_id`** (integer or null)
-    The ID of the actor that can bypass a ruleset. Required for Integration, RepositoryRole, Team, and User actor types. If actor_type is OrganizationAdmin, actor_id is ignored. If actor_type is DeployKey, this should be null. OrganizationAdmin is not applicable for personal repositories.
+    The ID of the actor that can bypass a ruleset. Required for `Integration`, `RepositoryRole`, `Team`, and `User` actor types. If `actor_type` is `OrganizationAdmin`, `actor_id` is ignored. If `actor_type` is `DeployKey`, this should be null. `OrganizationAdmin` is not applicable for personal repositories.
   - **`actor_type`** (string) (required)
     The type of actor that can bypass a ruleset.
     Can be one of: `Integration`, `OrganizationAdmin`, `RepositoryRole`, `Team`, `DeployKey`, `User`
   - **`bypass_mode`** (string)
-    When the specified actor can bypass the ruleset. pull_request means that an actor can only bypass rules on pull requests. pull_request is not applicable for the DeployKey actor type. Also, pull_request is only applicable to branch rulesets. When bypass_mode is exempt, rules will not be run for that actor and a bypass audit entry will not be created.
+    When the specified actor can bypass the ruleset. `pull_request` means that an actor can only bypass rules on pull requests. `pull_request` is not applicable for the `DeployKey` actor type. Also, `pull_request` is only applicable to branch rulesets. When `bypass_mode` is `exempt`, rules will not be run for that actor and a bypass audit entry will not be created.
     Default: `always`
     Can be one of: `always`, `pull_request`, `exempt`
 
@@ -1006,7 +1006,7 @@ Update a ruleset for a repository.
   Parameters for a repository ruleset ref name condition
   - **`ref_name`** (object)
     - **`include`** (array of strings)
-      Array of ref names or patterns to include. One of these patterns must match for the condition to pass. Also accepts ~DEFAULT_BRANCH to include the default branch or ~ALL to include all branches.
+      Array of ref names or patterns to include. One of these patterns must match for the condition to pass. Also accepts `~DEFAULT_BRANCH` to include the default branch or `~ALL` to include all branches.
     - **`exclude`** (array of strings)
       Array of ref names or patterns to exclude. The condition will not pass if any of these patterns match.
 
@@ -1069,8 +1069,8 @@ Update a ruleset for a repository.
       Can be one of: `pull_request`
     - **`parameters`** (object)
       - **`allowed_merge_methods`** (array of strings)
-        Array of allowed merge methods. Allowed values include merge, squash, and rebase. At least one option must be enabled.
-        Supported values are: merge, squash, rebase
+        Array of allowed merge methods. Allowed values include `merge`, `squash`, and `rebase`. At least one option must be enabled.
+        Supported values are: `merge`, `squash`, `rebase`
       - **`dismiss_stale_reviews_on_push`** (boolean) (required)
         New, reviewable commits pushed will dismiss previous pull request review approvals.
       - **`dismissal_restriction`** (object)
@@ -1370,7 +1370,7 @@ Delete a ruleset for a repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ruleset_id`** (integer) (required)
   The ID of the ruleset.
@@ -1418,7 +1418,7 @@ Get the history of a repository ruleset.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -1481,7 +1481,7 @@ Get a version of a repository ruleset.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ruleset_id`** (integer) (required)
   The ID of the ruleset.

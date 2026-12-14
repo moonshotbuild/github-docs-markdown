@@ -46,10 +46,10 @@ OAuth app tokens and personal access tokens (classic) need the read:org and repo
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`affiliation`** (string)
-  Filter collaborators returned by their affiliation. outside means all outside collaborators of an organization-owned repository. direct means all collaborators with permissions to an organization-owned repository, regardless of organization membership status. all means all collaborators the authenticated user can see.
+  Filter collaborators returned by their affiliation. `outside` means all outside collaborators of an organization-owned repository. `direct` means all collaborators with permissions to an organization-owned repository, regardless of organization membership status. `all` means all collaborators the authenticated user can see.
   Default: `all`
   Can be one of: `outside`, `direct`, `all`
 
@@ -139,7 +139,7 @@ OAuth app tokens and personal access tokens (classic) need the read:org and repo
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`username`** (string) (required)
   The handle for the GitHub user account.
@@ -197,7 +197,7 @@ You are limited to sending 50 invitations to a repository per 24 hour period. No
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`username`** (string) (required)
   The handle for the GitHub user account.
@@ -205,7 +205,7 @@ You are limited to sending 50 invitations to a repository per 24 hour period. No
 #### Body parameters
 
 - **`permission`** (string)
-  The permission to grant the collaborator. Only valid on organization-owned repositories. We accept the following permissions to be set: pull, triage, moderate, push, maintain, admin and you can also specify a custom repository role name, if the owning organization has defined any.
+  The permission to grant the collaborator. Only valid on organization-owned repositories. We accept the following permissions to be set: `pull`, `triage`, `moderate`, `push`, `maintain`, `admin` and you can also specify a custom repository role name, if the owning organization has defined any.
   Default: `push`
 
 ### HTTP response status codes
@@ -448,7 +448,7 @@ For more information on fork permissions, see "About permissions and visibility 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`username`** (string) (required)
   The handle for the GitHub user account.
@@ -502,7 +502,7 @@ There is presently not a way to differentiate between an organization level gran
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`username`** (string) (required)
   The handle for the GitHub user account.

@@ -52,19 +52,19 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
 
 * **`classification`** (string)
   A comma-separated list of vulnerability classifications. If specified, only alerts for vulnerabilities with these classifications will be returned.
-  Can be: malware, general
+  Can be: `malware`, `general`
 
 * **`state`** (string)
   A comma-separated list of states. If specified, only alerts with these states will be returned.
-  Can be: auto\_dismissed, dismissed, fixed, open
+  Can be: `auto_dismissed`, `dismissed`, `fixed`, `open`
 
 * **`severity`** (string)
   A comma-separated list of severities. If specified, only alerts with these severities will be returned.
-  Can be: low, medium, high, critical
+  Can be: `low`, `medium`, `high`, `critical`
 
 * **`ecosystem`** (string)
   A comma-separated list of ecosystems. If specified, only alerts for these ecosystems will be returned.
-  Can be: composer, go, maven, npm, nuget, pip, pub, rubygems, rust
+  Can be: `composer`, `go`, `maven`, `npm`, `nuget`, `pip`, `pub`, `rubygems`, `rust`
 
 * **`package`** (string)
   A comma-separated list of package names. If specified, only alerts for these packages will be returned.
@@ -72,20 +72,20 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
 * **`epss_percentage`** (string)
   CVE Exploit Prediction Scoring System (EPSS) percentage. Can be specified as:
 
-  An exact number (n)
-  Comparators such as >n, \<n, >=n, <=n
-  A range like n..n, where n is a number from 0.0 to 1.0
+  An exact number (`n`)
+  Comparators such as `>n`, `<n`, `>=n`, `<=n`
+  A range like `n..n`, where `n` is a number from 0.0 to 1.0
 
   Filters the list of alerts based on EPSS percentages. If specified, only alerts with the provided EPSS percentages will be returned.
 
 * **`has`** (string or array of strings)
   Filters the list of alerts based on whether the alert has the given value. If specified, only alerts meeting this criterion will be returned.
-  Multiple has filters can be passed to filter for alerts that have all of the values. Currently, only patch is supported.
+  Multiple `has` filters can be passed to filter for alerts that have all of the values. Currently, only `patch` is supported.
 
 * **`assignee`** (string)
   Filter alerts by assignees.
-  Provide a comma-separated list of user handles (e.g., octocat or octocat,hubot) to return alerts assigned to any of the specified users.
-  Use \* to list alerts with at least one assignee or none to list alerts with no assignees.
+  Provide a comma-separated list of user handles (e.g., `octocat` or `octocat,hubot`) to return alerts assigned to any of the specified users.
+  Use `*` to list alerts with at least one assignee or `none` to list alerts with no assignees.
 
 * **`scope`** (string)
   The scope of the vulnerable dependency. If specified, only alerts with this scope will be returned.
@@ -99,9 +99,9 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
 
 * **`sort`** (string)
   The property by which to sort the results.
-  created means when the alert was created.
-  updated means when the alert's state last changed.
-  epss\_percentage sorts alerts by the Exploit Prediction Scoring System (EPSS) percentage.
+  `created` means when the alert was created.
+  `updated` means when the alert's state last changed.
+  `epss_percentage` sorts alerts by the Exploit Prediction Scoring System (EPSS) percentage.
   Default: `created`
   Can be one of: `created`, `updated`, `epss_percentage`
 
@@ -247,7 +247,7 @@ Array of objects:
 * `assignees`: array of `Simple User` (see above)
 * `reachability`: object, read-only:
   * `verdict`: required, string, enum: `reachable`, `unreachable`, `potentially_reachable`, `unavailable`, `disabled`, read-only
-  * `reason`: string, enum: `unknown`, `unavailable_unsupported_ecosystem`, `unavailable_analysis_timed_out`, `potentially_reachable_invalid_manifest_path`, `potentially_reachable_missing_vulnerable_function_annotation`, `potentially_reachable_dependency_not_found`, `potentially_reachable_dependency_analysis_incomplete`, `potentially_reachable_repository_analysis_incomplete`, `potentially_reachable_call_found_outside_manifest_scope`, `potentially_reachable_unclassified_analysis_state`, `reachable_vulnerable_function_called`, `unreachable_vulnerable_function_not_called`, `potentially_reachable_unresolved_dynamic_call`, read-only
+  * `reason`: string, enum: `unknown`, `unavailable_unsupported_ecosystem`, `unavailable_analysis_timed_out`, `potentially_reachable_invalid_manifest_path`, `potentially_reachable_missing_vulnerable_function_annotation`, `potentially_reachable_dependency_not_found`, `potentially_reachable_dependency_analysis_incomplete`, `potentially_reachable_repository_analysis_incomplete`, `potentially_reachable_call_found_outside_manifest_scope`, `potentially_reachable_unclassified_analysis_state`, `reachable_vulnerable_function_called`, `unreachable_vulnerable_function_not_called`, `potentially_reachable_unresolved_dynamic_call`, `potentially_reachable_vulnerability_not_reviewable`, read-only
 * `repository`: required, `Simple Repository`:
   * `id`: required, integer, format: int64
   * `node_id`: required, string
@@ -320,19 +320,19 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
 
 * **`classification`** (string)
   A comma-separated list of vulnerability classifications. If specified, only alerts for vulnerabilities with these classifications will be returned.
-  Can be: malware, general
+  Can be: `malware`, `general`
 
 * **`state`** (string)
   A comma-separated list of states. If specified, only alerts with these states will be returned.
-  Can be: auto\_dismissed, dismissed, fixed, open
+  Can be: `auto_dismissed`, `dismissed`, `fixed`, `open`
 
 * **`severity`** (string)
   A comma-separated list of severities. If specified, only alerts with these severities will be returned.
-  Can be: low, medium, high, critical
+  Can be: `low`, `medium`, `high`, `critical`
 
 * **`ecosystem`** (string)
   A comma-separated list of ecosystems. If specified, only alerts for these ecosystems will be returned.
-  Can be: composer, go, maven, npm, nuget, pip, pub, rubygems, rust
+  Can be: `composer`, `go`, `maven`, `npm`, `nuget`, `pip`, `pub`, `rubygems`, `rust`
 
 * **`package`** (string)
   A comma-separated list of package names. If specified, only alerts for these packages will be returned.
@@ -340,9 +340,9 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
 * **`epss_percentage`** (string)
   CVE Exploit Prediction Scoring System (EPSS) percentage. Can be specified as:
 
-  An exact number (n)
-  Comparators such as >n, \<n, >=n, <=n
-  A range like n..n, where n is a number from 0.0 to 1.0
+  An exact number (`n`)
+  Comparators such as `>n`, `<n`, `>=n`, `<=n`
+  A range like `n..n`, where `n` is a number from 0.0 to 1.0
 
   Filters the list of alerts based on EPSS percentages. If specified, only alerts with the provided EPSS percentages will be returned.
 
@@ -351,20 +351,20 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
 
 * **`artifact_registry`** (string)
   A comma-separated list of Artifact Registry name strings. If specified, only alerts for repositories with storage records matching these registries will be returned.
-  Can be: jfrog-artifactory
+  Can be: `jfrog-artifactory`
 
 * **`has`** (string or array of strings)
   Filters the list of alerts based on whether the alert has the given value. If specified, only alerts meeting this criterion will be returned.
-  Multiple has filters can be passed to filter for alerts that have all of the values.
+  Multiple `has` filters can be passed to filter for alerts that have all of the values.
 
 * **`assignee`** (string)
   Filter alerts by assignees.
-  Provide a comma-separated list of user handles (e.g., octocat or octocat,hubot) to return alerts assigned to any of the specified users.
-  Use \* to list alerts with at least one assignee or none to list alerts with no assignees.
+  Provide a comma-separated list of user handles (e.g., `octocat` or `octocat,hubot`) to return alerts assigned to any of the specified users.
+  Use `*` to list alerts with at least one assignee or `none` to list alerts with no assignees.
 
 * **`runtime_risk`** (string)
   A comma-separated list of runtime risk strings. If specified, only alerts for repositories with deployment records matching these risks will be returned.
-  Can be: critical-resource, internet-exposed, sensitive-data, lateral-movement
+  Can be: `critical-resource`, `internet-exposed`, `sensitive-data`, `lateral-movement`
 
 * **`scope`** (string)
   The scope of the vulnerable dependency. If specified, only alerts with this scope will be returned.
@@ -378,9 +378,9 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
 
 * **`sort`** (string)
   The property by which to sort the results.
-  created means when the alert was created.
-  updated means when the alert's state last changed.
-  epss\_percentage sorts alerts by the Exploit Prediction Scoring System (EPSS) percentage.
+  `created` means when the alert was created.
+  `updated` means when the alert's state last changed.
+  `epss_percentage` sorts alerts by the Exploit Prediction Scoring System (EPSS) percentage.
   Default: `created`
   Can be one of: `created`, `updated`, `epss_percentage`
 
@@ -450,23 +450,23 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`classification`** (string)
   A comma-separated list of vulnerability classifications. If specified, only alerts for vulnerabilities with these classifications will be returned.
-  Can be: malware, general
+  Can be: `malware`, `general`
 
 * **`state`** (string)
   A comma-separated list of states. If specified, only alerts with these states will be returned.
-  Can be: auto\_dismissed, dismissed, fixed, open
+  Can be: `auto_dismissed`, `dismissed`, `fixed`, `open`
 
 * **`severity`** (string)
   A comma-separated list of severities. If specified, only alerts with these severities will be returned.
-  Can be: low, medium, high, critical
+  Can be: `low`, `medium`, `high`, `critical`
 
 * **`ecosystem`** (string)
   A comma-separated list of ecosystems. If specified, only alerts for these ecosystems will be returned.
-  Can be: composer, go, maven, npm, nuget, pip, pub, rubygems, rust
+  Can be: `composer`, `go`, `maven`, `npm`, `nuget`, `pip`, `pub`, `rubygems`, `rust`
 
 * **`package`** (string)
   A comma-separated list of package names. If specified, only alerts for these packages will be returned.
@@ -477,20 +477,20 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
 * **`epss_percentage`** (string)
   CVE Exploit Prediction Scoring System (EPSS) percentage. Can be specified as:
 
-  An exact number (n)
-  Comparators such as >n, \<n, >=n, <=n
-  A range like n..n, where n is a number from 0.0 to 1.0
+  An exact number (`n`)
+  Comparators such as `>n`, `<n`, `>=n`, `<=n`
+  A range like `n..n`, where `n` is a number from 0.0 to 1.0
 
   Filters the list of alerts based on EPSS percentages. If specified, only alerts with the provided EPSS percentages will be returned.
 
 * **`has`** (string or array of strings)
   Filters the list of alerts based on whether the alert has the given value. If specified, only alerts meeting this criterion will be returned.
-  Multiple has filters can be passed to filter for alerts that have all of the values. Currently, only patch is supported.
+  Multiple `has` filters can be passed to filter for alerts that have all of the values. Currently, only `patch` is supported.
 
 * **`assignee`** (string)
   Filter alerts by assignees.
-  Provide a comma-separated list of user handles (e.g., octocat or octocat,hubot) to return alerts assigned to any of the specified users.
-  Use \* to list alerts with at least one assignee or none to list alerts with no assignees.
+  Provide a comma-separated list of user handles (e.g., `octocat` or `octocat,hubot`) to return alerts assigned to any of the specified users.
+  Use `*` to list alerts with at least one assignee or `none` to list alerts with no assignees.
 
 * **`scope`** (string)
   The scope of the vulnerable dependency. If specified, only alerts with this scope will be returned.
@@ -504,9 +504,9 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
 
 * **`sort`** (string)
   The property by which to sort the results.
-  created means when the alert was created.
-  updated means when the alert's state last changed.
-  epss\_percentage sorts alerts by the Exploit Prediction Scoring System (EPSS) percentage.
+  `created` means when the alert was created.
+  `updated` means when the alert's state last changed.
+  `epss_percentage` sorts alerts by the Exploit Prediction Scoring System (EPSS) percentage.
   Default: `created`
   Can be one of: `created`, `updated`, `epss_percentage`
 
@@ -654,7 +654,7 @@ Array of objects:
 * `assignees`: array of `Simple User` (see above)
 * `reachability`: object, read-only:
   * `verdict`: required, string, enum: `reachable`, `unreachable`, `potentially_reachable`, `unavailable`, `disabled`, read-only
-  * `reason`: string, enum: `unknown`, `unavailable_unsupported_ecosystem`, `unavailable_analysis_timed_out`, `potentially_reachable_invalid_manifest_path`, `potentially_reachable_missing_vulnerable_function_annotation`, `potentially_reachable_dependency_not_found`, `potentially_reachable_dependency_analysis_incomplete`, `potentially_reachable_repository_analysis_incomplete`, `potentially_reachable_call_found_outside_manifest_scope`, `potentially_reachable_unclassified_analysis_state`, `reachable_vulnerable_function_called`, `unreachable_vulnerable_function_not_called`, `potentially_reachable_unresolved_dynamic_call`, read-only
+  * `reason`: string, enum: `unknown`, `unavailable_unsupported_ecosystem`, `unavailable_analysis_timed_out`, `potentially_reachable_invalid_manifest_path`, `potentially_reachable_missing_vulnerable_function_annotation`, `potentially_reachable_dependency_not_found`, `potentially_reachable_dependency_analysis_incomplete`, `potentially_reachable_repository_analysis_incomplete`, `potentially_reachable_call_found_outside_manifest_scope`, `potentially_reachable_unclassified_analysis_state`, `reachable_vulnerable_function_called`, `unreachable_vulnerable_function_not_called`, `potentially_reachable_unresolved_dynamic_call`, `potentially_reachable_vulnerability_not_reviewable`, read-only
 
 ## Get a Dependabot alert
 
@@ -677,13 +677,13 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`alert_number`** (integer) (required)
   The number that identifies a Dependabot alert in its repository.
   You can find this at the end of the URL for a Dependabot alert within GitHub,
-  or in number fields in the response from the
-  GET /repos/{owner}/{repo}/dependabot/alerts operation.
+  or in `number` fields in the response from the
+  `GET /repos/{owner}/{repo}/dependabot/alerts` operation.
 
 ### HTTP response status codes
 
@@ -810,7 +810,7 @@ curl -L \
 * `assignees`: array of `Simple User` (see above)
 * `reachability`: object, read-only:
   * `verdict`: required, string, enum: `reachable`, `unreachable`, `potentially_reachable`, `unavailable`, `disabled`, read-only
-  * `reason`: string, enum: `unknown`, `unavailable_unsupported_ecosystem`, `unavailable_analysis_timed_out`, `potentially_reachable_invalid_manifest_path`, `potentially_reachable_missing_vulnerable_function_annotation`, `potentially_reachable_dependency_not_found`, `potentially_reachable_dependency_analysis_incomplete`, `potentially_reachable_repository_analysis_incomplete`, `potentially_reachable_call_found_outside_manifest_scope`, `potentially_reachable_unclassified_analysis_state`, `reachable_vulnerable_function_called`, `unreachable_vulnerable_function_not_called`, `potentially_reachable_unresolved_dynamic_call`, read-only
+  * `reason`: string, enum: `unknown`, `unavailable_unsupported_ecosystem`, `unavailable_analysis_timed_out`, `potentially_reachable_invalid_manifest_path`, `potentially_reachable_missing_vulnerable_function_annotation`, `potentially_reachable_dependency_not_found`, `potentially_reachable_dependency_analysis_incomplete`, `potentially_reachable_repository_analysis_incomplete`, `potentially_reachable_call_found_outside_manifest_scope`, `potentially_reachable_unclassified_analysis_state`, `reachable_vulnerable_function_called`, `unreachable_vulnerable_function_not_called`, `potentially_reachable_unresolved_dynamic_call`, `potentially_reachable_vulnerability_not_reviewable`, read-only
 
 ## Update a Dependabot alert
 
@@ -834,23 +834,23 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`alert_number`** (integer) (required)
   The number that identifies a Dependabot alert in its repository.
   You can find this at the end of the URL for a Dependabot alert within GitHub,
-  or in number fields in the response from the
-  GET /repos/{owner}/{repo}/dependabot/alerts operation.
+  or in `number` fields in the response from the
+  `GET /repos/{owner}/{repo}/dependabot/alerts` operation.
 
 #### Body parameters
 
 * **`state`** (string)
   The state of the Dependabot alert.
-  A dismissed\_reason must be provided when setting the state to dismissed.
+  A `dismissed_reason` must be provided when setting the state to `dismissed`.
   Can be one of: `dismissed`, `open`
 
 * **`dismissed_reason`** (string)
-  Required when state is dismissed. A reason for dismissing the alert.
+  Required when `state` is `dismissed`. A reason for dismissing the alert.
   Can be one of: `fix_started`, `inaccurate`, `no_bandwidth`, `not_used`, `tolerable_risk`
 
 * **`dismissed_comment`** (string)
@@ -859,12 +859,12 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
 * **`assignees`** (array of strings)
   Usernames to assign to this Dependabot Alert.
   Pass one or more user logins to replace the set of assignees on this alert.
-  Send an empty array (\[]) to clear all assignees from the alert.
-  To assign an AI agent, include the bot login (for example, copilot-swe-agent\[bot]).
+  Send an empty array (`[]`) to clear all assignees from the alert.
+  To assign an AI agent, include the bot login (for example, `copilot-swe-agent[bot]`).
 
 * **`agent_assignment`** (object)
   Parameters for AI agent assignment. Only used when an agent bot login is
-  included in assignees. Ignored when no agent is being assigned.
+  included in `assignees`. Ignored when no agent is being assigned.
   * **`custom_instructions`** (string)
     Custom instructions for the agent.
   * **`custom_agent`** (string)

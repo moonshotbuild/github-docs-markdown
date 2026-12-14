@@ -136,17 +136,17 @@ Omitting workflow_path targets all workflows without storing an explicit conditi
   The name of the policy.
 
 - **`enforcement`** (string) (required)
-  The enforcement level of the ruleset. evaluate allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (evaluate is only available with GitHub Enterprise).
+  The enforcement level of the ruleset. `evaluate` allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (`evaluate` is only available with GitHub Enterprise).
   Can be one of: `disabled`, `active`, `evaluate`
 
 - **`conditions`** (object)
   Conditions for an organization Actions policy. The conditions object should contain one of
-  repository_name, repository_id, or repository_property, and may also contain workflow_path.
+  `repository_name`, `repository_id`, or `repository_property`, and may also contain `workflow_path`.
   - **`Repository ruleset conditions for repository names`** (object)
     Parameters for a repository name condition
     - **`repository_name`** (object) (required)
       - **`include`** (array of strings)
-        Array of repository names or patterns to include. One of these patterns must match for the condition to pass. Also accepts ~ALL to include all repositories.
+        Array of repository names or patterns to include. One of these patterns must match for the condition to pass. Also accepts `~ALL` to include all repositories.
       - **`exclude`** (array of strings)
         Array of repository names or patterns to exclude. The condition will not pass if any of these patterns match.
       - **`protected`** (boolean)
@@ -154,11 +154,11 @@ Omitting workflow_path targets all workflows without storing an explicit conditi
     - **`workflow_path`** (object)
       - **`include`** (array of strings) (required)
         Array of workflow file paths or glob patterns to include. An empty array includes all
-        workflows not matched by an excluded pattern. Use ~ALL by itself to include all workflows.
-        ~ALL cannot be combined with other included patterns.
+        workflows not matched by an excluded pattern. Use `~ALL` by itself to include all workflows.
+        `~ALL` cannot be combined with other included patterns.
       - **`exclude`** (array of strings) (required)
         Array of workflow file paths or glob patterns to exclude. The condition will not pass
-        if any of these patterns match. ~ALL is not allowed in this array.
+        if any of these patterns match. `~ALL` is not allowed in this array.
   - **`Repository ruleset conditions for repository IDs`** (object)
     Parameters for a repository ID condition
     - **`repository_id`** (object) (required)
@@ -167,11 +167,11 @@ Omitting workflow_path targets all workflows without storing an explicit conditi
     - **`workflow_path`** (object)
       - **`include`** (array of strings) (required)
         Array of workflow file paths or glob patterns to include. An empty array includes all
-        workflows not matched by an excluded pattern. Use ~ALL by itself to include all workflows.
-        ~ALL cannot be combined with other included patterns.
+        workflows not matched by an excluded pattern. Use `~ALL` by itself to include all workflows.
+        `~ALL` cannot be combined with other included patterns.
       - **`exclude`** (array of strings) (required)
         Array of workflow file paths or glob patterns to exclude. The condition will not pass
-        if any of these patterns match. ~ALL is not allowed in this array.
+        if any of these patterns match. `~ALL` is not allowed in this array.
   - **`Repository ruleset conditions for repository properties`** (object)
     Parameters for a repository property condition
     - **`repository_property`** (object) (required)
@@ -196,11 +196,11 @@ Omitting workflow_path targets all workflows without storing an explicit conditi
     - **`workflow_path`** (object)
       - **`include`** (array of strings) (required)
         Array of workflow file paths or glob patterns to include. An empty array includes all
-        workflows not matched by an excluded pattern. Use ~ALL by itself to include all workflows.
-        ~ALL cannot be combined with other included patterns.
+        workflows not matched by an excluded pattern. Use `~ALL` by itself to include all workflows.
+        `~ALL` cannot be combined with other included patterns.
       - **`exclude`** (array of strings) (required)
         Array of workflow file paths or glob patterns to exclude. The condition will not pass
-        if any of these patterns match. ~ALL is not allowed in this array.
+        if any of these patterns match. `~ALL` is not allowed in this array.
 
 - **`rules`** (array of objects)
   An array of rules within the policy.
@@ -223,7 +223,7 @@ Omitting workflow_path targets all workflows without storing an explicit conditi
     - **`parameters`** (object)
       - **`allowed_events`** (array of strings) (required)
         Select the events that can trigger Actions workflows.
-        Supported values are: branch_protection_rule, check_run, check_suite, create, delete, deployment, deployment_status, discussion, discussion_comment, fork, gollum, image_version, issue_comment, issues, label, merge_group, milestone, page_build, project, project_card, project_column, public, pull_request, pull_request_review, pull_request_review_comment, pull_request_target, push, registry_package, release, repository_dispatch, schedule, status, watch, workflow_call, workflow_dispatch, workflow_run
+        Supported values are: `branch_protection_rule`, `check_run`, `check_suite`, `create`, `delete`, `deployment`, `deployment_status`, `discussion`, `discussion_comment`, `fork`, `gollum`, `image_version`, `issue_comment`, `issues`, `label`, `merge_group`, `milestone`, `page_build`, `project`, `project_card`, `project_column`, `public`, `pull_request`, `pull_request_review`, `pull_request_review_comment`, `pull_request_target`, `push`, `registry_package`, `release`, `repository_dispatch`, `schedule`, `status`, `watch`, `workflow_call`, `workflow_dispatch`, `workflow_run`
   - **`require_lockfile`** (object)
     Require workflows to use a lockfile.
     - **`type`** (string) (required)
@@ -380,17 +380,17 @@ Omitting workflow_path preserves the policy's existing workflow targeting.
   The name of the policy.
 
 - **`enforcement`** (string)
-  The enforcement level of the ruleset. evaluate allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (evaluate is only available with GitHub Enterprise).
+  The enforcement level of the ruleset. `evaluate` allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (`evaluate` is only available with GitHub Enterprise).
   Can be one of: `disabled`, `active`, `evaluate`
 
 - **`conditions`** (object)
   Conditions for an organization Actions policy. The conditions object should contain one of
-  repository_name, repository_id, or repository_property, and may also contain workflow_path.
+  `repository_name`, `repository_id`, or `repository_property`, and may also contain `workflow_path`.
   - **`Repository ruleset conditions for repository names`** (object)
     Parameters for a repository name condition
     - **`repository_name`** (object) (required)
       - **`include`** (array of strings)
-        Array of repository names or patterns to include. One of these patterns must match for the condition to pass. Also accepts ~ALL to include all repositories.
+        Array of repository names or patterns to include. One of these patterns must match for the condition to pass. Also accepts `~ALL` to include all repositories.
       - **`exclude`** (array of strings)
         Array of repository names or patterns to exclude. The condition will not pass if any of these patterns match.
       - **`protected`** (boolean)
@@ -398,11 +398,11 @@ Omitting workflow_path preserves the policy's existing workflow targeting.
     - **`workflow_path`** (object)
       - **`include`** (array of strings) (required)
         Array of workflow file paths or glob patterns to include. An empty array includes all
-        workflows not matched by an excluded pattern. Use ~ALL by itself to include all workflows.
-        ~ALL cannot be combined with other included patterns.
+        workflows not matched by an excluded pattern. Use `~ALL` by itself to include all workflows.
+        `~ALL` cannot be combined with other included patterns.
       - **`exclude`** (array of strings) (required)
         Array of workflow file paths or glob patterns to exclude. The condition will not pass
-        if any of these patterns match. ~ALL is not allowed in this array.
+        if any of these patterns match. `~ALL` is not allowed in this array.
   - **`Repository ruleset conditions for repository IDs`** (object)
     Parameters for a repository ID condition
     - **`repository_id`** (object) (required)
@@ -411,11 +411,11 @@ Omitting workflow_path preserves the policy's existing workflow targeting.
     - **`workflow_path`** (object)
       - **`include`** (array of strings) (required)
         Array of workflow file paths or glob patterns to include. An empty array includes all
-        workflows not matched by an excluded pattern. Use ~ALL by itself to include all workflows.
-        ~ALL cannot be combined with other included patterns.
+        workflows not matched by an excluded pattern. Use `~ALL` by itself to include all workflows.
+        `~ALL` cannot be combined with other included patterns.
       - **`exclude`** (array of strings) (required)
         Array of workflow file paths or glob patterns to exclude. The condition will not pass
-        if any of these patterns match. ~ALL is not allowed in this array.
+        if any of these patterns match. `~ALL` is not allowed in this array.
   - **`Repository ruleset conditions for repository properties`** (object)
     Parameters for a repository property condition
     - **`repository_property`** (object) (required)
@@ -440,11 +440,11 @@ Omitting workflow_path preserves the policy's existing workflow targeting.
     - **`workflow_path`** (object)
       - **`include`** (array of strings) (required)
         Array of workflow file paths or glob patterns to include. An empty array includes all
-        workflows not matched by an excluded pattern. Use ~ALL by itself to include all workflows.
-        ~ALL cannot be combined with other included patterns.
+        workflows not matched by an excluded pattern. Use `~ALL` by itself to include all workflows.
+        `~ALL` cannot be combined with other included patterns.
       - **`exclude`** (array of strings) (required)
         Array of workflow file paths or glob patterns to exclude. The condition will not pass
-        if any of these patterns match. ~ALL is not allowed in this array.
+        if any of these patterns match. `~ALL` is not allowed in this array.
 
 - **`rules`** (array of objects)
   An array of rules within the policy.
@@ -467,7 +467,7 @@ Omitting workflow_path preserves the policy's existing workflow targeting.
     - **`parameters`** (object)
       - **`allowed_events`** (array of strings) (required)
         Select the events that can trigger Actions workflows.
-        Supported values are: branch_protection_rule, check_run, check_suite, create, delete, deployment, deployment_status, discussion, discussion_comment, fork, gollum, image_version, issue_comment, issues, label, merge_group, milestone, page_build, project, project_card, project_column, public, pull_request, pull_request_review, pull_request_review_comment, pull_request_target, push, registry_package, release, repository_dispatch, schedule, status, watch, workflow_call, workflow_dispatch, workflow_run
+        Supported values are: `branch_protection_rule`, `check_run`, `check_suite`, `create`, `delete`, `deployment`, `deployment_status`, `discussion`, `discussion_comment`, `fork`, `gollum`, `image_version`, `issue_comment`, `issues`, `label`, `merge_group`, `milestone`, `page_build`, `project`, `project_card`, `project_column`, `public`, `pull_request`, `pull_request_review`, `pull_request_review_comment`, `pull_request_target`, `push`, `registry_package`, `release`, `repository_dispatch`, `schedule`, `status`, `watch`, `workflow_call`, `workflow_dispatch`, `workflow_run`
   - **`require_lockfile`** (object)
     Require workflows to use a lockfile.
     - **`type`** (string) (required)
@@ -569,7 +569,7 @@ List all Actions policies for a repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -629,7 +629,7 @@ Omitting workflow_path targets all workflows without storing an explicit conditi
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -637,15 +637,15 @@ Omitting workflow_path targets all workflows without storing an explicit conditi
   The name of the policy.
 
 - **`enforcement`** (string) (required)
-  The enforcement level of the ruleset. evaluate allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (evaluate is only available with GitHub Enterprise).
+  The enforcement level of the ruleset. `evaluate` allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (`evaluate` is only available with GitHub Enterprise).
   Can be one of: `disabled`, `active`, `evaluate`
 
 - **`conditions`** (object)
   Conditions for a repository Actions policy. The object may be empty to preserve or use the
-  default workflow targeting, or contain only workflow_path.
+  default workflow targeting, or contain only `workflow_path`.
   - **``** (object)
   - **`Actions policy workflow path condition`** (object)
-    Parameters for an Actions policy workflow path condition. Omitting workflow_path when creating
+    Parameters for an Actions policy workflow path condition. Omitting `workflow_path` when creating
     a policy targets all workflows without storing an explicit condition. Omitting it when updating a
     policy preserves the existing workflow targeting. For new or changed workflow conditions, the API
     requires at least one included or excluded pattern. This is validated server-side rather than by
@@ -653,11 +653,11 @@ Omitting workflow_path targets all workflows without storing an explicit conditi
     - **`workflow_path`** (object) (required)
       - **`include`** (array of strings) (required)
         Array of workflow file paths or glob patterns to include. An empty array includes all
-        workflows not matched by an excluded pattern. Use ~ALL by itself to include all workflows.
-        ~ALL cannot be combined with other included patterns.
+        workflows not matched by an excluded pattern. Use `~ALL` by itself to include all workflows.
+        `~ALL` cannot be combined with other included patterns.
       - **`exclude`** (array of strings) (required)
         Array of workflow file paths or glob patterns to exclude. The condition will not pass
-        if any of these patterns match. ~ALL is not allowed in this array.
+        if any of these patterns match. `~ALL` is not allowed in this array.
 
 - **`rules`** (array of objects)
   An array of rules within the policy.
@@ -680,7 +680,7 @@ Omitting workflow_path targets all workflows without storing an explicit conditi
     - **`parameters`** (object)
       - **`allowed_events`** (array of strings) (required)
         Select the events that can trigger Actions workflows.
-        Supported values are: branch_protection_rule, check_run, check_suite, create, delete, deployment, deployment_status, discussion, discussion_comment, fork, gollum, image_version, issue_comment, issues, label, merge_group, milestone, page_build, project, project_card, project_column, public, pull_request, pull_request_review, pull_request_review_comment, pull_request_target, push, registry_package, release, repository_dispatch, schedule, status, watch, workflow_call, workflow_dispatch, workflow_run
+        Supported values are: `branch_protection_rule`, `check_run`, `check_suite`, `create`, `delete`, `deployment`, `deployment_status`, `discussion`, `discussion_comment`, `fork`, `gollum`, `image_version`, `issue_comment`, `issues`, `label`, `merge_group`, `milestone`, `page_build`, `project`, `project_card`, `project_column`, `public`, `pull_request`, `pull_request_review`, `pull_request_review_comment`, `pull_request_target`, `push`, `registry_package`, `release`, `repository_dispatch`, `schedule`, `status`, `watch`, `workflow_call`, `workflow_dispatch`, `workflow_run`
   - **`require_lockfile`** (object)
     Require workflows to use a lockfile.
     - **`type`** (string) (required)
@@ -750,7 +750,7 @@ Get a specific Actions policy for a repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`policy_id`** (integer) (required)
   The ID of the policy.
@@ -801,7 +801,7 @@ Omitting workflow_path preserves the policy's existing workflow targeting.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`policy_id`** (integer) (required)
   The ID of the policy.
@@ -812,15 +812,15 @@ Omitting workflow_path preserves the policy's existing workflow targeting.
   The name of the policy.
 
 - **`enforcement`** (string)
-  The enforcement level of the ruleset. evaluate allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (evaluate is only available with GitHub Enterprise).
+  The enforcement level of the ruleset. `evaluate` allows admins to test rules before enforcing them. Admins can view insights on the Rule Insights page (`evaluate` is only available with GitHub Enterprise).
   Can be one of: `disabled`, `active`, `evaluate`
 
 - **`conditions`** (object)
   Conditions for a repository Actions policy. The object may be empty to preserve or use the
-  default workflow targeting, or contain only workflow_path.
+  default workflow targeting, or contain only `workflow_path`.
   - **``** (object)
   - **`Actions policy workflow path condition`** (object)
-    Parameters for an Actions policy workflow path condition. Omitting workflow_path when creating
+    Parameters for an Actions policy workflow path condition. Omitting `workflow_path` when creating
     a policy targets all workflows without storing an explicit condition. Omitting it when updating a
     policy preserves the existing workflow targeting. For new or changed workflow conditions, the API
     requires at least one included or excluded pattern. This is validated server-side rather than by
@@ -828,11 +828,11 @@ Omitting workflow_path preserves the policy's existing workflow targeting.
     - **`workflow_path`** (object) (required)
       - **`include`** (array of strings) (required)
         Array of workflow file paths or glob patterns to include. An empty array includes all
-        workflows not matched by an excluded pattern. Use ~ALL by itself to include all workflows.
-        ~ALL cannot be combined with other included patterns.
+        workflows not matched by an excluded pattern. Use `~ALL` by itself to include all workflows.
+        `~ALL` cannot be combined with other included patterns.
       - **`exclude`** (array of strings) (required)
         Array of workflow file paths or glob patterns to exclude. The condition will not pass
-        if any of these patterns match. ~ALL is not allowed in this array.
+        if any of these patterns match. `~ALL` is not allowed in this array.
 
 - **`rules`** (array of objects)
   An array of rules within the policy.
@@ -855,7 +855,7 @@ Omitting workflow_path preserves the policy's existing workflow targeting.
     - **`parameters`** (object)
       - **`allowed_events`** (array of strings) (required)
         Select the events that can trigger Actions workflows.
-        Supported values are: branch_protection_rule, check_run, check_suite, create, delete, deployment, deployment_status, discussion, discussion_comment, fork, gollum, image_version, issue_comment, issues, label, merge_group, milestone, page_build, project, project_card, project_column, public, pull_request, pull_request_review, pull_request_review_comment, pull_request_target, push, registry_package, release, repository_dispatch, schedule, status, watch, workflow_call, workflow_dispatch, workflow_run
+        Supported values are: `branch_protection_rule`, `check_run`, `check_suite`, `create`, `delete`, `deployment`, `deployment_status`, `discussion`, `discussion_comment`, `fork`, `gollum`, `image_version`, `issue_comment`, `issues`, `label`, `merge_group`, `milestone`, `page_build`, `project`, `project_card`, `project_column`, `public`, `pull_request`, `pull_request_review`, `pull_request_review_comment`, `pull_request_target`, `push`, `registry_package`, `release`, `repository_dispatch`, `schedule`, `status`, `watch`, `workflow_call`, `workflow_dispatch`, `workflow_run`
   - **`require_lockfile`** (object)
     Require workflows to use a lockfile.
     - **`type`** (string) (required)
@@ -912,7 +912,7 @@ Delete an Actions policy for a repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`policy_id`** (integer) (required)
   The ID of the policy.

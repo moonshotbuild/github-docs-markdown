@@ -42,14 +42,14 @@ For more information, see "Managing rulesets for a repository."
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ref`** (string)
-  The name of the ref. Cannot contain wildcard characters. Optionally prefix with refs/heads/ to limit to branches or refs/tags/ to limit to tags. Omit the prefix to search across all refs. When specified, only rule evaluations triggered for this ref will be returned.
+  The name of the ref. Cannot contain wildcard characters. Optionally prefix with `refs/heads/` to limit to branches or `refs/tags/` to limit to tags. Omit the prefix to search across all refs. When specified, only rule evaluations triggered for this ref will be returned.
 
 - **`time_period`** (string)
   The time period to filter by.
-  For example, day will filter for rule suites that occurred in the past 24 hours, and week will filter for rule suites that occurred in the past 7 days (168 hours).
+  For example, `day` will filter for rule suites that occurred in the past 24 hours, and `week` will filter for rule suites that occurred in the past 7 days (168 hours).
   Default: `day`
   Can be one of: `hour`, `day`, `week`, `month`
 
@@ -64,9 +64,9 @@ For more information, see "Managing rulesets for a repository."
 - **`evaluate_status`** (string)
   The evaluate status to filter on. When specified, only rule suites resulting from rulesets with the specified evaluate status will be returned.
 
-  all - all rule suites will be returned.
-  active - only rule suites resulting from rulesets in active (non-evaluate) mode will be returned.
-  evaluate - only rule suites resulting from rulesets in evaluate mode will be returned.
+  `all` - all rule suites will be returned.
+  `active` - only rule suites resulting from rulesets in active (non-evaluate) mode will be returned.
+  `evaluate` - only rule suites resulting from rulesets in evaluate mode will be returned.
   Default: `all`
   Can be one of: `all`, `active`, `evaluate`
 
@@ -135,7 +135,7 @@ For more information, see "Managing rulesets for a repository."
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`rule_suite_id`** (integer) (required)
   The unique identifier of the rule suite result.
@@ -144,7 +144,7 @@ For more information, see "Managing rulesets for a repository."
   for organizations.
 
 - **`include_metadata`** (boolean)
-  When set to true, the response will include additional metadata for pull request and required status check rule evaluation.
+  When set to `true`, the response will include additional metadata for pull request and required status check rule evaluation.
   Results are capped at 50 entries.
   Default: `false`
 

@@ -165,9 +165,9 @@ Documents that fail validation return 422 with the reason. A concurrent edit can
 #### Body parameters
 
 - **`pluginAssignments`** (object)
-  Plugins assigned to the team, keyed by PLUGIN@MARKETPLACE.
+  Plugins assigned to the team, keyed by `PLUGIN@MARKETPLACE`.
   - **`key`** (object)
-    A user-defined key to represent an item in pluginAssignments.
+    A user-defined key to represent an item in `pluginAssignments`.
     - **`state`** (string)
       The assignment state.
       Can be one of: `defaultEnabled`
@@ -175,7 +175,7 @@ Documents that fail validation return 422 with the reason. A concurrent edit can
 - **`extraKnownMarketplaces`** (object)
   Additional plugin marketplaces available to the team, keyed by marketplace name.
   - **`key`** (object)
-    A user-defined key to represent an item in extraKnownMarketplaces.
+    A user-defined key to represent an item in `extraKnownMarketplaces`.
 
 ### HTTP response status codes
 

@@ -49,7 +49,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -179,10 +179,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 ### HTTP response status codes
 
@@ -327,10 +327,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 #### Body parameters
 
@@ -349,11 +349,11 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
     The id of the user or team who can review the deployment
 
 * **`deployment_branch_policy`** (object or null)
-  The type of deployment branch policy for this environment. To allow all branches to deploy, set to null.
+  The type of deployment branch policy for this environment. To allow all branches to deploy, set to `null`.
   * **`protected_branches`** (boolean) (required)
-    Whether only branches with branch protection rules can deploy to this environment. If protected\_branches is true, custom\_branch\_policies must be false; if protected\_branches is false, custom\_branch\_policies must be true.
+    Whether only branches with branch protection rules can deploy to this environment. If `protected_branches` is `true`, `custom_branch_policies` must be `false`; if `protected_branches` is `false`, `custom_branch_policies` must be `true`.
   * **`custom_branch_policies`** (boolean) (required)
-    Whether only branches that match the specified name patterns can deploy to this environment.  If custom\_branch\_policies is true, protected\_branches must be false; if custom\_branch\_policies is false, protected\_branches must be true.
+    Whether only branches that match the specified name patterns can deploy to this environment.  If `custom_branch_policies` is `true`, `protected_branches` must be `false`; if `custom_branch_policies` is `false`, `protected_branches` must be `true`.
 
 ### HTTP response status codes
 
@@ -416,10 +416,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 ### HTTP response status codes
 

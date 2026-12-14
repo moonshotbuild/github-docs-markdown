@@ -195,6 +195,10 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 
   Save task-specific instructions and context in reusable Markdown prompt files for individual Copilot interactions.
 
+* [Programmatic tool calling for GitHub Copilot](/en/copilot/concepts/prompting-and-context/programmatic-tool-calling)
+
+  Copilot can run a one-off program that makes a series of tool calls, so multi-step tasks need fewer trips to the AI model.
+
 * [Indexing repositories for GitHub Copilot](/en/copilot/concepts/prompting-and-context/repository-indexing)
 
   Copilot improves responses by indexing your repositories.
@@ -771,6 +775,10 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 
   Use a project to give Copilot an ongoing goal and let it coordinate the work across repositories, sessions, and recurring tasks.
 
+* [Creating and editing Office files in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/working-with-office-files)
+
+  Create and edit Word documents, Excel workbooks, and PowerPoint presentations with an agent in the GitHub Copilot app.
+
 * [Using the GitHub Copilot app to interact with your browser](/en/copilot/how-tos/github-copilot-app/browser-use)
 
   Test web applications and complete browser-based tasks from the GitHub Copilot app.
@@ -781,7 +789,7 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 
 * [Working with canvas extensions in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions)
 
-  Use canvases in the GitHub Copilot app to build shared, agent-driven artifacts and interfaces for human-agent collaboration.
+  Find or create a canvas for working with an agent in the GitHub Copilot app.
 
 * [Viewing and fixing security alerts in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/view-and-fix-security-alerts)
 
@@ -1158,6 +1166,10 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 * [Managing the availability of models in an organization](/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-default-models)
 
   Configure which default Copilot models are available to members of your organization.
+
+* [Configuring plugins for organization teams](/en/copilot/how-tos/administer-copilot/manage-for-organization/configure-plugins-for-organization-teams)
+
+  Choose plugins that direct members of an organization team can use without repeating setup.
 
 * [Reviewing user activity data for GitHub Copilot in your organization](/en/copilot/how-tos/administer-copilot/manage-for-organization/review-activity/review-user-activity-data)
 

@@ -157,10 +157,10 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The organization name. The name is not case sensitive.
 
 * **`tool_name`** (string)
-  The name of a code scanning tool. Only results by this tool will be listed. You can specify the tool by using either tool\_name or tool\_guid, but not both.
+  The name of a code scanning tool. Only results by this tool will be listed. You can specify the tool by using either `tool_name` or `tool_guid`, but not both.
 
 * **`tool_guid`** (string or null)
-  The GUID of a code scanning tool. Only results by this tool will be listed. Note that some code scanning tools may not include a GUID in their analysis data. You can specify the tool by using either tool\_guid or tool\_name, but not both.
+  The GUID of a code scanning tool. Only results by this tool will be listed. Note that some code scanning tools may not include a GUID in their analysis data. You can specify the tool by using either `tool_guid` or `tool_name`, but not both.
 
 * **`before`** (string)
   A cursor, as given in the Link header. If specified, the query only searches for results before this cursor. For more information, see "Using pagination in the REST API."
@@ -195,8 +195,8 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   Can be one of: `critical`, `high`, `medium`, `low`, `warning`, `note`, `error`
 
 * **`assignees`** (string)
-  Filter alerts by assignees. Provide a comma-separated list of user handles (e.g., octocat or octocat,hubot).
-  Use \* to list alerts with at least one assignee or none to list alerts with no assignees.
+  Filter alerts by assignees. Provide a comma-separated list of user handles (e.g., `octocat` or `octocat,hubot`).
+  Use `*` to list alerts with at least one assignee or `none` to list alerts with no assignees.
 
 ### HTTP response status codes
 
@@ -364,7 +364,7 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -412,7 +412,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -478,13 +478,13 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`tool_name`** (string)
-  The name of a code scanning tool. Only results by this tool will be listed. You can specify the tool by using either tool\_name or tool\_guid, but not both.
+  The name of a code scanning tool. Only results by this tool will be listed. You can specify the tool by using either `tool_name` or `tool_guid`, but not both.
 
 * **`tool_guid`** (string or null)
-  The GUID of a code scanning tool. Only results by this tool will be listed. Note that some code scanning tools may not include a GUID in their analysis data. You can specify the tool by using either tool\_guid or tool\_name, but not both.
+  The GUID of a code scanning tool. Only results by this tool will be listed. Note that some code scanning tools may not include a GUID in their analysis data. You can specify the tool by using either `tool_guid` or `tool_name`, but not both.
 
 * **`page`** (integer)
   The page number of the results to fetch. For more information, see "Using pagination in the REST API."
@@ -495,7 +495,7 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   Default: `30`
 
 * **`ref`** (string)
-  The Git reference for the results you want to list. The ref for a branch can be formatted either as refs/heads/<branch name> or simply <branch name>. To reference a pull request use refs/pull/<number>/merge.
+  The Git reference for the results you want to list. The `ref` for a branch can be formatted either as `refs/heads/<branch name>` or simply `<branch name>`. To reference a pull request use `refs/pull/<number>/merge`.
 
 * **`pr`** (integer)
   The number of the pull request for the results you want to list.
@@ -525,8 +525,8 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   Can be one of: `critical`, `high`, `medium`, `low`, `warning`, `note`, `error`
 
 * **`assignees`** (string)
-  Filter alerts by assignees. Provide a comma-separated list of user handles (e.g., octocat or octocat,hubot).
-  Use \* to list alerts with at least one assignee or none to list alerts with no assignees.
+  Filter alerts by assignees. Provide a comma-separated list of user handles (e.g., `octocat` or `octocat,hubot`).
+  Use `*` to list alerts with at least one assignee or `none` to list alerts with no assignees.
 
 ### HTTP response status codes
 
@@ -723,10 +723,10 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`alert_number`** (integer) (required)
-  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the number field in the response from the GET /repos/{owner}/{repo}/code-scanning/alerts operation.
+  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the `number` field in the response from the `GET /repos/{owner}/{repo}/code-scanning/alerts` operation.
 
 ### HTTP response status codes
 
@@ -1163,15 +1163,15 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`alert_number`** (integer) (required)
-  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the number field in the response from the GET /repos/{owner}/{repo}/code-scanning/alerts operation.
+  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the `number` field in the response from the `GET /repos/{owner}/{repo}/code-scanning/alerts` operation.
 
 #### Body parameters
 
 * **`state`** (string)
-  Sets the state of the code scanning alert. You must provide dismissed\_reason when you set the state to dismissed.
+  Sets the state of the code scanning alert. You must provide `dismissed_reason` when you set the state to `dismissed`.
   Can be one of: `open`, `dismissed`
 
 * **`dismissed_reason`** (string or null)
@@ -1182,7 +1182,7 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The dismissal comment associated with the dismissal of the alert.
 
 * **`create_request`** (boolean)
-  If true, attempt to create an alert dismissal request.
+  If `true`, attempt to create an alert dismissal request.
 
 * **`assignees`** (array of strings)
   The list of users to assign to the code scanning alert. An empty array unassigns all previous assignees from the alert.
@@ -1243,10 +1243,10 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`alert_number`** (integer) (required)
-  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the number field in the response from the GET /repos/{owner}/{repo}/code-scanning/alerts operation.
+  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the `number` field in the response from the `GET /repos/{owner}/{repo}/code-scanning/alerts` operation.
 
 ### HTTP response status codes
 
@@ -1302,10 +1302,10 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`alert_number`** (integer) (required)
-  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the number field in the response from the GET /repos/{owner}/{repo}/code-scanning/alerts operation.
+  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the `number` field in the response from the `GET /repos/{owner}/{repo}/code-scanning/alerts` operation.
 
 ### HTTP response status codes
 
@@ -1376,10 +1376,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`alert_number`** (integer) (required)
-  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the number field in the response from the GET /repos/{owner}/{repo}/code-scanning/alerts operation.
+  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the `number` field in the response from the `GET /repos/{owner}/{repo}/code-scanning/alerts` operation.
 
 #### Body parameters
 
@@ -1446,10 +1446,10 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`alert_number`** (integer) (required)
-  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the number field in the response from the GET /repos/{owner}/{repo}/code-scanning/alerts operation.
+  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the `number` field in the response from the `GET /repos/{owner}/{repo}/code-scanning/alerts` operation.
 
 * **`page`** (integer)
   The page number of the results to fetch. For more information, see "Using pagination in the REST API."
@@ -1460,7 +1460,7 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   Default: `30`
 
 * **`ref`** (string)
-  The Git reference for the results you want to list. The ref for a branch can be formatted either as refs/heads/<branch name> or simply <branch name>. To reference a pull request use refs/pull/<number>/merge.
+  The Git reference for the results you want to list. The `ref` for a branch can be formatted either as `refs/heads/<branch name>` or simply `<branch name>`. To reference a pull request use `refs/pull/<number>/merge`.
 
 * **`pr`** (integer)
   The number of the pull request for the results you want to list.
@@ -1542,13 +1542,13 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`tool_name`** (string)
-  The name of a code scanning tool. Only results by this tool will be listed. You can specify the tool by using either tool\_name or tool\_guid, but not both.
+  The name of a code scanning tool. Only results by this tool will be listed. You can specify the tool by using either `tool_name` or `tool_guid`, but not both.
 
 * **`tool_guid`** (string or null)
-  The GUID of a code scanning tool. Only results by this tool will be listed. Note that some code scanning tools may not include a GUID in their analysis data. You can specify the tool by using either tool\_guid or tool\_name, but not both.
+  The GUID of a code scanning tool. Only results by this tool will be listed. Note that some code scanning tools may not include a GUID in their analysis data. You can specify the tool by using either `tool_guid` or `tool_name`, but not both.
 
 * **`page`** (integer)
   The page number of the results to fetch. For more information, see "Using pagination in the REST API."
@@ -1562,7 +1562,7 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The number of the pull request for the results you want to list.
 
 * **`ref`** (string)
-  The Git reference for the analyses you want to list. The ref for a branch can be formatted either as refs/heads/<branch name> or simply <branch name>. To reference a pull request use refs/pull/<number>/merge.
+  The Git reference for the analyses you want to list. The `ref` for a branch can be formatted either as `refs/heads/<branch name>` or simply `<branch name>`. To reference a pull request use `refs/pull/<number>/merge`.
 
 * **`sarif_id`** (string)
   Filter analyses belonging to the same SARIF upload.
@@ -1656,10 +1656,10 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`analysis_id`** (integer) (required)
-  The ID of the analysis, as returned from the GET /repos/{owner}/{repo}/code-scanning/analyses operation.
+  The ID of the analysis, as returned from the `GET /repos/{owner}/{repo}/code-scanning/analyses` operation.
 
 ### HTTP response status codes
 
@@ -1796,13 +1796,13 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`analysis_id`** (integer) (required)
-  The ID of the analysis, as returned from the GET /repos/{owner}/{repo}/code-scanning/analyses operation.
+  The ID of the analysis, as returned from the `GET /repos/{owner}/{repo}/code-scanning/analyses` operation.
 
 * **`confirm_delete`** (string or null)
-  Allow deletion if the specified analysis is the last in a set. If you attempt to delete the final analysis in a set without setting this parameter to true, you'll get a 400 response with the message: Analysis is last of its type and deletion may result in the loss of historical alert data. Please specify confirm\_delete.
+  Allow deletion if the specified analysis is the last in a set. If you attempt to delete the final analysis in a set without setting this parameter to `true`, you'll get a 400 response with the message: `Analysis is last of its type and deletion may result in the loss of historical alert data. Please specify confirm_delete.`
 
 ### HTTP response status codes
 
@@ -1855,7 +1855,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1943,7 +1943,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`language`** (string) (required)
   The language of the CodeQL database.
@@ -2029,7 +2029,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`language`** (string) (required)
   The language of the CodeQL database.
@@ -2083,7 +2083,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -2095,13 +2095,13 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   A Base64-encoded tarball containing a CodeQL query and all its dependencies
 
 * **`repositories`** (array of strings)
-  List of repository names (in the form owner/repo-name) to run the query against. Precisely one property from repositories, repository\_lists and repository\_owners is required.
+  List of repository names (in the form `owner/repo-name`) to run the query against. Precisely one property from `repositories`, `repository_lists` and `repository_owners` is required.
 
 * **`repository_lists`** (array of strings)
-  List of repository lists to run the query against. Precisely one property from repositories, repository\_lists and repository\_owners is required.
+  List of repository lists to run the query against. Precisely one property from `repositories`, `repository_lists` and `repository_owners` is required.
 
 * **`repository_owners`** (array of strings)
-  List of organization or user names whose repositories the query should be run against. Precisely one property from repositories, repository\_lists and repository\_owners is required.
+  List of organization or user names whose repositories the query should be run against. Precisely one property from `repositories`, `repository_lists` and `repository_owners` is required.
 
 ### HTTP response status codes
 
@@ -2510,7 +2510,7 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`codeql_variant_analysis_id`** (integer) (required)
   The unique identifier of the variant analysis.
@@ -2693,7 +2693,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -2750,7 +2750,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -2770,12 +2770,12 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   Can be one of: `default`, `extended`
 
 * **`threat_model`** (string)
-  Threat model to be used for code scanning analysis. Use remote to analyze only network sources and remote\_and\_local to include local sources like filesystem access, command-line arguments, database reads, environment variable and standard input.
+  Threat model to be used for code scanning analysis. Use `remote` to analyze only network sources and `remote_and_local` to include local sources like filesystem access, command-line arguments, database reads, environment variable and standard input.
   Can be one of: `remote`, `remote_and_local`
 
 * **`languages`** (array of strings)
   CodeQL languages to be analyzed.
-  Supported values are: actions, c-cpp, csharp, go, java-kotlin, javascript-typescript, python, ruby, swift
+  Supported values are: `actions`, `c-cpp`, `csharp`, `go`, `java-kotlin`, `javascript-typescript`, `python`, `ruby`, `swift`
 
 ### HTTP response status codes
 
@@ -2852,7 +2852,7 @@ This endpoint is limited to 1,000 requests per hour for each user or app install
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -2860,21 +2860,21 @@ This endpoint is limited to 1,000 requests per hour for each user or app install
   The SHA of the commit to which the analysis you are uploading relates.
 
 * **`ref`** (string) (required)
-  The full Git reference, formatted as refs/heads/<branch name>,
-  refs/tags/<tag>, refs/pull/<number>/merge, or refs/pull/<number>/head.
+  The full Git reference, formatted as `refs/heads/<branch name>`,
+  `refs/tags/<tag>`, `refs/pull/<number>/merge`, or `refs/pull/<number>/head`.
 
 * **`sarif`** (string) (required)
-  A Base64 string representing the SARIF file to upload. You must first compress your SARIF file using gzip and then translate the contents of the file into a Base64 encoding string. For more information, see "SARIF support for code scanning."
+  A Base64 string representing the SARIF file to upload. You must first compress your SARIF file using `gzip` and then translate the contents of the file into a Base64 encoding string. For more information, see "SARIF support for code scanning."
 
 * **`checkout_uri`** (string)
   The base directory used in the analysis, as it appears in the SARIF file.
   This property is used to convert file paths from absolute to relative, so that alerts can be mapped to their correct location in the repository.
 
 * **`started_at`** (string)
-  The time that the analysis run began. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The time that the analysis run began. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`tool_name`** (string)
-  The name of the tool used to generate the code scanning analysis. If this parameter is not used, the tool name defaults to "API". If the uploaded SARIF contains a tool GUID, this will be available for filtering using the tool\_guid parameter of operations such as GET /repos/{owner}/{repo}/code-scanning/alerts.
+  The name of the tool used to generate the code scanning analysis. If this parameter is not used, the tool name defaults to "API". If the uploaded SARIF contains a tool GUID, this will be available for filtering using the `tool_guid` parameter of operations such as `GET /repos/{owner}/{repo}/code-scanning/alerts`.
 
 * **`validate`** (boolean)
   Whether the SARIF file will be validated according to the code scanning specifications.
@@ -2938,7 +2938,7 @@ OAuth app tokens and personal access tokens (classic) need the security\_events 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`sarif_id`** (string) (required)
   The SARIF ID obtained after uploading.

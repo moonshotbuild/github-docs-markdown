@@ -48,7 +48,7 @@ OAuth app tokens and personal access tokens (classic) need either the manage_bil
 #### Body parameters
 
 - **`policy_state`** (string) (required)
-  The policy state for Copilot cloud agent in the enterprise. Can be one of enabled_for_all_orgs, disabled_for_all_orgs, enabled_for_selected_orgs, or configured_by_org_admins.
+  The policy state for Copilot cloud agent in the enterprise. Can be one of `enabled_for_all_orgs`, `disabled_for_all_orgs`, `enabled_for_selected_orgs`, or `configured_by_org_admins`.
   Can be one of: `enabled_for_all_orgs`, `disabled_for_all_orgs`, `enabled_for_selected_orgs`, `configured_by_org_admins`
 
 ### HTTP response status codes
@@ -337,7 +337,7 @@ OAuth app tokens and personal access tokens (classic) need the admin:org scope t
 #### Body parameters
 
 - **`enabled_repositories`** (string) (required)
-  The policy for which repositories can use Copilot cloud agent. Can be one of all, selected, or none.
+  The policy for which repositories can use Copilot cloud agent. Can be one of `all`, `selected`, or `none`.
   Can be one of: `all`, `selected`, `none`
 
 ### HTTP response status codes

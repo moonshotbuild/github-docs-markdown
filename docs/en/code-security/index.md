@@ -849,7 +849,7 @@ Build security and code quality into your GitHub workflow with integrated toolin
 
   From the security view, you can explore and evaluate alerts for potential vulnerabilities or errors in your project's code.
 
-* [Viewing and managing AI Scan alerts on your repository''s default branch](/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/viewing-and-managing-ai-scan-alerts)
+* [Viewing and managing AI Scan alerts on your repository's default branch](/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/viewing-and-managing-ai-scan-alerts)
 
   Run an AI Scan, review the alerts in your code scanning backlog, and check fixes for security vulnerabilities.
 
@@ -1841,6 +1841,10 @@ Build security and code quality into your GitHub workflow with integrated toolin
 
   Respond strategically to a security incident affecting organizations or repositories in your GitHub enterprise.
 
+* [Responding when a dependency or GitHub action you use is compromised](/en/code-security/tutorials/secure-your-organization/supply-chain-compromise)
+
+  Investigate a suspected compromise of a dependency or GitHub action used by your project. Determine your exposure, contain the threat, and remediate the impact.
+
 * [Calculating the cost savings of push protection](/en/code-security/tutorials/remediate-leaked-secrets/calculate-cost-savings)
 
   Estimate the remediation time and labor costs you'll avoid by preventing leaked secrets.
@@ -1940,6 +1944,10 @@ Build security and code quality into your GitHub workflow with integrated toolin
 * [Participating in a code security campaign](/en/code-security/tutorials/manage-security-alerts/best-practices-for-participating-in-a-security-campaign)
 
   If you've been assigned alerts as part of a security campaign, this guide explains what campaigns are, what to expect, and how to resolve alerts effectively.
+
+* [Reviewing agentic autofix pull requests](/en/code-security/tutorials/manage-security-alerts/reviewing-agentic-autofix-pull-requests)
+
+  Review proposed fixes from agentic autofix and decide whether they resolve vulnerabilities before merging.
 
 * [Preventing code quality issues from reaching your default branch](/en/code-security/tutorials/improve-code-quality/catch-issues-before-merge)
 

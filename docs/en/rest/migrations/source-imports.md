@@ -157,7 +157,7 @@ large\_files\_count - the total number of files larger than 100MB found in the o
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -234,7 +234,7 @@ Endpoint closing down notice: Due to very low levels of usage and available alte
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -246,10 +246,10 @@ Endpoint closing down notice: Due to very low levels of usage and available alte
   Can be one of: `subversion`, `git`, `mercurial`, `tfvc`
 
 * **`vcs_username`** (string)
-  If authentication is required, the username to provide to vcs\_url.
+  If authentication is required, the username to provide to `vcs_url`.
 
 * **`vcs_password`** (string)
-  If authentication is required, the password to provide to vcs\_url.
+  If authentication is required, the password to provide to `vcs_url`.
 
 * **`tfvc_project`** (string)
   For a tfvc import, the name of the project that is being imported.
@@ -314,7 +314,7 @@ Endpoint closing down notice: Due to very low levels of usage and available alte
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -414,7 +414,7 @@ Endpoint closing down notice: Due to very low levels of usage and available alte
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -461,7 +461,7 @@ Endpoint closing down notice: Due to very low levels of usage and available alte
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`since`** (integer)
   A user ID. Only return users with an ID greater than this ID.
@@ -523,7 +523,7 @@ Endpoint closing down notice: Due to very low levels of usage and available alte
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`author_id`** (integer) (required)
 
@@ -595,7 +595,7 @@ Endpoint closing down notice: Due to very low levels of usage and available alte
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -651,12 +651,12 @@ Endpoint closing down notice: Due to very low levels of usage and available alte
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 * **`use_lfs`** (string) (required)
-  Whether to store large files during the import. opt\_in means large files will be stored using Git LFS. opt\_out means large files will be removed during the import.
+  Whether to store large files during the import. `opt_in` means large files will be stored using Git LFS. `opt_out` means large files will be removed during the import.
   Can be one of: `opt_in`, `opt_out`
 
 ### HTTP response status codes

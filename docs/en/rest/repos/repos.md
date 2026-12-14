@@ -46,14 +46,14 @@ In order to see the security_and_analysis block for a repository you must have a
 - **`type`** (string)
   Specifies the types of repositories you want returned.
 
-  all: All repositories the caller can access in the organization.
-  public: Public repositories.
-  private: Private repositories.
-  forks: Repositories that are forks of another repository.
-  sources: Repositories that are not forks.
-  member: Repositories that the authenticated user has access to through direct collaboration or organization permissions, such as team membership or organization ownership.
+  `all`: All repositories the caller can access in the organization.
+  `public`: Public repositories.
+  `private`: Private repositories.
+  `forks`: Repositories that are forks of another repository.
+  `sources`: Repositories that are not forks.
+  `member`: Repositories that the authenticated user has access to through direct collaboration or organization permissions, such as team membership or organization ownership.
 
-  These filters can overlap. For example, a fork can be public or private, and either a fork or a source repository can be returned by member. Only one type value can be specified per request. All results are subject to the caller's access permissions.
+  These filters can overlap. For example, a fork can be public or private, and either a fork or a source repository can be returned by `member`. Only one `type` value can be specified per request. All results are subject to the caller's access permissions.
   For more information, see "Repository terminology."
   Default: `all`
   Can be one of: `all`, `public`, `private`, `forks`, `sources`, `member`
@@ -64,7 +64,7 @@ In order to see the security_and_analysis block for a repository you must have a
   Can be one of: `created`, `updated`, `pushed`, `full_name`
 
 - **`direction`** (string)
-  The order to sort by. Default: asc when using full_name, otherwise desc.
+  The order to sort by. Default: `asc` when using `full_name`, otherwise `desc`.
   Can be one of: `asc`, `desc`
 
 - **`per_page`** (integer)
@@ -285,15 +285,15 @@ OAuth app tokens and personal access tokens (classic) need the public_repo or re
   Can be one of: `public`, `private`
 
 - **`has_issues`** (boolean)
-  Either true to enable issues for this repository or false to disable them.
+  Either `true` to enable issues for this repository or `false` to disable them.
   Default: `true`
 
 - **`has_projects`** (boolean)
-  Either true to enable projects for this repository or false to disable them. Note: If you're creating a repository in an organization that has disabled repository projects, the default is false, and if you pass true, the API returns an error.
+  Either `true` to enable projects for this repository or `false` to disable them. Note: If you're creating a repository in an organization that has disabled repository projects, the default is `false`, and if you pass `true`, the API returns an error.
   Default: `true`
 
 - **`has_wiki`** (boolean)
-  Either true to enable the wiki for this repository or false to disable it.
+  Either `true` to enable the wiki for this repository or `false` to disable it.
   Default: `true`
 
 - **`has_downloads`** (boolean)
@@ -301,83 +301,83 @@ OAuth app tokens and personal access tokens (classic) need the public_repo or re
   Default: `true`
 
 - **`is_template`** (boolean)
-  Either true to make this repo available as a template repository or false to prevent it.
+  Either `true` to make this repo available as a template repository or `false` to prevent it.
   Default: `false`
 
 - **`team_id`** (integer)
   The id of the team that will be granted access to this repository. This is only valid when creating a repository in an organization.
 
 - **`auto_init`** (boolean)
-  Pass true to create an initial commit with empty README.
+  Pass `true` to create an initial commit with empty README.
   Default: `false`
 
 - **`gitignore_template`** (string)
   Desired language or platform .gitignore template to apply. Use the name of the template without the extension. For example, "Haskell".
 
 - **`license_template`** (string)
-  Choose an open source license template that best suits your needs, and then use the license keyword as the license_template string. For example, "mit" or "mpl-2.0".
+  Choose an open source license template that best suits your needs, and then use the license keyword as the `license_template` string. For example, "mit" or "mpl-2.0".
 
 - **`allow_squash_merge`** (boolean)
-  Either true to allow squash-merging pull requests, or false to prevent squash-merging.
+  Either `true` to allow squash-merging pull requests, or `false` to prevent squash-merging.
   Default: `true`
 
 - **`allow_merge_commit`** (boolean)
-  Either true to allow merging pull requests with a merge commit, or false to prevent merging pull requests with merge commits.
+  Either `true` to allow merging pull requests with a merge commit, or `false` to prevent merging pull requests with merge commits.
   Default: `true`
 
 - **`allow_rebase_merge`** (boolean)
-  Either true to allow rebase-merging pull requests, or false to prevent rebase-merging.
+  Either `true` to allow rebase-merging pull requests, or `false` to prevent rebase-merging.
   Default: `true`
 
 - **`allow_auto_merge`** (boolean)
-  Either true to allow auto-merge on pull requests, or false to disallow auto-merge.
+  Either `true` to allow auto-merge on pull requests, or `false` to disallow auto-merge.
   Default: `false`
 
 - **`delete_branch_on_merge`** (boolean)
-  Either true to allow automatically deleting head branches when pull requests are merged, or false to prevent automatic deletion. The authenticated user must be an organization owner to set this property to true.
+  Either `true` to allow automatically deleting head branches when pull requests are merged, or `false` to prevent automatic deletion. The authenticated user must be an organization owner to set this property to `true`.
   Default: `false`
 
 - **`use_squash_pr_title_as_default`** (boolean)
-  Either true to allow squash-merge commits to use pull request title, or false to use commit message. This property is closing down. Please use squash_merge_commit_title instead.
+  Either `true` to allow squash-merge commits to use pull request title, or `false` to use commit message. This property is closing down. Please use `squash_merge_commit_title` instead.
   Default: `false`
 
 - **`squash_merge_commit_title`** (string)
-  Required when using squash_merge_commit_message.
+  Required when using `squash_merge_commit_message`.
   The default value for a squash merge commit title:
 
-  PR_TITLE - default to the pull request's title.
-  COMMIT_OR_PR_TITLE - default to the commit's title (if only one commit) or the pull request's title (when more than one commit).
+  `PR_TITLE` - default to the pull request's title.
+  `COMMIT_OR_PR_TITLE` - default to the commit's title (if only one commit) or the pull request's title (when more than one commit).
   Can be one of: `PR_TITLE`, `COMMIT_OR_PR_TITLE`
 
 - **`squash_merge_commit_message`** (string)
   The default value for a squash merge commit message:
 
-  PR_BODY - default to the pull request's body.
-  COMMIT_MESSAGES - default to the branch's commit messages.
-  BLANK - default to a blank commit message.
+  `PR_BODY` - default to the pull request's body.
+  `COMMIT_MESSAGES` - default to the branch's commit messages.
+  `BLANK` - default to a blank commit message.
   Can be one of: `PR_BODY`, `COMMIT_MESSAGES`, `BLANK`
 
 - **`merge_commit_title`** (string)
-  Required when using merge_commit_message.
+  Required when using `merge_commit_message`.
   The default value for a merge commit title.
 
-  PR_TITLE - default to the pull request's title.
-  MERGE_MESSAGE - default to the classic title for a merge message (e.g., Merge pull request #123 from branch-name).
+  `PR_TITLE` - default to the pull request's title.
+  `MERGE_MESSAGE` - default to the classic title for a merge message (e.g., Merge pull request #123 from branch-name).
   Can be one of: `PR_TITLE`, `MERGE_MESSAGE`
 
 - **`merge_commit_message`** (string)
   The default value for a merge commit message.
 
-  PR_TITLE - default to the pull request's title.
-  PR_BODY - default to the pull request's body.
-  BLANK - default to a blank commit message.
+  `PR_TITLE` - default to the pull request's title.
+  `PR_BODY` - default to the pull request's body.
+  `BLANK` - default to a blank commit message.
   Can be one of: `PR_BODY`, `PR_TITLE`, `BLANK`
 
 - **`hash_algorithm`** (string)
   The hash algorithm to be used for this repository.  This value cannot be changed after repository creation.
 
-  sha1 - Use the SHA-1 hash algorithm.
-  sha256 - Use the SHA-256 hash algorithm, which requires Git 2.30 or newer.
+  `sha1` - Use the SHA-1 hash algorithm.
+  `sha256` - Use the SHA-256 hash algorithm, which requires Git 2.30 or newer.
 
   Note
 
@@ -720,7 +720,7 @@ To view merge-related settings, you must have the contents:read and contents:wri
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -769,7 +769,7 @@ Note: To edit a repository's topics, use the Replace all repository topics endpo
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -783,8 +783,8 @@ Note: To edit a repository's topics, use the Replace all repository topics endpo
   A URL with more information about the repository.
 
 - **`private`** (boolean)
-  Either true to make the repository private or false to make it public. Default: false.
-  Note: You will get a 422 error if the organization restricts changing repository visibility to organization owners and a non-owner tries to change the value of private.
+  Either `true` to make the repository private or `false` to make it public. Default: `false`.
+  Note: You will get a `422` error if the organization restricts changing repository visibility to organization owners and a non-owner tries to change the value of private.
   Default: `false`
 
 - **`visibility`** (string)
@@ -794,48 +794,48 @@ Note: To edit a repository's topics, use the Replace all repository topics endpo
 - **`security_and_analysis`** (object or null)
   Specify which security and analysis features to enable or disable for the repository.
   To use this parameter, you must have admin permissions for the repository or be an owner or security manager for the organization that owns the repository. For more information, see "Managing security managers in your organization."
-  For example, to enable GitHub Advanced Security, use this data in the body of the PATCH request:
-  { "security_and_analysis": {"advanced_security": { "status": "enabled" } } }.
-  You can check which security and analysis features are currently enabled by using a GET /repos/{owner}/{repo} request.
+  For example, to enable GitHub Advanced Security, use this data in the body of the `PATCH` request:
+  `{ "security_and_analysis": {"advanced_security": { "status": "enabled" } } }`.
+  You can check which security and analysis features are currently enabled by using a `GET /repos/{owner}/{repo}` request.
   - **`advanced_security`** (object)
-    Use the status property to enable or disable GitHub Advanced Security for this repository.
+    Use the `status` property to enable or disable GitHub Advanced Security for this repository.
     For more information, see "About GitHub Advanced
     Security."
     For standalone Code Scanning or Secret Protection products, this parameter cannot be used.
     - **`status`** (string)
-      Can be enabled or disabled.
+      Can be `enabled` or `disabled`.
   - **`code_security`** (object)
-    Use the status property to enable or disable GitHub Code Security for this repository.
+    Use the `status` property to enable or disable GitHub Code Security for this repository.
     - **`status`** (string)
-      Can be enabled or disabled.
+      Can be `enabled` or `disabled`.
   - **`secret_scanning`** (object)
-    Use the status property to enable or disable secret scanning for this repository. For more information, see "About secret scanning."
+    Use the `status` property to enable or disable secret scanning for this repository. For more information, see "About secret scanning."
     - **`status`** (string)
-      Can be enabled or disabled.
+      Can be `enabled` or `disabled`.
   - **`secret_scanning_push_protection`** (object)
-    Use the status property to enable or disable secret scanning push protection for this repository. For more information, see "Protecting pushes with secret scanning."
+    Use the `status` property to enable or disable secret scanning push protection for this repository. For more information, see "Protecting pushes with secret scanning."
     - **`status`** (string)
-      Can be enabled or disabled.
+      Can be `enabled` or `disabled`.
   - **`secret_scanning_ai_detection`** (object)
-    Use the status property to enable or disable secret scanning AI detection for this repository. For more information, see "Responsible detection of generic secrets with AI."
+    Use the `status` property to enable or disable secret scanning AI detection for this repository. For more information, see "Responsible detection of generic secrets with AI."
     - **`status`** (string)
-      Can be enabled or disabled.
+      Can be `enabled` or `disabled`.
   - **`secret_scanning_non_provider_patterns`** (object)
-    Use the status property to enable or disable secret scanning non-provider patterns for this repository. For more information, see "Supported secret scanning patterns."
+    Use the `status` property to enable or disable secret scanning non-provider patterns for this repository. For more information, see "Supported secret scanning patterns."
     - **`status`** (string)
-      Can be enabled or disabled.
+      Can be `enabled` or `disabled`.
   - **`secret_scanning_delegated_alert_dismissal`** (object)
-    Use the status property to enable or disable secret scanning delegated alert dismissal for this repository.
+    Use the `status` property to enable or disable secret scanning delegated alert dismissal for this repository.
     - **`status`** (string)
-      Can be enabled or disabled.
+      Can be `enabled` or `disabled`.
   - **`secret_scanning_delegated_bypass`** (object)
-    Use the status property to enable or disable secret scanning delegated bypass for this repository.
+    Use the `status` property to enable or disable secret scanning delegated bypass for this repository.
     - **`status`** (string)
-      Can be enabled or disabled.
+      Can be `enabled` or `disabled`.
   - **`secret_scanning_delegated_bypass_options`** (object)
     Feature options for secret scanning delegated bypass.
-    This object is only honored when security_and_analysis.secret_scanning_delegated_bypass.status is set to enabled.
-    You can send this object in the same request as secret_scanning_delegated_bypass, or update just the options in a separate request.
+    This object is only honored when `security_and_analysis.secret_scanning_delegated_bypass.status` is set to `enabled`.
+    You can send this object in the same request as `secret_scanning_delegated_bypass`, or update just the options in a separate request.
     - **`reviewers`** (array of objects)
       The bypass reviewers for secret scanning delegated bypass.
       If you omit this field, the existing set of reviewers is unchanged.
@@ -850,102 +850,102 @@ Note: To edit a repository's topics, use the Replace all repository topics endpo
         Can be one of: `ALWAYS`, `EXEMPT`
 
 - **`has_issues`** (boolean)
-  Either true to enable issues for this repository or false to disable them.
+  Either `true` to enable issues for this repository or `false` to disable them.
   Default: `true`
 
 - **`has_projects`** (boolean)
-  Either true to enable projects for this repository or false to disable them. Note: If you're creating a repository in an organization that has disabled repository projects, the default is false, and if you pass true, the API returns an error.
+  Either `true` to enable projects for this repository or `false` to disable them. Note: If you're creating a repository in an organization that has disabled repository projects, the default is `false`, and if you pass `true`, the API returns an error.
   Default: `true`
 
 - **`has_wiki`** (boolean)
-  Either true to enable the wiki for this repository or false to disable it.
+  Either `true` to enable the wiki for this repository or `false` to disable it.
   Default: `true`
 
 - **`has_pull_requests`** (boolean)
-  Either true to allow pull requests for this repository or false to prevent pull requests.
+  Either `true` to allow pull requests for this repository or `false` to prevent pull requests.
   Default: `true`
 
 - **`pull_request_creation_policy`** (string)
-  The policy that controls who can create pull requests for this repository: all or collaborators_only.
+  The policy that controls who can create pull requests for this repository: `all` or `collaborators_only`.
   Can be one of: `all`, `collaborators_only`
 
 - **`is_template`** (boolean)
-  Either true to make this repo available as a template repository or false to prevent it.
+  Either `true` to make this repo available as a template repository or `false` to prevent it.
   Default: `false`
 
 - **`default_branch`** (string)
   Updates the default branch for this repository.
 
 - **`allow_squash_merge`** (boolean)
-  Either true to allow squash-merging pull requests, or false to prevent squash-merging.
+  Either `true` to allow squash-merging pull requests, or `false` to prevent squash-merging.
   Default: `true`
 
 - **`allow_merge_commit`** (boolean)
-  Either true to allow merging pull requests with a merge commit, or false to prevent merging pull requests with merge commits.
+  Either `true` to allow merging pull requests with a merge commit, or `false` to prevent merging pull requests with merge commits.
   Default: `true`
 
 - **`allow_rebase_merge`** (boolean)
-  Either true to allow rebase-merging pull requests, or false to prevent rebase-merging.
+  Either `true` to allow rebase-merging pull requests, or `false` to prevent rebase-merging.
   Default: `true`
 
 - **`allow_auto_merge`** (boolean)
-  Either true to allow auto-merge on pull requests, or false to disallow auto-merge.
+  Either `true` to allow auto-merge on pull requests, or `false` to disallow auto-merge.
   Default: `false`
 
 - **`delete_branch_on_merge`** (boolean)
-  Either true to allow automatically deleting head branches when pull requests are merged, or false to prevent automatic deletion.
+  Either `true` to allow automatically deleting head branches when pull requests are merged, or `false` to prevent automatic deletion.
   Default: `false`
 
 - **`allow_update_branch`** (boolean)
-  Either true to always allow a pull request head branch that is behind its base branch to be updated even if it is not required to be up to date before merging, or false otherwise.
+  Either `true` to always allow a pull request head branch that is behind its base branch to be updated even if it is not required to be up to date before merging, or false otherwise.
   Default: `false`
 
 - **`use_squash_pr_title_as_default`** (boolean)
-  Either true to allow squash-merge commits to use pull request title, or false to use commit message. This property is closing down. Please use squash_merge_commit_title instead.
+  Either `true` to allow squash-merge commits to use pull request title, or `false` to use commit message. This property is closing down. Please use `squash_merge_commit_title` instead.
   Default: `false`
 
 - **`squash_merge_commit_title`** (string)
-  Required when using squash_merge_commit_message.
+  Required when using `squash_merge_commit_message`.
   The default value for a squash merge commit title:
 
-  PR_TITLE - default to the pull request's title.
-  COMMIT_OR_PR_TITLE - default to the commit's title (if only one commit) or the pull request's title (when more than one commit).
+  `PR_TITLE` - default to the pull request's title.
+  `COMMIT_OR_PR_TITLE` - default to the commit's title (if only one commit) or the pull request's title (when more than one commit).
   Can be one of: `PR_TITLE`, `COMMIT_OR_PR_TITLE`
 
 - **`squash_merge_commit_message`** (string)
   The default value for a squash merge commit message:
 
-  PR_BODY - default to the pull request's body.
-  COMMIT_MESSAGES - default to the branch's commit messages.
-  BLANK - default to a blank commit message.
+  `PR_BODY` - default to the pull request's body.
+  `COMMIT_MESSAGES` - default to the branch's commit messages.
+  `BLANK` - default to a blank commit message.
   Can be one of: `PR_BODY`, `COMMIT_MESSAGES`, `BLANK`
 
 - **`merge_commit_title`** (string)
-  Required when using merge_commit_message.
+  Required when using `merge_commit_message`.
   The default value for a merge commit title.
 
-  PR_TITLE - default to the pull request's title.
-  MERGE_MESSAGE - default to the classic title for a merge message (e.g., Merge pull request #123 from branch-name).
+  `PR_TITLE` - default to the pull request's title.
+  `MERGE_MESSAGE` - default to the classic title for a merge message (e.g., Merge pull request #123 from branch-name).
   Can be one of: `PR_TITLE`, `MERGE_MESSAGE`
 
 - **`merge_commit_message`** (string)
   The default value for a merge commit message.
 
-  PR_TITLE - default to the pull request's title.
-  PR_BODY - default to the pull request's body.
-  BLANK - default to a blank commit message.
+  `PR_TITLE` - default to the pull request's title.
+  `PR_BODY` - default to the pull request's body.
+  `BLANK` - default to a blank commit message.
   Can be one of: `PR_BODY`, `PR_TITLE`, `BLANK`
 
 - **`archived`** (boolean)
-  Whether to archive this repository. false will unarchive a previously archived repository.
+  Whether to archive this repository. `false` will unarchive a previously archived repository.
   Default: `false`
 
 - **`allow_forking`** (boolean)
-  Either true to allow private forks, or false to prevent private forks.
+  Either `true` to allow private forks, or `false` to prevent private forks.
   Default: `false`
 
 - **`web_commit_signoff_required`** (boolean)
-  Either true to require contributors to sign off on web-based commits, or false to not require contributors to sign off on web-based commits.
+  Either `true` to require contributors to sign off on web-based commits, or `false` to not require contributors to sign off on web-based commits.
   Default: `false`
 
 ### HTTP response status codes
@@ -1009,7 +1009,7 @@ OAuth app tokens and personal access tokens (classic) need the delete_repo scope
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1060,7 +1060,7 @@ see "Viewing activity and data for your repository."
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`direction`** (string)
   The direction to sort the results by.
@@ -1079,14 +1079,14 @@ see "Viewing activity and data for your repository."
 
 - **`ref`** (string)
   The Git reference for the activities you want to list.
-  The ref for a branch can be formatted either as refs/heads/BRANCH_NAME or BRANCH_NAME, where BRANCH_NAME is the name of your branch.
+  The `ref` for a branch can be formatted either as `refs/heads/BRANCH_NAME` or `BRANCH_NAME`, where `BRANCH_NAME` is the name of your branch.
 
 - **`actor`** (string)
   The GitHub username to use to filter by the actor who performed the activity.
 
 - **`time_period`** (string)
   The time period to filter by.
-  For example, day will filter for activity that occurred in the past 24 hours, and week will filter for activity that occurred in the past 7 days (168 hours).
+  For example, `day` will filter for activity that occurred in the past 24 hours, and `week` will filter for activity that occurred in the past 7 days (168 hours).
   Can be one of: `day`, `week`, `month`, `quarter`, `year`
 
 - **`activity_type`** (string)
@@ -1169,7 +1169,7 @@ Shows whether Dependabot security updates are enabled, disabled or paused for a 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1215,7 +1215,7 @@ Enables Dependabot security updates for a repository. The authenticated user mus
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1256,7 +1256,7 @@ Disables Dependabot security updates for a repository. The authenticated user mu
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1300,10 +1300,10 @@ see "About code owners."
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ref`** (string)
-  A branch, tag or commit name used to determine which version of the CODEOWNERS file to use. Default: the repository's default branch (e.g. main)
+  A branch, tag or commit name used to determine which version of the CODEOWNERS file to use. Default: the repository's default branch (e.g. `main`)
 
 ### HTTP response status codes
 
@@ -1356,10 +1356,10 @@ GitHub identifies contributors by author email address. This endpoint groups con
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`anon`** (string)
-  Set to 1 or true to include anonymous contributors in results.
+  Set to `1` or `true` to include anonymous contributors in results.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -1441,7 +1441,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -1501,7 +1501,7 @@ Returns the hash algorithm used to store repository objects.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1549,7 +1549,7 @@ enforced by the repository owner.  The authenticated user must have admin read a
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1595,7 +1595,7 @@ Enables immutable releases for a repository. The authenticated user must have ad
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1638,7 +1638,7 @@ Disables immutable releases for a repository. The authenticated user must have a
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1681,7 +1681,7 @@ Lists languages for the specified repository. The value shown for each language 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1724,7 +1724,7 @@ Returns a boolean indicating whether or not private vulnerability reporting is e
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1769,7 +1769,7 @@ Enables private vulnerability reporting for a repository. The authenticated user
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1812,7 +1812,7 @@ Disables private vulnerability reporting for a repository. The authenticated use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1853,7 +1853,7 @@ GET /repos/{owner}/{repo}/tags
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -1913,7 +1913,7 @@ OAuth app tokens and personal access tokens (classic) need the public_repo or re
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -2005,7 +2005,7 @@ GET /repos/{owner}/{repo}/topics
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`page`** (integer)
   The page number of the results to fetch. For more information, see "Using pagination in the REST API."
@@ -2056,12 +2056,12 @@ PUT /repos/{owner}/{repo}/topics
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 - **`names`** (array of strings) (required)
-  An array of topics to add to the repository. Pass one or more topics to replace the set of existing topics. Send an empty array ([]) to clear all topics from the repository. Note: Topic names will be saved as lowercase.
+  An array of topics to add to the repository. Pass one or more topics to replace the set of existing topics. Send an empty array (`[]`) to clear all topics from the repository. Note: Topic `names` will be saved as lowercase.
 
 ### HTTP response status codes
 
@@ -2116,7 +2116,7 @@ A transfer request will need to be accepted by the new owner when transferring a
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -2326,7 +2326,7 @@ Shows whether dependency alerts are enabled or disabled for a repository. The au
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -2369,7 +2369,7 @@ Enables dependency alerts and the dependency graph for a repository. The authent
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -2426,7 +2426,7 @@ see "About security alerts for vulnerable dependencies".
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -2468,7 +2468,7 @@ OAuth app tokens and personal access tokens (classic) need the public_repo or re
   The account owner of the template repository. The name is not case sensitive.
 
 - **`template_repo`** (string) (required)
-  The name of the template repository without the .git extension. The name is not case sensitive.
+  The name of the template repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -2482,11 +2482,11 @@ OAuth app tokens and personal access tokens (classic) need the public_repo or re
   A short description of the new repository.
 
 - **`include_all_branches`** (boolean)
-  Set to true to include the directory structure and files from all branches in the template repository, and not just the default branch. Default: false.
+  Set to `true` to include the directory structure and files from all branches in the template repository, and not just the default branch. Default: `false`.
   Default: `false`
 
 - **`private`** (boolean)
-  Either true to create a new private repository or false to create a new public one.
+  Either `true` to create a new private repository or `false` to create a new public one.
   Default: `false`
 
 - **`custom_properties`** (object)
@@ -2594,13 +2594,13 @@ The authenticated user has explicit permission to access repositories they own, 
 - **`affiliation`** (string)
   Comma-separated list of values. Can include:
 
-  owner: Repositories that are owned by the authenticated user.
-  collaborator: Repositories that the user has been added to as a collaborator.
-  organization_member: Repositories that the user has access to through being a member of an organization. This includes every repository on every team that the user is on.
+  `owner`: Repositories that are owned by the authenticated user.
+  `collaborator`: Repositories that the user has been added to as a collaborator.
+  `organization_member`: Repositories that the user has access to through being a member of an organization. This includes every repository on every team that the user is on.
   Default: `owner,collaborator,organization_member`
 
 - **`type`** (string)
-  Limit results to repositories of the specified type. Will cause a 422 error if used in the same request as visibility or affiliation.
+  Limit results to repositories of the specified type. Will cause a `422` error if used in the same request as visibility or affiliation.
   Default: `all`
   Can be one of: `all`, `owner`, `public`, `private`, `member`
 
@@ -2610,7 +2610,7 @@ The authenticated user has explicit permission to access repositories they own, 
   Can be one of: `created`, `updated`, `pushed`, `full_name`
 
 - **`direction`** (string)
-  The order to sort by. Default: asc when using full_name, otherwise desc.
+  The order to sort by. Default: `asc` when using `full_name`, otherwise `desc`.
   Can be one of: `asc`, `desc`
 
 - **`per_page`** (integer)
@@ -2622,10 +2622,10 @@ The authenticated user has explicit permission to access repositories they own, 
   Default: `1`
 
 - **`since`** (string)
-  Only show repositories updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show repositories updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`before`** (string)
-  Only show repositories updated before the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show repositories updated before the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 ### HTTP response status codes
 
@@ -2868,35 +2868,35 @@ OAuth app tokens and personal access tokens (classic) need the public_repo or re
   Default: `false`
 
 - **`squash_merge_commit_title`** (string)
-  Required when using squash_merge_commit_message.
+  Required when using `squash_merge_commit_message`.
   The default value for a squash merge commit title:
 
-  PR_TITLE - default to the pull request's title.
-  COMMIT_OR_PR_TITLE - default to the commit's title (if only one commit) or the pull request's title (when more than one commit).
+  `PR_TITLE` - default to the pull request's title.
+  `COMMIT_OR_PR_TITLE` - default to the commit's title (if only one commit) or the pull request's title (when more than one commit).
   Can be one of: `PR_TITLE`, `COMMIT_OR_PR_TITLE`
 
 - **`squash_merge_commit_message`** (string)
   The default value for a squash merge commit message:
 
-  PR_BODY - default to the pull request's body.
-  COMMIT_MESSAGES - default to the branch's commit messages.
-  BLANK - default to a blank commit message.
+  `PR_BODY` - default to the pull request's body.
+  `COMMIT_MESSAGES` - default to the branch's commit messages.
+  `BLANK` - default to a blank commit message.
   Can be one of: `PR_BODY`, `COMMIT_MESSAGES`, `BLANK`
 
 - **`merge_commit_title`** (string)
-  Required when using merge_commit_message.
+  Required when using `merge_commit_message`.
   The default value for a merge commit title.
 
-  PR_TITLE - default to the pull request's title.
-  MERGE_MESSAGE - default to the classic title for a merge message (e.g., Merge pull request #123 from branch-name).
+  `PR_TITLE` - default to the pull request's title.
+  `MERGE_MESSAGE` - default to the classic title for a merge message (e.g., Merge pull request #123 from branch-name).
   Can be one of: `PR_TITLE`, `MERGE_MESSAGE`
 
 - **`merge_commit_message`** (string)
   The default value for a merge commit message.
 
-  PR_TITLE - default to the pull request's title.
-  PR_BODY - default to the pull request's body.
-  BLANK - default to a blank commit message.
+  `PR_TITLE` - default to the pull request's title.
+  `PR_BODY` - default to the pull request's body.
+  `BLANK` - default to a blank commit message.
   Can be one of: `PR_BODY`, `PR_TITLE`, `BLANK`
 
 - **`has_downloads`** (boolean)
@@ -2910,8 +2910,8 @@ OAuth app tokens and personal access tokens (classic) need the public_repo or re
 - **`hash_algorithm`** (string)
   The hash algorithm to be used for this repository.  This value cannot be changed after repository creation.
 
-  sha1 - Use the SHA-1 hash algorithm.
-  sha256 - Use the SHA-256 hash algorithm, which requires Git 2.30 or newer.
+  `sha1` - Use the SHA-1 hash algorithm.
+  `sha256` - Use the SHA-256 hash algorithm, which requires Git 2.30 or newer.
 
   Note
 
@@ -2990,7 +2990,7 @@ Lists public repositories for the specified user.
   Can be one of: `created`, `updated`, `pushed`, `full_name`
 
 - **`direction`** (string)
-  The order to sort by. Default: asc when using full_name, otherwise desc.
+  The order to sort by. Default: `asc` when using `full_name`, otherwise `desc`.
   Can be one of: `asc`, `desc`
 
 - **`per_page`** (integer)

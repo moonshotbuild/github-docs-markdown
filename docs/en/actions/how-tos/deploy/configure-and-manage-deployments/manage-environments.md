@@ -76,12 +76,12 @@ To configure an environment in a personal account repository, you must be the re
 
     5. Click **Add rule**.
 11. Optionally, add environment secrets. These secrets are only available to workflow jobs that use the environment. Additionally, workflow jobs that use this environment can only access these secrets after any configured rules (for example, required reviewers) pass. For more information, see [Deployments and environments](/en/actions/reference/workflows-and-actions/deployments-and-environments#environment-secrets).
-    1. Under **Environment secrets**, click **Add Secret**.
+    1. Under **Environment secrets**, click **Add environment secret**.
     2. Enter the secret name.
     3. Enter the secret value.
     4. Click **Add secret**.
 12. Optionally, add environment variables. These variables are only available to workflow jobs that use the environment, and are only accessible using the [`vars`](/en/actions/reference/workflows-and-actions/contexts#vars-context) context. For more information, see [Deployments and environments](/en/actions/reference/workflows-and-actions/deployments-and-environments#environment-variables).
-    1. Under **Environment variables**, click **Add Variable**.
+    1. Under **Environment variables**, click **Add environment variable**.
     2. Enter the variable name.
     3. Enter the variable value.
     4. Click **Add variable**.

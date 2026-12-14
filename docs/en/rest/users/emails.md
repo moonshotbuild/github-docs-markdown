@@ -157,7 +157,7 @@ OAuth app tokens and personal access tokens (classic) need the user scope to use
 #### Body parameters
 
 * **`emails`** (array of strings) (required)
-  Adds one or more email addresses to your GitHub account. Must contain at least one email address. Note: Alternatively, you can pass a single email address or an array of emails addresses directly, but we recommend that you pass an object using the emails key.
+  Adds one or more email addresses to your GitHub account. Must contain at least one email address. Note: Alternatively, you can pass a single email address or an `array` of emails addresses directly, but we recommend that you pass an object using the `emails` key.
 
 ### HTTP response status codes
 

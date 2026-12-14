@@ -47,7 +47,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -437,7 +437,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -830,7 +830,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -897,7 +897,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.

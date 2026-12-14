@@ -124,7 +124,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope for pr
 
 - **`allowed_actions`** (array of strings) (required)
   The set of actions that Copilot may perform on the pull request.
-  Supported values are: fix_ci, resolve_merge_conflicts
+  Supported values are: `fix_ci`, `resolve_merge_conflicts`
 
 ### HTTP response status codes
 

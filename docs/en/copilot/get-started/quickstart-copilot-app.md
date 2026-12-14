@@ -114,6 +114,7 @@ The sidebar gives you access to the main areas of the app:
 Find out more about using the GitHub Copilot app:
 
 * [Working with agent sessions in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/agent-sessions)
+* [Creating and editing Office files in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/working-with-office-files)
 * [Working with canvas extensions in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions)
 * [Managing issues and pull requests with the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/managing-issues-and-pull-requests)
 * [Using automations in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/using-automations)

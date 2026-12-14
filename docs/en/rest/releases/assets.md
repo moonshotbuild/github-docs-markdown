@@ -47,7 +47,7 @@ API clients should handle both a 200 or 302 response.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`asset_id`** (integer) (required)
   The unique identifier of the asset.
@@ -134,7 +134,7 @@ Users with push access to the repository can edit a release asset.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`asset_id`** (integer) (required)
   The unique identifier of the asset.
@@ -192,7 +192,7 @@ DELETE /repos/{owner}/{repo}/releases/assets/{asset_id}
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`asset_id`** (integer) (required)
   The unique identifier of the asset.
@@ -236,7 +236,7 @@ GET /repos/{owner}/{repo}/releases/{release_id}/assets
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`release_id`** (integer) (required)
   The unique identifier of the release.
@@ -341,7 +341,7 @@ If you upload an asset with the same filename as another uploaded asset, you'll 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`release_id`** (integer) (required)
   The unique identifier of the release.

@@ -52,7 +52,7 @@ OAuth apps and personal access tokens (classic) cannot use this endpoint.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -577,16 +577,16 @@ You must have admin permissions in the repository to set preferences for check s
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 * **`auto_trigger_checks`** (array of objects)
   Enables or disables automatic creation of CheckSuite events upon pushes to the repository. Enabled by default.
   * **`app_id`** (integer) (required)
-    The id of the GitHub App.
+    The `id` of the GitHub App.
   * **`setting`** (boolean) (required)
-    Set to true to enable automatic creation of CheckSuite events upon pushes to the repository, or false to disable them.
+    Set to `true` to enable automatic creation of CheckSuite events upon pushes to the repository, or `false` to disable them.
     Default: `true`
 
 ### HTTP response status codes
@@ -796,7 +796,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`check_suite_id`** (integer) (required)
   The unique identifier of the check suite.
@@ -842,7 +842,7 @@ Triggers GitHub to rerequest an existing check suite, without pushing new code t
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`check_suite_id`** (integer) (required)
   The unique identifier of the check suite.
@@ -891,16 +891,16 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`ref`** (string) (required)
-  The commit reference. Can be a commit SHA, branch name (heads/BRANCH\_NAME), or tag name (tags/TAG\_NAME). For more information, see "Git References" in the Git documentation.
+  The commit reference. Can be a commit SHA, branch name (`heads/BRANCH_NAME`), or tag name (`tags/TAG_NAME`). For more information, see "Git References" in the Git documentation.
 
 * **`app_id`** (integer)
-  Filters check suites by GitHub App id.
+  Filters check suites by GitHub App `id`.
 
 * **`check_name`** (string)
-  Returns check runs with the specified name.
+  Returns check runs with the specified `name`.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."

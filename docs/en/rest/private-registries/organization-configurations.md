@@ -135,70 +135,70 @@ OAuth app tokens and personal access tokens (classic) need the admin:org scope t
   The username to use when authenticating with the private registry. This field should be omitted if the private registry does not require a username for authentication.
 
 - **`replaces_base`** (boolean)
-  Whether this private registry should replace the base registry (e.g., npmjs.org for npm, rubygems.org for rubygems). When set to true, Dependabot will only use this registry and will not fall back to the public registry. When set to false (default), Dependabot will use this registry for scoped packages but may fall back to the public registry for other packages.
+  Whether this private registry should replace the base registry (e.g., npmjs.org for npm, rubygems.org for rubygems). When set to `true`, Dependabot will only use this registry and will not fall back to the public registry. When set to `false` (default), Dependabot will use this registry for scoped packages but may fall back to the public registry for other packages.
   Default: `false`
 
 - **`encrypted_value`** (string)
-  The value for your secret, encrypted with LibSodium using the public key retrieved from the Get private registries public key for an organization endpoint. Required when auth_type is token or username_password. Should be omitted for OIDC auth types.
+  The value for your secret, encrypted with LibSodium using the public key retrieved from the Get private registries public key for an organization endpoint. Required when `auth_type` is `token` or `username_password`. Should be omitted for OIDC auth types.
 
 - **`key_id`** (string)
-  The ID of the key you used to encrypt the secret. Required when auth_type is token or username_password. Should be omitted for OIDC auth types.
+  The ID of the key you used to encrypt the secret. Required when `auth_type` is `token` or `username_password`. Should be omitted for OIDC auth types.
 
 - **`visibility`** (string) (required)
-  Which type of organization repositories have access to the private registry. selected means only the repositories specified by selected_repository_ids can access the private registry.
+  Which type of organization repositories have access to the private registry. `selected` means only the repositories specified by `selected_repository_ids` can access the private registry.
   Can be one of: `all`, `private`, `selected`
 
 - **`selected_repository_ids`** (array of integers)
-  An array of repository IDs that can access the organization private registry. You can only provide a list of repository IDs when visibility is set to selected. You can manage the list of selected repositories using the Update a private registry for an organization endpoint. This field should be omitted if visibility is set to all or private.
+  An array of repository IDs that can access the organization private registry. You can only provide a list of repository IDs when `visibility` is set to `selected`. You can manage the list of selected repositories using the Update a private registry for an organization endpoint. This field should be omitted if `visibility` is set to `all` or `private`.
 
 - **`auth_type`** (string)
-  The authentication type for the private registry. Defaults to token if not specified. Use oidc_azure, oidc_aws, oidc_jfrog, oidc_cloudsmith, or oidc_gcp for OIDC authentication. Use anonymous for registries that do not require authentication; username, encrypted_value, and key_id must be omitted.
+  The authentication type for the private registry. Defaults to `token` if not specified. Use `oidc_azure`, `oidc_aws`, `oidc_jfrog`, `oidc_cloudsmith`, or `oidc_gcp` for OIDC authentication. Use `anonymous` for registries that do not require authentication; `username`, `encrypted_value`, and `key_id` must be omitted.
   Can be one of: `token`, `username_password`, `oidc_azure`, `oidc_aws`, `oidc_jfrog`, `oidc_cloudsmith`, `oidc_gcp`, `anonymous`
 
 - **`tenant_id`** (string)
-  The tenant ID of the Azure AD application. Required when auth_type is oidc_azure.
+  The tenant ID of the Azure AD application. Required when `auth_type` is `oidc_azure`.
 
 - **`client_id`** (string)
-  The client ID of the Azure AD application. Required when auth_type is oidc_azure.
+  The client ID of the Azure AD application. Required when `auth_type` is `oidc_azure`.
 
 - **`aws_region`** (string)
-  The AWS region. Required when auth_type is oidc_aws.
+  The AWS region. Required when `auth_type` is `oidc_aws`.
 
 - **`account_id`** (string)
-  The AWS account ID. Required when auth_type is oidc_aws.
+  The AWS account ID. Required when `auth_type` is `oidc_aws`.
 
 - **`role_name`** (string)
-  The AWS IAM role name. Required when auth_type is oidc_aws.
+  The AWS IAM role name. Required when `auth_type` is `oidc_aws`.
 
 - **`domain`** (string)
-  The CodeArtifact domain. Required when auth_type is oidc_aws.
+  The CodeArtifact domain. Required when `auth_type` is `oidc_aws`.
 
 - **`domain_owner`** (string)
-  The CodeArtifact domain owner (AWS account ID). Required when auth_type is oidc_aws.
+  The CodeArtifact domain owner (AWS account ID). Required when `auth_type` is `oidc_aws`.
 
 - **`jfrog_oidc_provider_name`** (string)
-  The JFrog OIDC provider name. Required when auth_type is oidc_jfrog.
+  The JFrog OIDC provider name. Required when `auth_type` is `oidc_jfrog`.
 
 - **`audience`** (string)
-  The OIDC audience. Optional for oidc_aws, oidc_jfrog, and oidc_gcp, and required for oidc_cloudsmith auth types.
+  The OIDC audience. Optional for `oidc_aws`, `oidc_jfrog`, and `oidc_gcp`, and required for `oidc_cloudsmith` auth types.
 
 - **`identity_mapping_name`** (string)
-  The JFrog identity mapping name. Optional for oidc_jfrog auth type.
+  The JFrog identity mapping name. Optional for `oidc_jfrog` auth type.
 
 - **`namespace`** (string)
-  The Cloudsmith organization namespace. Required when auth_type is oidc_cloudsmith.
+  The Cloudsmith organization namespace. Required when `auth_type` is `oidc_cloudsmith`.
 
 - **`service_slug`** (string)
-  The Cloudsmith service account slug. Required when auth_type is oidc_cloudsmith.
+  The Cloudsmith service account slug. Required when `auth_type` is `oidc_cloudsmith`.
 
 - **`api_host`** (string)
-  The Cloudsmith API host. Optional for oidc_cloudsmith auth type. If omitted, api.cloudsmith.io is used by default.
+  The Cloudsmith API host. Optional for `oidc_cloudsmith` auth type. If omitted, `api.cloudsmith.io` is used by default.
 
 - **`workload_identity_provider`** (string)
-  The full resource name of the GCP Workload Identity Provider (e.g. projects/<NUM>/locations/global/workloadIdentityPools/<POOL>/providers/<PROVIDER>). Required when auth_type is oidc_gcp.
+  The full resource name of the GCP Workload Identity Provider (e.g. `projects/<NUM>/locations/global/workloadIdentityPools/<POOL>/providers/<PROVIDER>`). Required when `auth_type` is `oidc_gcp`.
 
 - **`service_account`** (string)
-  The GCP service account email to impersonate. Optional for oidc_gcp auth type. If omitted, the federated token is used directly (direct WIF).
+  The GCP service account email to impersonate. Optional for `oidc_gcp` auth type. If omitted, the federated token is used directly (direct WIF).
 
 ### HTTP response status codes
 
@@ -459,7 +459,7 @@ OAuth app tokens and personal access tokens (classic) need the admin:org scope t
   The username to use when authenticating with the private registry. This field should be omitted if the private registry does not require a username for authentication.
 
 - **`replaces_base`** (boolean)
-  Whether this private registry should replace the base registry (e.g., npmjs.org for npm, rubygems.org for rubygems). When set to true, Dependabot will only use this registry and will not fall back to the public registry. When set to false (default), Dependabot will use this registry for scoped packages but may fall back to the public registry for other packages.
+  Whether this private registry should replace the base registry (e.g., npmjs.org for npm, rubygems.org for rubygems). When set to `true`, Dependabot will only use this registry and will not fall back to the public registry. When set to `false` (default), Dependabot will use this registry for scoped packages but may fall back to the public registry for other packages.
   Default: `false`
 
 - **`encrypted_value`** (string)
@@ -469,60 +469,60 @@ OAuth app tokens and personal access tokens (classic) need the admin:org scope t
   The ID of the key you used to encrypt the secret.
 
 - **`visibility`** (string)
-  Which type of organization repositories have access to the private registry. selected means only the repositories specified by selected_repository_ids can access the private registry.
+  Which type of organization repositories have access to the private registry. `selected` means only the repositories specified by `selected_repository_ids` can access the private registry.
   Can be one of: `all`, `private`, `selected`
 
 - **`selected_repository_ids`** (array of integers)
-  An array of repository IDs that can access the organization private registry. You can only provide a list of repository IDs when visibility is set to selected. This field should be omitted if visibility is set to all or private.
+  An array of repository IDs that can access the organization private registry. You can only provide a list of repository IDs when `visibility` is set to `selected`. This field should be omitted if `visibility` is set to `all` or `private`.
 
 - **`auth_type`** (string)
-  The authentication type for the private registry. This field cannot be changed after creation. If provided, it must match the existing auth_type of the configuration. To change the authentication type, delete and recreate the configuration.
+  The authentication type for the private registry. This field cannot be changed after creation. If provided, it must match the existing `auth_type` of the configuration. To change the authentication type, delete and recreate the configuration.
   Can be one of: `token`, `username_password`, `oidc_azure`, `oidc_aws`, `oidc_jfrog`, `oidc_cloudsmith`, `oidc_gcp`, `anonymous`
 
 - **`tenant_id`** (string)
-  The tenant ID of the Azure AD application. Required when auth_type is oidc_azure.
+  The tenant ID of the Azure AD application. Required when `auth_type` is `oidc_azure`.
 
 - **`client_id`** (string)
-  The client ID of the Azure AD application. Required when auth_type is oidc_azure.
+  The client ID of the Azure AD application. Required when `auth_type` is `oidc_azure`.
 
 - **`aws_region`** (string)
-  The AWS region. Required when auth_type is oidc_aws.
+  The AWS region. Required when `auth_type` is `oidc_aws`.
 
 - **`account_id`** (string)
-  The AWS account ID. Required when auth_type is oidc_aws.
+  The AWS account ID. Required when `auth_type` is `oidc_aws`.
 
 - **`role_name`** (string)
-  The AWS IAM role name. Required when auth_type is oidc_aws.
+  The AWS IAM role name. Required when `auth_type` is `oidc_aws`.
 
 - **`domain`** (string)
-  The CodeArtifact domain. Required when auth_type is oidc_aws.
+  The CodeArtifact domain. Required when `auth_type` is `oidc_aws`.
 
 - **`domain_owner`** (string)
-  The CodeArtifact domain owner (AWS account ID). Required when auth_type is oidc_aws.
+  The CodeArtifact domain owner (AWS account ID). Required when `auth_type` is `oidc_aws`.
 
 - **`jfrog_oidc_provider_name`** (string)
-  The JFrog OIDC provider name. Required when auth_type is oidc_jfrog.
+  The JFrog OIDC provider name. Required when `auth_type` is `oidc_jfrog`.
 
 - **`audience`** (string)
-  The OIDC audience. Optional for oidc_aws, oidc_jfrog, and oidc_gcp, and required for oidc_cloudsmith auth types.
+  The OIDC audience. Optional for `oidc_aws`, `oidc_jfrog`, and `oidc_gcp`, and required for `oidc_cloudsmith` auth types.
 
 - **`identity_mapping_name`** (string)
-  The JFrog identity mapping name. Optional for oidc_jfrog auth type.
+  The JFrog identity mapping name. Optional for `oidc_jfrog` auth type.
 
 - **`namespace`** (string)
-  The Cloudsmith organization namespace. Required when auth_type is oidc_cloudsmith.
+  The Cloudsmith organization namespace. Required when `auth_type` is `oidc_cloudsmith`.
 
 - **`service_slug`** (string)
-  The Cloudsmith service account slug. Required when auth_type is oidc_cloudsmith.
+  The Cloudsmith service account slug. Required when `auth_type` is `oidc_cloudsmith`.
 
 - **`api_host`** (string)
-  The Cloudsmith API host. Optional for oidc_cloudsmith auth type. If omitted, api.cloudsmith.io is used by default.
+  The Cloudsmith API host. Optional for `oidc_cloudsmith` auth type. If omitted, `api.cloudsmith.io` is used by default.
 
 - **`workload_identity_provider`** (string)
-  The full resource name of the GCP Workload Identity Provider (e.g. projects/<NUM>/locations/global/workloadIdentityPools/<POOL>/providers/<PROVIDER>). Required when auth_type is oidc_gcp.
+  The full resource name of the GCP Workload Identity Provider (e.g. `projects/<NUM>/locations/global/workloadIdentityPools/<POOL>/providers/<PROVIDER>`). Required when `auth_type` is `oidc_gcp`.
 
 - **`service_account`** (string)
-  The GCP service account email to impersonate. Optional for oidc_gcp auth type. If omitted, the federated token is used directly (direct WIF).
+  The GCP service account email to impersonate. Optional for `oidc_gcp` auth type. If omitted, the federated token is used directly (direct WIF).
 
 ### HTTP response status codes
 

@@ -126,20 +126,20 @@ edit webhooks that they did not create and users cannot list, view, or edit webh
   * **`url`** (string) (required)
     The URL to which the payloads will be delivered.
   * **`content_type`** (string)
-    The media type used to serialize the payloads. Supported values include json and form. The default is form.
+    The media type used to serialize the payloads. Supported values include `json` and `form`. The default is `form`.
   * **`secret`** (string)
-    If provided, the secret will be used as the key to generate the HMAC hex digest value for delivery signature headers.
+    If provided, the `secret` will be used as the `key` to generate the HMAC hex digest value for delivery signature headers.
   * **`insecure_ssl`** (string or number)
-    Determines whether the SSL certificate of the host for url will be verified when delivering payloads. Supported values include 0 (verification is performed) and 1 (verification is not performed). The default is 0. We strongly recommend not setting this to 1 as you are subject to man-in-the-middle and other attacks.
+    Determines whether the SSL certificate of the host for `url` will be verified when delivering payloads. Supported values include `0` (verification is performed) and `1` (verification is not performed). The default is `0`. We strongly recommend not setting this to `1` as you are subject to man-in-the-middle and other attacks.
   * **`username`** (string)
   * **`password`** (string)
 
 * **`events`** (array of strings)
-  Determines what events the hook is triggered for. Set to \["\*"] to receive all possible events.
+  Determines what events the hook is triggered for. Set to `["*"]` to receive all possible events.
   Default: `push`
 
 * **`active`** (boolean)
-  Determines if notifications are sent when the webhook is triggered. Set to true to send notifications.
+  Determines if notifications are sent when the webhook is triggered. Set to `true` to send notifications.
   Default: `true`
 
 ### HTTP response status codes
@@ -217,7 +217,7 @@ webhooks that they did not create and users cannot list, view, or edit webhooks 
   The organization name. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 ### HTTP response status codes
 
@@ -269,7 +269,7 @@ webhooks that they did not create and users cannot list, view, or edit webhooks 
   The organization name. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 #### Body parameters
 
@@ -278,18 +278,18 @@ webhooks that they did not create and users cannot list, view, or edit webhooks 
   * **`url`** (string) (required)
     The URL to which the payloads will be delivered.
   * **`content_type`** (string)
-    The media type used to serialize the payloads. Supported values include json and form. The default is form.
+    The media type used to serialize the payloads. Supported values include `json` and `form`. The default is `form`.
   * **`secret`** (string)
-    If provided, the secret will be used as the key to generate the HMAC hex digest value for delivery signature headers.
+    If provided, the `secret` will be used as the `key` to generate the HMAC hex digest value for delivery signature headers.
   * **`insecure_ssl`** (string or number)
-    Determines whether the SSL certificate of the host for url will be verified when delivering payloads. Supported values include 0 (verification is performed) and 1 (verification is not performed). The default is 0. We strongly recommend not setting this to 1 as you are subject to man-in-the-middle and other attacks.
+    Determines whether the SSL certificate of the host for `url` will be verified when delivering payloads. Supported values include `0` (verification is performed) and `1` (verification is not performed). The default is `0`. We strongly recommend not setting this to `1` as you are subject to man-in-the-middle and other attacks.
 
 * **`events`** (array of strings)
   Determines what events the hook is triggered for.
   Default: `push`
 
 * **`active`** (boolean)
-  Determines if notifications are sent when the webhook is triggered. Set to true to send notifications.
+  Determines if notifications are sent when the webhook is triggered. Set to `true` to send notifications.
   Default: `true`
 
 * **`name`** (string)
@@ -348,7 +348,7 @@ webhooks that they did not create and users cannot list, view, or edit webhooks 
   The organization name. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 ### HTTP response status codes
 
@@ -394,7 +394,7 @@ webhooks that they did not create and users cannot list, view, or edit webhooks 
   The organization name. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 ### HTTP response status codes
 
@@ -445,7 +445,7 @@ webhooks that they did not create and users cannot list, view, or edit webhooks 
   The organization name. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 #### Body parameters
 
@@ -453,13 +453,13 @@ webhooks that they did not create and users cannot list, view, or edit webhooks 
   The URL to which the payloads will be delivered.
 
 * **`content_type`** (string)
-  The media type used to serialize the payloads. Supported values include json and form. The default is form.
+  The media type used to serialize the payloads. Supported values include `json` and `form`. The default is `form`.
 
 * **`secret`** (string)
-  If provided, the secret will be used as the key to generate the HMAC hex digest value for delivery signature headers.
+  If provided, the `secret` will be used as the `key` to generate the HMAC hex digest value for delivery signature headers.
 
 * **`insecure_ssl`** (string or number)
-  Determines whether the SSL certificate of the host for url will be verified when delivering payloads. Supported values include 0 (verification is performed) and 1 (verification is not performed). The default is 0. We strongly recommend not setting this to 1 as you are subject to man-in-the-middle and other attacks.
+  Determines whether the SSL certificate of the host for `url` will be verified when delivering payloads. Supported values include `0` (verification is performed) and `1` (verification is not performed). The default is `0`. We strongly recommend not setting this to `1` as you are subject to man-in-the-middle and other attacks.
 
 ### HTTP response status codes
 
@@ -511,17 +511,17 @@ webhooks that they did not create and users cannot list, view, or edit webhooks 
   The organization name. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
   Default: `30`
 
 * **`cursor`** (string)
-  Used for pagination: the starting delivery from which the page of deliveries is fetched. Refer to the link header for the next and previous page cursors.
+  Used for pagination: the starting delivery from which the page of deliveries is fetched. Refer to the `link` header for the next and previous page cursors.
 
 * **`status`** (string)
-  Returns webhook deliveries filtered by delivery outcome classification based on status\_code range. A status of success returns deliveries with a status\_code in the 200-399 range (inclusive). A status of failure returns deliveries with a status\_code in the 400-599 range (inclusive).
+  Returns webhook deliveries filtered by delivery outcome classification based on `status_code` range. A `status` of `success` returns deliveries with a `status_code` in the 200-399 range (inclusive). A `status` of `failure` returns deliveries with a `status_code` in the 400-599 range (inclusive).
   Can be one of: `success`, `failure`
 
 ### HTTP response status codes
@@ -585,7 +585,7 @@ webhooks that they did not create and users cannot list, view, or edit webhooks 
   The organization name. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 * **`delivery_id`** (integer) (required)
 
@@ -655,7 +655,7 @@ webhooks that they did not create and users cannot list, view, or edit webhooks 
   The organization name. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 * **`delivery_id`** (integer) (required)
 
@@ -708,7 +708,7 @@ webhooks that they did not create and users cannot list, view, or edit webhooks 
   The organization name. The name is not case sensitive.
 
 * **`hook_id`** (integer) (required)
-  The unique identifier of the hook. You can find this value in the X-GitHub-Hook-ID header of a webhook delivery.
+  The unique identifier of the hook. You can find this value in the `X-GitHub-Hook-ID` header of a webhook delivery.
 
 ### HTTP response status codes
 

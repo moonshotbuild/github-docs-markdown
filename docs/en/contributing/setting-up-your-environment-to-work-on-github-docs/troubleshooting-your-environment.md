@@ -19,7 +19,7 @@ Learn about troubleshooting problems in your local environment and the GitHub Do
 
 ## Troubleshooting tests that fail locally but pass in CI
 
-If you run tests locally and get failures in `tests/rendering/server.ts` around static assets, stylesheets, or the client-side JavaScript bundle, but the same tests pass in CI on a PR, run the command `npm run build`. This is a one-time command that creates static assets locally.
+If you run tests locally and get failures in `src/frame/tests/server.test.ts` around static assets, stylesheets, or the client-side JavaScript bundle, but the same tests pass in CI on a PR, run the command `npm run build`. This is a one-time command that creates static assets locally.
 
 For more information, see [Creating a local environment](/en/contributing/setting-up-your-environment-to-work-on-github-docs/creating-a-local-environment).
 

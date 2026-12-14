@@ -56,7 +56,7 @@ Existing human and team review requests on the pull request are left unchanged.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.

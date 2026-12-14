@@ -52,7 +52,7 @@ ValueDescriptionexpired\_keyThe key that made the signature is expired.not\_sign
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -66,7 +66,7 @@ ValueDescriptionexpired\_keyThe key that made the signature is expired.not\_sign
   The SHA of the git object this is tagging.
 
 * **`type`** (string) (required)
-  The type of the object we're tagging. Normally this is a commit but it can also be a tree or a blob.
+  The type of the object we're tagging. Normally this is a `commit` but it can also be a `tree` or a `blob`.
   Can be one of: `commit`, `tree`, `blob`
 
 * **`tagger`** (object)
@@ -76,7 +76,7 @@ ValueDescriptionexpired\_keyThe key that made the signature is expired.not\_sign
   * **`email`** (string) (required)
     The email of the author of the tag
   * **`date`** (string)
-    When this object was tagged. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+    When this object was tagged. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 ### HTTP response status codes
 
@@ -158,7 +158,7 @@ ValueDescriptionexpired\_keyThe key that made the signature is expired.not\_sign
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`tag_sha`** (string) (required)
 

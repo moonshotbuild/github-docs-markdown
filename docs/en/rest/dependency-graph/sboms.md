@@ -49,7 +49,7 @@ Exports the software bill of materials (SBOM) for a repository in SPDX JSON form
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -126,7 +126,7 @@ The temporary download URL returned by this endpoint expires separately, and its
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`sbom_uuid`** (string) (required)
   The unique identifier of the SBOM export.
@@ -176,7 +176,7 @@ Triggers a job to generate a software bill of materials (SBOM) for a repository 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 

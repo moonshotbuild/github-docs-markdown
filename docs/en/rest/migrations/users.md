@@ -211,7 +211,7 @@ Initiates the generation of a user migration archive.
 
 * **`exclude`** (array of strings)
   Exclude attributes from the API response to improve performance
-  Supported values are: repositories
+  Supported values are: `repositories`
 
 * **`repositories`** (array of strings) (required)
 

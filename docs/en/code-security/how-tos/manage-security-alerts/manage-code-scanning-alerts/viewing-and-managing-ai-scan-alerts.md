@@ -1,6 +1,6 @@
 ---
 source_path: "/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/viewing-and-managing-ai-scan-alerts"
-title: "Viewing and managing AI Scan alerts on your repository''s default branch"
+title: "Viewing and managing AI Scan alerts on your repository's default branch"
 intro: "Run an AI Scan, review the alerts in your code scanning backlog, and check fixes for security vulnerabilities."
 product: "Security and code quality"
 document_type: "article"
@@ -17,7 +17,7 @@ breadcrumbs:
     href: "/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/viewing-and-managing-ai-scan-alerts"
 ---
 
-# Viewing and managing AI Scan alerts on your repository''s default branch
+# Viewing and managing AI Scan alerts on your repository's default branch
 
 Run an AI Scan, review the alerts in your code scanning backlog, and check fixes for security vulnerabilities.
 

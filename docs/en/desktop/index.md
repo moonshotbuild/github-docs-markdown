@@ -169,6 +169,10 @@ With GitHub Desktop, you can interact with GitHub using a GUI instead of the com
 
   GitHub Desktop tracks all changes to all files as you edit them. You can decide how to group the changes to create meaningful commits.
 
+* [Committing changes with GitHub Copilot in GitHub Desktop](/en/desktop/making-changes-in-a-branch/committing-changes-with-github-copilot-in-github-desktop)
+
+  Group selected changes into one or more local commits with Copilot.
+
 * [Working with Git hooks in GitHub Desktop](/en/desktop/making-changes-in-a-branch/working-with-git-hooks-in-github-desktop)
 
   You can run Git hooks in your shell environment and bypass commit hooks directly from GitHub Desktop.

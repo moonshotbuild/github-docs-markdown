@@ -49,13 +49,13 @@ Note: Only data from the past 24 months is accessible via this endpoint.
   The organization name. The name is not case sensitive.
 
 * **`year`** (integer)
-  If specified, only return results for a single year. The value of year is an integer with four digits representing a year. For example, 2025. Default value is the current year.
+  If specified, only return results for a single year. The value of `year` is an integer with four digits representing a year. For example, `2025`. Default value is the current year.
 
 * **`month`** (integer)
-  If specified, only return results for a single month. The value of month is an integer between 1 and 12. Default value is the current month. If no year is specified the default year is used.
+  If specified, only return results for a single month. The value of `month` is an integer between `1` and `12`. Default value is the current month. If no year is specified the default `year` is used.
 
 * **`day`** (integer)
-  If specified, only return results for a single day. The value of day is an integer between 1 and 31. If no year or month is specified, the default year and month are used.
+  If specified, only return results for a single day. The value of `day` is an integer between `1` and `31`. If no `year` or `month` is specified, the default `year` and `month` are used.
 
 * **`user`** (string)
   The user name to query usage for. The name is not case sensitive.
@@ -143,13 +143,13 @@ Note: Only data from the past 24 months is accessible via this endpoint.
   The organization name. The name is not case sensitive.
 
 * **`year`** (integer)
-  If specified, only return results for a single year. The value of year is an integer with four digits representing a year. For example, 2025. Default value is the current year.
+  If specified, only return results for a single year. The value of `year` is an integer with four digits representing a year. For example, `2025`. Default value is the current year.
 
 * **`month`** (integer)
-  If specified, only return results for a single month. The value of month is an integer between 1 and 12. Default value is the current month. If no year is specified the default year is used.
+  If specified, only return results for a single month. The value of `month` is an integer between `1` and `12`. Default value is the current month. If no year is specified the default `year` is used.
 
 * **`day`** (integer)
-  If specified, only return results for a single day. The value of day is an integer between 1 and 31. If no year or month is specified, the default year and month are used.
+  If specified, only return results for a single day. The value of `day` is an integer between `1` and `31`. If no `year` or `month` is specified, the default `year` and `month` are used.
 
 * **`user`** (string)
   The user name to query usage for. The name is not case sensitive.
@@ -231,13 +231,13 @@ Note: This endpoint is only available to organizations with access to the enhanc
   The organization name. The name is not case sensitive.
 
 * **`year`** (integer)
-  If specified, only return results for a single year. The value of year is an integer with four digits representing a year. For example, 2025. Default value is the current year.
+  If specified, only return results for a single year. The value of `year` is an integer with four digits representing a year. For example, `2025`. Default value is the current year.
 
 * **`month`** (integer)
-  If specified, only return results for a single month. The value of month is an integer between 1 and 12. If no year is specified the default year is used.
+  If specified, only return results for a single month. The value of `month` is an integer between `1` and `12`. If no year is specified the default `year` is used.
 
 * **`day`** (integer)
-  If specified, only return results for a single day. The value of day is an integer between 1 and 31. If no year or month is specified, the default year and month are used.
+  If specified, only return results for a single day. The value of `day` is an integer between `1` and `31`. If no `year` or `month` is specified, the default `year` and `month` are used.
 
 ### HTTP response status codes
 
@@ -304,13 +304,13 @@ Note: Only data from the past 24 months is accessible via this endpoint.
   The organization name. The name is not case sensitive.
 
 * **`year`** (integer)
-  If specified, only return results for a single year. The value of year is an integer with four digits representing a year. For example, 2025. Default value is the current year.
+  If specified, only return results for a single year. The value of `year` is an integer with four digits representing a year. For example, `2025`. Default value is the current year.
 
 * **`month`** (integer)
-  If specified, only return results for a single month. The value of month is an integer between 1 and 12. Default value is the current month. If no year is specified the default year is used.
+  If specified, only return results for a single month. The value of `month` is an integer between `1` and `12`. Default value is the current month. If no year is specified the default `year` is used.
 
 * **`day`** (integer)
-  If specified, only return results for a single day. The value of day is an integer between 1 and 31. If no year or month is specified, the default year and month are used.
+  If specified, only return results for a single day. The value of `day` is an integer between `1` and `31`. If no `year` or `month` is specified, the default `year` and `month` are used.
 
 * **`repository`** (string)
   The repository name to query for usage in the format owner/repository.
@@ -389,13 +389,13 @@ Note: Only data from the past 24 months is accessible via this endpoint.
   The handle for the GitHub user account.
 
 * **`year`** (integer)
-  If specified, only return results for a single year. The value of year is an integer with four digits representing a year. For example, 2025. Default value is the current year.
+  If specified, only return results for a single year. The value of `year` is an integer with four digits representing a year. For example, `2025`. Default value is the current year.
 
 * **`month`** (integer)
-  If specified, only return results for a single month. The value of month is an integer between 1 and 12. Default value is the current month. If no year is specified the default year is used.
+  If specified, only return results for a single month. The value of `month` is an integer between `1` and `12`. Default value is the current month. If no year is specified the default `year` is used.
 
 * **`day`** (integer)
-  If specified, only return results for a single day. The value of day is an integer between 1 and 31. If no year or month is specified, the default year and month are used.
+  If specified, only return results for a single day. The value of `day` is an integer between `1` and `31`. If no `year` or `month` is specified, the default `year` and `month` are used.
 
 * **`model`** (string)
   The model name to query usage for. The name is not case sensitive.
@@ -479,13 +479,13 @@ Note: Only data from the past 24 months is accessible via this endpoint.
   The handle for the GitHub user account.
 
 * **`year`** (integer)
-  If specified, only return results for a single year. The value of year is an integer with four digits representing a year. For example, 2025. Default value is the current year.
+  If specified, only return results for a single year. The value of `year` is an integer with four digits representing a year. For example, `2025`. Default value is the current year.
 
 * **`month`** (integer)
-  If specified, only return results for a single month. The value of month is an integer between 1 and 12. Default value is the current month. If no year is specified the default year is used.
+  If specified, only return results for a single month. The value of `month` is an integer between `1` and `12`. Default value is the current month. If no year is specified the default `year` is used.
 
 * **`day`** (integer)
-  If specified, only return results for a single day. The value of day is an integer between 1 and 31. If no year or month is specified, the default year and month are used.
+  If specified, only return results for a single day. The value of `day` is an integer between `1` and `31`. If no `year` or `month` is specified, the default `year` and `month` are used.
 
 * **`model`** (string)
   The model name to query usage for. The name is not case sensitive.
@@ -563,13 +563,13 @@ Note: This endpoint is only available to users with access to the enhanced billi
   The handle for the GitHub user account.
 
 * **`year`** (integer)
-  If specified, only return results for a single year. The value of year is an integer with four digits representing a year. For example, 2025. Default value is the current year.
+  If specified, only return results for a single year. The value of `year` is an integer with four digits representing a year. For example, `2025`. Default value is the current year.
 
 * **`month`** (integer)
-  If specified, only return results for a single month. The value of month is an integer between 1 and 12. If no year is specified the default year is used.
+  If specified, only return results for a single month. The value of `month` is an integer between `1` and `12`. If no year is specified the default `year` is used.
 
 * **`day`** (integer)
-  If specified, only return results for a single day. The value of day is an integer between 1 and 31. If no year or month is specified, the default year and month are used.
+  If specified, only return results for a single day. The value of `day` is an integer between `1` and `31`. If no `year` or `month` is specified, the default `year` and `month` are used.
 
 ### HTTP response status codes
 
@@ -635,13 +635,13 @@ Note: Only data from the past 24 months is accessible via this endpoint.
   The handle for the GitHub user account.
 
 * **`year`** (integer)
-  If specified, only return results for a single year. The value of year is an integer with four digits representing a year. For example, 2025. Default value is the current year.
+  If specified, only return results for a single year. The value of `year` is an integer with four digits representing a year. For example, `2025`. Default value is the current year.
 
 * **`month`** (integer)
-  If specified, only return results for a single month. The value of month is an integer between 1 and 12. Default value is the current month. If no year is specified the default year is used.
+  If specified, only return results for a single month. The value of `month` is an integer between `1` and `12`. Default value is the current month. If no year is specified the default `year` is used.
 
 * **`day`** (integer)
-  If specified, only return results for a single day. The value of day is an integer between 1 and 31. If no year or month is specified, the default year and month are used.
+  If specified, only return results for a single day. The value of `day` is an integer between `1` and `31`. If no `year` or `month` is specified, the default `year` and `month` are used.
 
 * **`repository`** (string)
   The repository name to query for usage in the format owner/repository.

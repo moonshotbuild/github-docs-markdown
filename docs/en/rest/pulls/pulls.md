@@ -71,26 +71,26 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`state`** (string)
-  Either open, closed, or all to filter by state.
+  Either `open`, `closed`, or `all` to filter by state.
   Default: `open`
   Can be one of: `open`, `closed`, `all`
 
 * **`head`** (string)
-  Filter pulls by head user or head organization and branch name in the format of user:ref-name or organization:ref-name. For example: github:new-script-format or octocat:test-branch.
+  Filter pulls by head user or head organization and branch name in the format of `user:ref-name` or `organization:ref-name`. For example: `github:new-script-format` or `octocat:test-branch`.
 
 * **`base`** (string)
-  Filter pulls by base branch name. Example: gh-pages.
+  Filter pulls by base branch name. Example: `gh-pages`.
 
 * **`sort`** (string)
-  What to sort results by. popularity will sort by the number of comments. long-running will sort by date created and will limit the results to pull requests that have been open for more than a month and have had activity within the past month.
+  What to sort results by. `popularity` will sort by the number of comments. `long-running` will sort by date created and will limit the results to pull requests that have been open for more than a month and have had activity within the past month.
   Default: `created`
   Can be one of: `created`, `updated`, `popularity`, `long-running`
 
 * **`direction`** (string)
-  The direction of the sort. Default: desc when sort is created or sort is not specified, otherwise asc.
+  The direction of the sort. Default: `desc` when sort is `created` or sort is not specified, otherwise `asc`.
   Can be one of: `asc`, `desc`
 
 * **`per_page`** (integer)
@@ -428,15 +428,15 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 * **`title`** (string)
-  The title of the new pull request. Required unless issue is specified.
+  The title of the new pull request. Required unless `issue` is specified.
 
 * **`head`** (string) (required)
-  The name of the branch where your changes are implemented. For cross-repository pull requests in the same network, namespace head with a user like this: username:branch.
+  The name of the branch where your changes are implemented. For cross-repository pull requests in the same network, namespace `head` with a user like this: `username:branch`.
 
 * **`head_repo`** (string)
   The name of the repository where the changes in the pull request were made. This field is required for cross-repository pull requests if both repositories are owned by the same organization.
@@ -454,7 +454,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Indicates whether the pull request is a draft. See "Draft Pull Requests" in the GitHub Help documentation to learn more.
 
 * **`issue`** (integer)
-  An issue in the repository to convert to a pull request. The issue title, body, and comments will become the title, body, and comments on the new pull request. Required unless title is specified.
+  An issue in the repository to convert to a pull request. The issue title, body, and comments will become the title, body, and comments on the new pull request. Required unless `title` is specified.
 
 ### HTTP response status codes
 
@@ -779,7 +779,7 @@ application/vnd.github.diff: For more information, see "git-diff" in the Git doc
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -844,7 +844,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -858,7 +858,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The contents of the pull request.
 
 * **`state`** (string)
-  State of this Pull Request. Either open or closed.
+  State of this Pull Request. Either `open` or `closed`.
   Can be one of: `open`, `closed`
 
 * **`base`** (string)
@@ -920,7 +920,7 @@ endpoint.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -1053,7 +1053,7 @@ Responses include a maximum of 3000 files. The paginated response returns 30 fil
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -1125,7 +1125,7 @@ Checks if a pull request has been merged into the base branch. The HTTP status o
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -1178,7 +1178,7 @@ For more information, see "Rate limits for the API" and "Best practices for usin
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -1259,7 +1259,7 @@ If the pull request cannot be merged (e.g. because it is closed, or still a draf
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -1280,7 +1280,7 @@ If the pull request cannot be merged (e.g. because it is closed, or still a draf
   Can be one of: `merge`, `squash`, `rebase`
 
 * **`merge_action`** (string)
-  The action that will be taken to merge the pull request. direct\_merge merges the pull request directly without using a merge queue; merge\_queue adds the pull request to a merge queue; default uses a merge queue if one is configured for the target branch, or merges directly otherwise. If omitted, defaults to default.
+  The action that will be taken to merge the pull request. `direct_merge` merges the pull request directly without using a merge queue; `merge_queue` adds the pull request to a merge queue; `default` uses a merge queue if one is configured for the target branch, or merges directly otherwise. If omitted, defaults to `default`.
   Can be one of: `default`, `direct_merge`, `merge_queue`
 
 * **`bypass_rules`** (boolean)
@@ -1472,7 +1472,7 @@ The result of an asynchronous merge request is retained for 24 hours after its m
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -1568,7 +1568,7 @@ Note: If making a request on behalf of a GitHub App you must also have permissio
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -1576,7 +1576,7 @@ Note: If making a request on behalf of a GitHub App you must also have permissio
 #### Body parameters
 
 * **`expected_head_sha`** (string)
-  The expected SHA of the pull request's HEAD ref. This is the most recent commit on the pull request's branch. If the expected SHA does not match the pull request's HEAD, you will receive a 422 Unprocessable Entity status. You can use the "List commits" endpoint to find the most recent commit SHA. Default: SHA of the pull request's current HEAD ref.
+  The expected SHA of the pull request's HEAD ref. This is the most recent commit on the pull request's branch. If the expected SHA does not match the pull request's HEAD, you will receive a `422 Unprocessable Entity` status. You can use the "List commits" endpoint to find the most recent commit SHA. Default: SHA of the pull request's current HEAD ref.
 
 ### HTTP response status codes
 

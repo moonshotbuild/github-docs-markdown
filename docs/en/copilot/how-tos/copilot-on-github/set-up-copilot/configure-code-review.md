@@ -137,6 +137,14 @@ You can configure how Copilot code review completes code reviews in your reposit
    > [!NOTE]
    > Cross-repository context for Copilot code review is in public preview and subject to change.
 
+9. To choose which comments Copilot includes in reviews, next to "Filter comments by severity," select an option. Copilot always includes high-severity comments.
+
+   * **Show all comments**: Include comments of every severity. This is the default.
+   * **Show medium and high**: Filter out low-severity comments.
+   * **Show high only**: Filter out low- and medium-severity comments.
+
+   The filter applies to both manual and automatic reviews in the repository. Copilot doesn't post the comments it filters out.
+
 ## Configuring automatic code review for repositories in an organization
 
 You can enable automatic code reviews for repositories in your organization and customize how code reviews are performed.
@@ -223,7 +231,7 @@ You can configure how Copilot code review completes code reviews in repositories
 
    If your enterprise enforces a billing choice, you cannot override it at the organization level.
 
-   This choice applies to both manually requested and automatic code reviews, and changes billing only. It does not grant access to Copilot code review or enable reviews for members without a license. To use **Organization**, AI credits paid usage must be enabled for the organization. Setting a budget is optional. See [Usage-based billing for organizations and enterprises](/en/copilot/concepts/billing/organizations-and-enterprises/usage-based-billing#what-happens-if-i-exceed-my-included-ai-credits).
+   This choice applies to both manually requested and automatic code reviews, and changes billing only. It does not grant access to Copilot code review or enable reviews for members without a license. To use **Organization**, AI credits paid usage must be enabled for the organization. Setting a budget is optional. See [Usage-based billing for organizations and enterprises](/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing#what-happens-if-i-exceed-my-included-ai-credits).
 
 8. To choose whether Copilot can approve pull requests in your repositories, select an option under "Approvals," next to "Count Copilot approvals toward merge requirements."
    * **Enabled everywhere**: Copilot approvals can count toward merge requirements in every repository in the organization.
@@ -306,6 +314,6 @@ You can use the GitHub REST and GraphQL APIs to manage some Copilot code review 
 
 * **Enterprise**: Enable or disable Copilot code review for all organizations, or let organization owners decide.
 * **Organization**: Enable or disable Copilot code review when the enterprise lets organization owners decide, set the default review effort level, and configure the runner that Copilot code review uses.
-* **Repository**: Set the review effort level and choose whether reviews use custom instructions and MCP servers.
+* **Repository**: Set the review effort level, filter comments by severity, and choose whether reviews use custom instructions and MCP servers.
 
 Other settings on this page, such as maximum review effort, billing, and approvals, are not available through the API. For more information, see [REST API endpoints for Copilot code review](/en/rest/copilot/copilot-code-review) and [GraphQL API reference for Copilot](/en/graphql/reference/copilot).

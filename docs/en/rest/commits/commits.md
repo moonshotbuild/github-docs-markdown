@@ -47,10 +47,10 @@ ValueDescriptionexpired_keyThe key that made the signature is expired.not_signin
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`sha`** (string)
-  SHA or branch to start listing commits from. Default: the repository’s default branch (usually main).
+  SHA or branch to start listing commits from. Default: the repository’s default branch (usually `main`).
 
 - **`path`** (string)
   Only commits containing this file path will be returned.
@@ -62,10 +62,10 @@ ValueDescriptionexpired_keyThe key that made the signature is expired.not_signin
   GitHub username or email address to use to filter by commit committer.
 
 - **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ. Due to limitations of Git, timestamps must be between 1970-01-01 and 2099-12-31 (inclusive) or unexpected results may be returned.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`. Due to limitations of Git, timestamps must be between 1970-01-01 and 2099-12-31 (inclusive) or unexpected results may be returned.
 
 - **`until`** (string)
-  Only commits before this date will be returned. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ. Due to limitations of Git, timestamps must be between 1970-01-01 and 2099-12-31 (inclusive) or unexpected results may be returned.
+  Only commits before this date will be returned. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`. Due to limitations of Git, timestamps must be between 1970-01-01 and 2099-12-31 (inclusive) or unexpected results may be returned.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -204,7 +204,7 @@ Returns all branches where the given commit SHA is the HEAD, or latest commit fo
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`commit_sha`** (string) (required)
   The SHA of the commit.
@@ -260,7 +260,7 @@ To list the open or merged pull requests associated with a branch, you can set t
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`commit_sha`** (string) (required)
   The SHA of the commit.
@@ -606,7 +606,7 @@ ValueDescriptionexpired_keyThe key that made the signature is expired.not_signin
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`page`** (integer)
   The page number of the results to fetch. For more information, see "Using pagination in the REST API."
@@ -617,7 +617,7 @@ ValueDescriptionexpired_keyThe key that made the signature is expired.not_signin
   Default: `30`
 
 - **`ref`** (string) (required)
-  The commit reference. Can be a commit SHA, branch name (heads/BRANCH_NAME), or tag name (tags/TAG_NAME). For more information, see "Git References" in the Git documentation.
+  The commit reference. Can be a commit SHA, branch name (`heads/BRANCH_NAME`), or tag name (`tags/TAG_NAME`). For more information, see "Git References" in the Git documentation.
 
 ### HTTP response status codes
 
@@ -813,7 +813,7 @@ ValueDescriptionexpired_keyThe key that made the signature is expired.not_signin
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`page`** (integer)
   The page number of the results to fetch. For more information, see "Using pagination in the REST API."
@@ -824,7 +824,7 @@ ValueDescriptionexpired_keyThe key that made the signature is expired.not_signin
   Default: `30`
 
 - **`basehead`** (string) (required)
-  The base branch and head branch to compare. This parameter expects the format BASE...HEAD. Both must be branch names in repo. To compare with a branch that exists in a different repository in the same network as repo, the basehead parameter expects the format USERNAME:BASE...USERNAME:HEAD.
+  The base branch and head branch to compare. This parameter expects the format `BASE...HEAD`. Both must be branch names in `repo`. To compare with a branch that exists in a different repository in the same network as `repo`, the `basehead` parameter expects the format `USERNAME:BASE...USERNAME:HEAD`.
 
 ### HTTP response status codes
 

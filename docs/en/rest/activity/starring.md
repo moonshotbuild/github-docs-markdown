@@ -62,7 +62,7 @@ application/vnd.github.star+json: Includes a timestamp of when the star was crea
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -133,7 +133,7 @@ Gets the current number of users who have starred the repository. Users who prev
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -178,7 +178,7 @@ Returns repository stars grouped by calendar weeks, most recent first. Pages mov
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`per_page`** (integer)
   The number of results per page (max 30). For more information, see "Using pagination in the REST API."
@@ -235,7 +235,7 @@ application/vnd.github.star+json: Includes a timestamp of when the star was crea
 #### Path and query parameters
 
 * **`sort`** (string)
-  The property to sort the results by. created means when the repository was starred. updated means when the repository was last pushed to.
+  The property to sort the results by. `created` means when the repository was starred. `updated` means when the repository was last pushed to.
   Default: `created`
   Can be one of: `created`, `updated`
 
@@ -582,7 +582,7 @@ Whether the authenticated user has starred the repository.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -631,7 +631,7 @@ Note that you'll need to set Content-Length to zero when calling out to this end
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -680,7 +680,7 @@ Unstar a repository that the authenticated user has previously starred.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -733,7 +733,7 @@ application/vnd.github.star+json: Includes a timestamp of when the star was crea
   The handle for the GitHub user account.
 
 * **`sort`** (string)
-  The property to sort the results by. created means when the repository was starred. updated means when the repository was last pushed to.
+  The property to sort the results by. `created` means when the repository was starred. `updated` means when the repository was last pushed to.
   Default: `created`
   Can be one of: `created`, `updated`
 

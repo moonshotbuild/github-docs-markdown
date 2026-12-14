@@ -71,7 +71,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -82,7 +82,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   * **`id`** (string) (required)
     The external ID of the job.
   * **`correlator`** (string) (required)
-    Correlator provides a key that is used to group snapshots submitted over time. Only the "latest" submitted snapshot for a given combination of job.correlator and detector.name will be considered when calculating a repository's current dependencies. Correlator should be as unique as it takes to distinguish all detection runs for a given "wave" of CI workflow you run. If you're using GitHub Actions, a good default value for this could be the environment variables GITHUB\_WORKFLOW and GITHUB\_JOB concatenated together. If you're using a build matrix, then you'll also need to add additional key(s) to distinguish between each submission inside a matrix variation.
+    Correlator provides a key that is used to group snapshots submitted over time. Only the "latest" submitted snapshot for a given combination of `job.correlator` and `detector.name` will be considered when calculating a repository's current dependencies. Correlator should be as unique as it takes to distinguish all detection runs for a given "wave" of CI workflow you run. If you're using GitHub Actions, a good default value for this could be the environment variables GITHUB\_WORKFLOW and GITHUB\_JOB concatenated together. If you're using a build matrix, then you'll also need to add additional key(s) to distinguish between each submission inside a matrix variation.
   * **`html_url`** (string)
     The url for the job.
 
@@ -107,7 +107,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
 * **`manifests`** (object)
   A collection of package manifests, which are a collection of related dependencies declared in a file or representing a logical group of dependencies.
   * **`key`** (object)
-    A user-defined key to represent an item in manifests.
+    A user-defined key to represent an item in `manifests`.
     * **`name`** (string) (required)
       The name of the manifest.
     * **`file`** (object)
@@ -118,7 +118,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
     * **`resolved`** (object)
       A collection of resolved package dependencies.
       * **`key`** (object)
-        A user-defined key to represent an item in resolved.
+        A user-defined key to represent an item in `resolved`.
         * **`package_url`** (string)
           Package-url (PURL) of dependency. See <https://github.com/package-url/purl-spec> for more details.
         * **`metadata`** (object)

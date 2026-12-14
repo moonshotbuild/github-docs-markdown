@@ -393,7 +393,7 @@ OAuth app tokens and personal access tokens (classic) need the write:org scope t
   Array of unique strings. Each claim key can only contain alphanumeric characters and underscores.
 
 * **`use_immutable_subject`** (boolean)
-  Whether to opt in to the immutable OIDC subject claim format for the organization. When true, new OIDC tokens will use a stable, repository-ID-based sub claim instead of the name-based format.
+  Whether to opt in to the immutable OIDC subject claim format for the organization. When `true`, new OIDC tokens will use a stable, repository-ID-based `sub` claim instead of the name-based format.
 
 ### HTTP response status codes
 
@@ -445,7 +445,7 @@ OAuth tokens and personal access tokens (classic) need the repo scope to use thi
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -496,18 +496,18 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 * **`use_default`** (boolean) (required)
-  Whether to use the default template or not. If true, the include\_claim\_keys field is ignored.
+  Whether to use the default template or not. If `true`, the `include_claim_keys` field is ignored.
 
 * **`include_claim_keys`** (array of strings)
   Array of unique strings. Each claim key can only contain alphanumeric characters and underscores.
 
 * **`use_immutable_subject`** (boolean)
-  Whether to opt in to the immutable OIDC subject claim format for this repository. When true, OIDC tokens will use a stable, repository-ID-based sub claim.
+  Whether to opt in to the immutable OIDC subject claim format for this repository. When `true`, OIDC tokens will use a stable, repository-ID-based `sub` claim.
 
 ### HTTP response status codes
 

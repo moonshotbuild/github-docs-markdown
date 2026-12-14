@@ -28,7 +28,7 @@ GET /repos/{owner}/{repo}/planning-statuses
 
 Lists the selectable planning statuses available.
 Planning statuses are returned in deterministic display order:
-Backlog, Todo, In progress, In review, Done, Not planned, and Duplicate.
+Draft, Backlog, Todo, In progress, In review, Done, Not planned, and Duplicate.
 Clients should expect new keys to be added.
 Returns 404 Not Found when issue statuses aren't available in the repository.
 Note
@@ -53,7 +53,7 @@ Fine-grained access tokens require the "Issues" repository permission (read).
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 

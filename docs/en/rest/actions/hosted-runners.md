@@ -123,7 +123,7 @@ OAuth tokens and personal access tokens (classic) need the manage_runners:org sc
   Name of the runner. Must be between 1 and 64 characters and may only contain upper and lowercase letters a-z, numbers 0-9, '.', '-', and '_'.
 
 - **`image`** (object) (required)
-  The image of runner. To list all available images, use GET /actions/hosted-runners/images/github-owned or GET /actions/hosted-runners/images/partner.
+  The image of runner. To list all available images, use `GET /actions/hosted-runners/images/github-owned` or `GET /actions/hosted-runners/images/partner`.
   - **`id`** (string)
     The unique identifier of the runner image.
   - **`source`** (string)
@@ -133,7 +133,7 @@ OAuth tokens and personal access tokens (classic) need the manage_runners:org sc
     The version of the runner image to deploy. This is relevant only for runners using custom images.
 
 - **`size`** (string) (required)
-  The machine size of the runner. To list available sizes, use GET actions/hosted-runners/machine-sizes
+  The machine size of the runner. To list available sizes, use `GET actions/hosted-runners/machine-sizes`
 
 - **`runner_group_id`** (integer) (required)
   The existing runner group to add this runner to.
@@ -142,7 +142,7 @@ OAuth tokens and personal access tokens (classic) need the manage_runners:org sc
   The maximum amount of runners to scale up to. Runners will not auto-scale above this number. Use this setting to limit your cost.
 
 - **`enable_static_ip`** (boolean)
-  Whether this runner should be created with a static public IP. Note limit on account. To list limits on account, use GET actions/hosted-runners/limits
+  Whether this runner should be created with a static public IP. Note limit on account. To list limits on account, use `GET actions/hosted-runners/limits`
 
 - **`image_gen`** (boolean)
   Whether this runner should be used to generate custom images.
@@ -787,17 +787,17 @@ OAuth app tokens and personal access tokens (classic) need the manage_runners:or
   The maximum amount of runners to scale up to. Runners will not auto-scale above this number. Use this setting to limit your cost.
 
 - **`enable_static_ip`** (boolean)
-  Whether this runner should be updated with a static public IP. Note limit on account. To list limits on account, use GET actions/hosted-runners/limits
+  Whether this runner should be updated with a static public IP. Note limit on account. To list limits on account, use `GET actions/hosted-runners/limits`
 
 - **`size`** (string)
-  The machine size of the runner. To list available sizes, use GET actions/hosted-runners/machine-sizes
+  The machine size of the runner. To list available sizes, use `GET actions/hosted-runners/machine-sizes`
 
 - **`image_source`** (string)
-  The source type of the runner image to use. Must match the source of the image specified by image_id. Can be one of github, partner, or custom.
+  The source type of the runner image to use. Must match the source of the image specified by `image_id`. Can be one of `github`, `partner`, or `custom`.
   Can be one of: `github`, `partner`, `custom`
 
 - **`image_id`** (string)
-  The unique identifier of the runner image. To list available images, use GET /actions/hosted-runners/images/github-owned, GET /actions/hosted-runners/images/partner, or GET /actions/hosted-runners/images/custom.
+  The unique identifier of the runner image. To list available images, use `GET /actions/hosted-runners/images/github-owned`, `GET /actions/hosted-runners/images/partner`, or `GET /actions/hosted-runners/images/custom`.
 
 - **`image_version`** (string or null)
   The version of the runner image to deploy. This is relevant only for runners using custom images.

@@ -41,7 +41,7 @@ Lists pull request stacks in a repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_request`** (integer)
   Filter to the stack containing this repository pull request number.
@@ -117,7 +117,7 @@ base ref must match the previous pull request's head ref.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -237,7 +237,7 @@ Gets a pull request stack by providing its stack number.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`stack_number`** (integer) (required)
   The number that identifies the pull request stack.
@@ -288,7 +288,7 @@ top pull request's head ref.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`stack_number`** (integer) (required)
   The number that identifies the pull request stack.
@@ -356,7 +356,7 @@ dissolved and a 204 is returned.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`stack_number`** (integer) (required)
   The number that identifies the pull request stack.

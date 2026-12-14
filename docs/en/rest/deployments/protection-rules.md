@@ -40,10 +40,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
 #### Path and query parameters
 
 - **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`owner`** (string) (required)
   The account owner of the repository. The name is not case sensitive.
@@ -98,10 +98,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
 #### Path and query parameters
 
 - **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`owner`** (string) (required)
   The account owner of the repository. The name is not case sensitive.
@@ -163,10 +163,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
 #### Path and query parameters
 
 - **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`owner`** (string) (required)
   The account owner of the repository. The name is not case sensitive.
@@ -227,10 +227,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 - **`protection_rule_id`** (integer) (required)
   The unique identifier of the protection rule.
@@ -275,10 +275,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
 #### Path and query parameters
 
 - **`environment_name`** (string) (required)
-  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with %2F.
+  The name of the environment. The name must be URL encoded. For example, any slashes in the name must be replaced with `%2F`.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`owner`** (string) (required)
   The account owner of the repository. The name is not case sensitive.

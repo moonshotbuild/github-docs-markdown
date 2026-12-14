@@ -26,3 +26,7 @@ Build skills and knowledge about GitHub's security and code quality features thr
 * [Participating in a code security campaign](/en/code-security/tutorials/manage-security-alerts/best-practices-for-participating-in-a-security-campaign)
 
   If you've been assigned alerts as part of a security campaign, this guide explains what campaigns are, what to expect, and how to resolve alerts effectively.
+
+* [Reviewing agentic autofix pull requests](/en/code-security/tutorials/manage-security-alerts/reviewing-agentic-autofix-pull-requests)
+
+  Review proposed fixes from agentic autofix and decide whether they resolve vulnerabilities before merging.

@@ -224,7 +224,7 @@ GitHub App tokens and fine-grained personal access tokens are not supported.
 #### Body parameters
 
 - **`runner_type`** (string) (required)
-  The type of runner. standard uses GitHub-hosted runners. labeled uses runners that match the labels or runner group.
+  The type of runner. `standard` uses GitHub-hosted runners. `labeled` uses runners that match the labels or runner group.
   Can be one of: `standard`, `labeled`
 
 - **`runner_labels`** (array of strings or null)
@@ -370,7 +370,7 @@ and conflicts do not change any setting.
 #### Body parameters
 
 - **`default_review_effort`** (string)
-  The default review effort for repositories that do not choose their own. Use inherit to clear the organization's value. Only efforts listed in the settings' available_review_efforts are accepted, and a rejected effort's error message lists them. For more information, see Review effort level.
+  The default review effort for repositories that do not choose their own. Use `inherit` to clear the organization's value. Only efforts listed in the settings' `available_review_efforts` are accepted, and a rejected effort's error message lists them. For more information, see Review effort level.
 
 ### HTTP response status codes
 
@@ -560,7 +560,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -624,12 +624,12 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 - **`review_effort`** (string)
-  The review effort for the repository. Use inherit to clear the repository's value. Only efforts listed in the settings' available_review_efforts are accepted, and a rejected effort's error message lists them. For more information, see Review effort level.
+  The review effort for the repository. Use `inherit` to clear the repository's value. Only efforts listed in the settings' `available_review_efforts` are accepted, and a rejected effort's error message lists them. For more information, see Review effort level.
 
 - **`severity_filter`** (string)
   Which review comment severities Copilot code review leaves out. Can only be set when the severity filter is available for the repository.

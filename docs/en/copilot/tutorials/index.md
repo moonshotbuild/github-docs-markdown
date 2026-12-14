@@ -219,6 +219,18 @@ Build skills and knowledge about GitHub Copilot through examples and hands-on ac
 
   Get more out of Copilot by giving it access to approved MCP servers and internal packages in cloud sessions.
 
+* [Keep CI fast with a continuous agent loop](/en/copilot/tutorials/automate-workflows/speed-up-ci)
+
+  Set up three Copilot automations that find delays in your CI, propose small fixes, and measure each fix on your real CI.
+
+* [Let AI test your web app and fix what it finds](/en/copilot/tutorials/automate-workflows/test-and-fix-your-app)
+
+  Use Copilot automations to continuously test your web app, reproduce problems, and merge verified fixes.
+
+* [Rewrite a large app in a new language with AI](/en/copilot/tutorials/automate-workflows/modernize-legacy-code)
+
+  Set up two Copilot automations that rewrite your app in a new language one small, tested piece at a time.
+
 * [Getting started with budget controls](/en/copilot/tutorials/budgets/getting-started-with-budget-controls)
 
   Set up budget guardrails for your enterprise before your team starts consuming AI credits.

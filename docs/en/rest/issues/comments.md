@@ -52,7 +52,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`sort`** (string)
   The property to sort the results by.
@@ -60,11 +60,11 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   Can be one of: `created`, `updated`
 
 * **`direction`** (string)
-  Either asc or desc. Ignored without the sort parameter.
+  Either `asc` or `desc`. Ignored without the `sort` parameter.
   Can be one of: `asc`, `desc`
 
 * **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -218,7 +218,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -363,7 +363,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -419,7 +419,7 @@ You can use the REST API to delete comments on issues and pull requests. Every p
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -469,7 +469,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -525,7 +525,7 @@ You can use the REST API to unpin comments on issues.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -586,13 +586,13 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`issue_number`** (integer) (required)
   The number that identifies the issue.
 
 * **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -657,7 +657,7 @@ application/vnd.github.full+json: Returns raw, text, and HTML representations. R
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`issue_number`** (integer) (required)
   The number that identifies the issue.

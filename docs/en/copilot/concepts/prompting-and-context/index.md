@@ -43,6 +43,10 @@ Get more relevant responses from GitHub Copilot by writing effective prompts and
 
   Save task-specific instructions and context in reusable Markdown prompt files for individual Copilot interactions.
 
+* [Programmatic tool calling for GitHub Copilot](/en/copilot/concepts/prompting-and-context/programmatic-tool-calling)
+
+  Copilot can run a one-off program that makes a series of tool calls, so multi-step tasks need fewer trips to the AI model.
+
 * [Indexing repositories for GitHub Copilot](/en/copilot/concepts/prompting-and-context/repository-indexing)
 
   Copilot improves responses by indexing your repositories.

@@ -52,35 +52,35 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
   The organization name. The name is not case sensitive.
 
 * **`state`** (string)
-  Set to open or resolved to only list secret scanning alerts in a specific state.
+  Set to `open` or `resolved` to only list secret scanning alerts in a specific state.
   Can be one of: `open`, `resolved`
 
 * **`secret_type`** (string)
   A comma-separated list of secret types to return. All default secret patterns are returned. To return generic patterns, pass the token name(s) in the parameter. See "Supported secret scanning patterns" for a complete list of secret types.
 
 * **`exclude_secret_types`** (string)
-  A comma-separated list of secret types to exclude from the results. All default secret patterns are returned except those matching the specified types. Cannot be combined with the secret\_type parameter. See "Supported secret scanning patterns" for a complete list of secret types.
+  A comma-separated list of secret types to exclude from the results. All default secret patterns are returned except those matching the specified types. Cannot be combined with the `secret_type` parameter. See "Supported secret scanning patterns" for a complete list of secret types.
 
 * **`exclude_providers`** (string)
   A comma-separated list of provider slugs to exclude from the results.
-  Provider slugs use lowercase with underscores (e.g., github\_secret\_scanning, clojars).
-  You can find the provider slug in the provider\_slug field of each alert.
-  Cannot be combined with the providers parameter.
+  Provider slugs use lowercase with underscores (e.g., `github_secret_scanning`, `clojars`).
+  You can find the provider slug in the `provider_slug` field of each alert.
+  Cannot be combined with the `providers` parameter.
 
 * **`providers`** (string)
   A comma-separated list of provider slugs to filter by.
-  Provider slugs use lowercase with underscores (e.g., github\_secret\_scanning, clojars).
-  You can find the provider slug in the provider\_slug field of each alert.
-  Cannot be combined with the exclude\_providers parameter.
+  Provider slugs use lowercase with underscores (e.g., `github_secret_scanning`, `clojars`).
+  You can find the provider slug in the `provider_slug` field of each alert.
+  Cannot be combined with the `exclude_providers` parameter.
 
 * **`resolution`** (string)
-  A comma-separated list of resolutions. Only secret scanning alerts with one of these resolutions are listed. Valid resolutions are false\_positive, wont\_fix, revoked, pattern\_edited, pattern\_deleted or used\_in\_tests.
+  A comma-separated list of resolutions. Only secret scanning alerts with one of these resolutions are listed. Valid resolutions are `false_positive`, `wont_fix`, `revoked`, `pattern_edited`, `pattern_deleted` or `used_in_tests`.
 
 * **`assignee`** (string)
-  Filters alerts by assignee. Use \* to get all assigned alerts, none to get all unassigned alerts, or a GitHub username to get alerts assigned to a specific user.
+  Filters alerts by assignee. Use `*` to get all assigned alerts, `none` to get all unassigned alerts, or a GitHub username to get alerts assigned to a specific user.
 
 * **`sort`** (string)
-  The property to sort the results by. created means when the alert was created. updated means when the alert was updated or resolved.
+  The property to sort the results by. `created` means when the alert was created. `updated` means when the alert was updated or resolved.
   Default: `created`
   Can be one of: `created`, `updated`
 
@@ -104,7 +104,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
   A cursor, as given in the Link header. If specified, the query only searches for events after this cursor.  To receive an initial cursor on your first request, include an empty "after" query string.
 
 * **`validity`** (string)
-  A comma-separated list of validities that, when present, will return alerts that match the validities in this list. Valid options are active, inactive, and unknown.
+  A comma-separated list of validities that, when present, will return alerts that match the validities in this list. Valid options are `active`, `inactive`, and `unknown`.
 
 * **`is_publicly_leaked`** (boolean)
   A boolean value representing whether or not to filter alerts by the publicly-leaked tag being present.
@@ -119,19 +119,19 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
   Default: `false`
 
 * **`is_bypassed`** (boolean)
-  A boolean value (true or false) indicating whether to filter alerts by their push protection bypass status. When set to true, only alerts that were created because a push protection rule was bypassed will be returned. When set to false, only alerts that were not caused by a push protection bypass will be returned.
+  A boolean value (`true` or `false`) indicating whether to filter alerts by their push protection bypass status. When set to `true`, only alerts that were created because a push protection rule was bypassed will be returned. When set to `false`, only alerts that were not caused by a push protection bypass will be returned.
 
 * **`included_metadata`** (string)
   A comma-separated list of metadata fields to filter alerts by. Only alerts that have all of the
-  specified metadata fields attached will be returned. Possible values are: owner-email, owner-id,
-  owner-name, secret-id, secret-name, secret-issued-date, secret-expiration-date, organization-name,
-  organization-id, last-used-date, and has-organization-access.
+  specified metadata fields attached will be returned. Possible values are: `owner-email`, `owner-id`,
+  `owner-name`, `secret-id`, `secret-name`, `secret-issued-date`, `secret-expiration-date`, `organization-name`,
+  `organization-id`, `last-used-date`, and `has-organization-access`.
 
 * **`owner_email_hash`** (string)
-  Filters alerts to only those whose attached owner\_email metadata field matches the
+  Filters alerts to only those whose attached `owner_email` metadata field matches the
   provided value. The value must be the lowercase hex-encoded SHA-256 hash of the email
-  address to match (for example, the SHA-256 of <user@example.com>). Only alerts that
-  have an owner\_email metadata value whose SHA-256 hash equals this parameter are
+  address to match (for example, the SHA-256 of `user@example.com`). Only alerts that
+  have an `owner_email` metadata value whose SHA-256 hash equals this parameter are
   returned.
 
 ### HTTP response status codes
@@ -298,38 +298,38 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`state`** (string)
-  Set to open or resolved to only list secret scanning alerts in a specific state.
+  Set to `open` or `resolved` to only list secret scanning alerts in a specific state.
   Can be one of: `open`, `resolved`
 
 * **`secret_type`** (string)
   A comma-separated list of secret types to return. All default secret patterns are returned. To return generic patterns, pass the token name(s) in the parameter. See "Supported secret scanning patterns" for a complete list of secret types.
 
 * **`exclude_secret_types`** (string)
-  A comma-separated list of secret types to exclude from the results. All default secret patterns are returned except those matching the specified types. Cannot be combined with the secret\_type parameter. See "Supported secret scanning patterns" for a complete list of secret types.
+  A comma-separated list of secret types to exclude from the results. All default secret patterns are returned except those matching the specified types. Cannot be combined with the `secret_type` parameter. See "Supported secret scanning patterns" for a complete list of secret types.
 
 * **`exclude_providers`** (string)
   A comma-separated list of provider slugs to exclude from the results.
-  Provider slugs use lowercase with underscores (e.g., github\_secret\_scanning, clojars).
-  You can find the provider slug in the provider\_slug field of each alert.
-  Cannot be combined with the providers parameter.
+  Provider slugs use lowercase with underscores (e.g., `github_secret_scanning`, `clojars`).
+  You can find the provider slug in the `provider_slug` field of each alert.
+  Cannot be combined with the `providers` parameter.
 
 * **`providers`** (string)
   A comma-separated list of provider slugs to filter by.
-  Provider slugs use lowercase with underscores (e.g., github\_secret\_scanning, clojars).
-  You can find the provider slug in the provider\_slug field of each alert.
-  Cannot be combined with the exclude\_providers parameter.
+  Provider slugs use lowercase with underscores (e.g., `github_secret_scanning`, `clojars`).
+  You can find the provider slug in the `provider_slug` field of each alert.
+  Cannot be combined with the `exclude_providers` parameter.
 
 * **`resolution`** (string)
-  A comma-separated list of resolutions. Only secret scanning alerts with one of these resolutions are listed. Valid resolutions are false\_positive, wont\_fix, revoked, pattern\_edited, pattern\_deleted or used\_in\_tests.
+  A comma-separated list of resolutions. Only secret scanning alerts with one of these resolutions are listed. Valid resolutions are `false_positive`, `wont_fix`, `revoked`, `pattern_edited`, `pattern_deleted` or `used_in_tests`.
 
 * **`assignee`** (string)
-  Filters alerts by assignee. Use \* to get all assigned alerts, none to get all unassigned alerts, or a GitHub username to get alerts assigned to a specific user.
+  Filters alerts by assignee. Use `*` to get all assigned alerts, `none` to get all unassigned alerts, or a GitHub username to get alerts assigned to a specific user.
 
 * **`sort`** (string)
-  The property to sort the results by. created means when the alert was created. updated means when the alert was updated or resolved.
+  The property to sort the results by. `created` means when the alert was created. `updated` means when the alert was updated or resolved.
   Default: `created`
   Can be one of: `created`, `updated`
 
@@ -353,7 +353,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
   A cursor, as given in the Link header. If specified, the query only searches for events after this cursor.  To receive an initial cursor on your first request, include an empty "after" query string.
 
 * **`validity`** (string)
-  A comma-separated list of validities that, when present, will return alerts that match the validities in this list. Valid options are active, inactive, and unknown.
+  A comma-separated list of validities that, when present, will return alerts that match the validities in this list. Valid options are `active`, `inactive`, and `unknown`.
 
 * **`is_publicly_leaked`** (boolean)
   A boolean value representing whether or not to filter alerts by the publicly-leaked tag being present.
@@ -368,19 +368,19 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
   Default: `false`
 
 * **`is_bypassed`** (boolean)
-  A boolean value (true or false) indicating whether to filter alerts by their push protection bypass status. When set to true, only alerts that were created because a push protection rule was bypassed will be returned. When set to false, only alerts that were not caused by a push protection bypass will be returned.
+  A boolean value (`true` or `false`) indicating whether to filter alerts by their push protection bypass status. When set to `true`, only alerts that were created because a push protection rule was bypassed will be returned. When set to `false`, only alerts that were not caused by a push protection bypass will be returned.
 
 * **`included_metadata`** (string)
   A comma-separated list of metadata fields to filter alerts by. Only alerts that have all of the
-  specified metadata fields attached will be returned. Possible values are: owner-email, owner-id,
-  owner-name, secret-id, secret-name, secret-issued-date, secret-expiration-date, organization-name,
-  organization-id, last-used-date, and has-organization-access.
+  specified metadata fields attached will be returned. Possible values are: `owner-email`, `owner-id`,
+  `owner-name`, `secret-id`, `secret-name`, `secret-issued-date`, `secret-expiration-date`, `organization-name`,
+  `organization-id`, `last-used-date`, and `has-organization-access`.
 
 * **`owner_email_hash`** (string)
-  Filters alerts to only those whose attached owner\_email metadata field matches the
+  Filters alerts to only those whose attached `owner_email` metadata field matches the
   provided value. The value must be the lowercase hex-encoded SHA-256 hash of the email
-  address to match (for example, the SHA-256 of <user@example.com>). Only alerts that
-  have an owner\_email metadata value whose SHA-256 hash equals this parameter are
+  address to match (for example, the SHA-256 of `user@example.com`). Only alerts that
+  have an `owner_email` metadata value whose SHA-256 hash equals this parameter are
   returned.
 
 ### HTTP response status codes
@@ -500,10 +500,10 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`alert_number`** (integer) (required)
-  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the number field in the response from the GET /repos/{owner}/{repo}/code-scanning/alerts operation.
+  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the `number` field in the response from the `GET /repos/{owner}/{repo}/code-scanning/alerts` operation.
 
 * **`hide_secret`** (boolean)
   A boolean value representing whether or not to hide literal secrets in the results.
@@ -633,29 +633,29 @@ If delegated alert dismissal is enabled, resolving or reopening an alert also re
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`alert_number`** (integer) (required)
-  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the number field in the response from the GET /repos/{owner}/{repo}/code-scanning/alerts operation.
+  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the `number` field in the response from the `GET /repos/{owner}/{repo}/code-scanning/alerts` operation.
 
 #### Body parameters
 
 * **`state`** (string)
-  Sets the state of the secret scanning alert. You must provide resolution when you set the state to resolved.
+  Sets the state of the secret scanning alert. You must provide `resolution` when you set the state to `resolved`.
   Can be one of: `open`, `resolved`
 
 * **`resolution`** (string or null)
-  Required when the state is resolved. The reason for resolving the alert.
+  Required when the `state` is `resolved`. The reason for resolving the alert.
   Can be one of: `false_positive`, `wont_fix`, `revoked`, `used_in_tests`, `null`
 
 * **`resolution_comment`** (string or null)
   An optional comment when closing or reopening an alert. Cannot be updated or deleted.
 
 * **`assignee`** (string or null)
-  The username of the user to assign to the alert. Set to null to unassign the alert.
+  The username of the user to assign to the alert. Set to `null` to unassign the alert.
 
 * **`validity`** (string or null)
-  Sets the validity of the secret scanning alert. Can be active, inactive, or null to clear the override.
+  Sets the validity of the secret scanning alert. Can be `active`, `inactive`, or `null` to clear the override.
   Can be one of: `active`, `inactive`, `null`
 
 ### HTTP response status codes
@@ -715,10 +715,10 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`alert_number`** (integer) (required)
-  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the number field in the response from the GET /repos/{owner}/{repo}/code-scanning/alerts operation.
+  The number that identifies an alert. You can find this at the end of the URL for a code scanning alert within GitHub, and in the `number` field in the response from the `GET /repos/{owner}/{repo}/code-scanning/alerts` operation.
 
 * **`page`** (integer)
   The page number of the results to fetch. For more information, see "Using pagination in the REST API."
@@ -839,7 +839,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -910,7 +910,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 

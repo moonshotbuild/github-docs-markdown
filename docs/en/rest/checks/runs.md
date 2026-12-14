@@ -49,7 +49,7 @@ The Checks API only looks for pushes in the repository where the check suite or 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -66,23 +66,23 @@ The Checks API only looks for pushes in the repository where the check suite or 
   A reference for the run on the integrator's system.
 
 * **`status`** (string)
-  The current status of the check run. Only GitHub Actions can set a status of waiting, pending, or requested.
+  The current status of the check run. Only GitHub Actions can set a status of `waiting`, `pending`, or `requested`.
   Default: `queued`
   Can be one of: `queued`, `in_progress`, `completed`, `waiting`, `requested`, `pending`
 
 * **`started_at`** (string)
-  The time that the check run began. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The time that the check run began. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`conclusion`** (string)
-  Required if you provide completed\_at or a status of completed. The final conclusion of the check.
-  Note: Providing conclusion will automatically set the status parameter to completed. You cannot change a check run conclusion to stale, only GitHub can set this.
+  Required if you provide `completed_at` or a `status` of `completed`. The final conclusion of the check.
+  Note: Providing `conclusion` will automatically set the `status` parameter to `completed`. You cannot change a check run conclusion to `stale`, only GitHub can set this.
   Can be one of: `action_required`, `cancelled`, `failure`, `neutral`, `success`, `skipped`, `stale`, `timed_out`
 
 * **`completed_at`** (string)
-  The time the check completed. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The time the check completed. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`output`** (object)
-  Check runs can accept a variety of data in the output object, including a title and summary and can optionally provide descriptive details about the run.
+  Check runs can accept a variety of data in the `output` object, including a `title` and `summary` and can optionally provide descriptive details about the run.
   * **`title`** (string) (required)
     The title of the check run.
   * **`summary`** (string) (required)
@@ -92,15 +92,15 @@ The Checks API only looks for pushes in the repository where the check suite or 
   * **`annotations`** (array of objects)
     Adds information from your analysis to specific lines of code. Annotations are visible on GitHub in the Checks and Files changed tab of the pull request. The Checks API limits the number of annotations to a maximum of 50 per API request. To create more than 50 annotations, you have to make multiple requests to the Update a check run endpoint. Each time you update the check run, annotations are appended to the list of annotations that already exist for the check run. GitHub Actions are limited to 10 warning annotations and 10 error annotations per step. For details about how you can view annotations on GitHub, see "About status checks".
     * **`path`** (string) (required)
-      The path of the file to add an annotation to. For example, assets/css/main.css.
+      The path of the file to add an annotation to. For example, `assets/css/main.css`.
     * **`start_line`** (integer) (required)
       The start line of the annotation. Line numbers start at 1.
     * **`end_line`** (integer) (required)
       The end line of the annotation.
     * **`start_column`** (integer)
-      The start column of the annotation. Annotations only support start\_column and end\_column on the same line. Omit this parameter if start\_line and end\_line have different values. Column numbers start at 1.
+      The start column of the annotation. Annotations only support `start_column` and `end_column` on the same line. Omit this parameter if `start_line` and `end_line` have different values. Column numbers start at 1.
     * **`end_column`** (integer)
-      The end column of the annotation. Annotations only support start\_column and end\_column on the same line. Omit this parameter if start\_line and end\_line have different values.
+      The end column of the annotation. Annotations only support `start_column` and `end_column` on the same line. Omit this parameter if `start_line` and `end_line` have different values.
     * **`annotation_level`** (string) (required)
       The level of the annotation.
       Can be one of: `notice`, `warning`, `failure`
@@ -120,7 +120,7 @@ The Checks API only looks for pushes in the repository where the check suite or 
       A short image description.
 
 * **`actions`** (array of objects)
-  Displays a button on GitHub that can be clicked to alert your app to do additional tasks. For example, a code linting app can display a button that automatically fixes detected errors. The button created in this object is displayed after the check run completes. When a user clicks the button, GitHub sends the check\_run.requested\_action webhook to your app. Each action includes a label, identifier and description. A maximum of three actions are accepted. To learn more about check runs and requested actions, see "Check runs and requested actions."
+  Displays a button on GitHub that can be clicked to alert your app to do additional tasks. For example, a code linting app can display a button that automatically fixes detected errors. The button created in this object is displayed after the check run completes. When a user clicks the button, GitHub sends the `check_run.requested_action` webhook to your app. Each action includes a `label`, `identifier` and `description`. A maximum of three actions are accepted. To learn more about check runs and requested actions, see "Check runs and requested actions."
   * **`label`** (string) (required)
     The text to be displayed on a button in the web UI. The maximum size is 20 characters.
   * **`description`** (string) (required)
@@ -466,7 +466,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`check_run_id`** (integer) (required)
   The unique identifier of the check run.
@@ -517,7 +517,7 @@ OAuth apps and personal access tokens (classic) cannot use this endpoint.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`check_run_id`** (integer) (required)
   The unique identifier of the check run.
@@ -534,22 +534,22 @@ OAuth apps and personal access tokens (classic) cannot use this endpoint.
   A reference for the run on the integrator's system.
 
 * **`started_at`** (string)
-  This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`status`** (string)
-  The current status of the check run. Only GitHub Actions can set a status of waiting, pending, or requested.
+  The current status of the check run. Only GitHub Actions can set a status of `waiting`, `pending`, or `requested`.
   Can be one of: `queued`, `in_progress`, `completed`, `waiting`, `requested`, `pending`
 
 * **`conclusion`** (string)
-  Required if you provide completed\_at or a status of completed. The final conclusion of the check.
-  Note: Providing conclusion will automatically set the status parameter to completed. You cannot change a check run conclusion to stale, only GitHub can set this.
+  Required if you provide `completed_at` or a `status` of `completed`. The final conclusion of the check.
+  Note: Providing `conclusion` will automatically set the `status` parameter to `completed`. You cannot change a check run conclusion to `stale`, only GitHub can set this.
   Can be one of: `action_required`, `cancelled`, `failure`, `neutral`, `success`, `skipped`, `stale`, `timed_out`
 
 * **`completed_at`** (string)
-  The time the check completed. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The time the check completed. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`output`** (object)
-  Check runs can accept a variety of data in the output object, including a title and summary and can optionally provide descriptive details about the run.
+  Check runs can accept a variety of data in the `output` object, including a `title` and `summary` and can optionally provide descriptive details about the run.
   * **`title`** (string)
     Required.
   * **`summary`** (string) (required)
@@ -559,15 +559,15 @@ OAuth apps and personal access tokens (classic) cannot use this endpoint.
   * **`annotations`** (array of objects)
     Adds information from your analysis to specific lines of code. Annotations are visible in GitHub's pull request UI. Annotations are visible in GitHub's pull request UI. The Checks API limits the number of annotations to a maximum of 50 per API request. To create more than 50 annotations, you have to make multiple requests to the Update a check run endpoint. Each time you update the check run, annotations are appended to the list of annotations that already exist for the check run. GitHub Actions are limited to 10 warning annotations and 10 error annotations per step. For details about annotations in the UI, see "About status checks".
     * **`path`** (string) (required)
-      The path of the file to add an annotation to. For example, assets/css/main.css.
+      The path of the file to add an annotation to. For example, `assets/css/main.css`.
     * **`start_line`** (integer) (required)
       The start line of the annotation. Line numbers start at 1.
     * **`end_line`** (integer) (required)
       The end line of the annotation.
     * **`start_column`** (integer)
-      The start column of the annotation. Annotations only support start\_column and end\_column on the same line. Omit this parameter if start\_line and end\_line have different values. Column numbers start at 1.
+      The start column of the annotation. Annotations only support `start_column` and `end_column` on the same line. Omit this parameter if `start_line` and `end_line` have different values. Column numbers start at 1.
     * **`end_column`** (integer)
-      The end column of the annotation. Annotations only support start\_column and end\_column on the same line. Omit this parameter if start\_line and end\_line have different values.
+      The end column of the annotation. Annotations only support `start_column` and `end_column` on the same line. Omit this parameter if `start_line` and `end_line` have different values.
     * **`annotation_level`** (string) (required)
       The level of the annotation.
       Can be one of: `notice`, `warning`, `failure`
@@ -587,7 +587,7 @@ OAuth apps and personal access tokens (classic) cannot use this endpoint.
       A short image description.
 
 * **`actions`** (array of objects)
-  Possible further actions the integrator can perform, which a user may trigger. Each action includes a label, identifier and description. A maximum of three actions are accepted. To learn more about check runs and requested actions, see "Check runs and requested actions."
+  Possible further actions the integrator can perform, which a user may trigger. Each action includes a `label`, `identifier` and `description`. A maximum of three actions are accepted. To learn more about check runs and requested actions, see "Check runs and requested actions."
   * **`label`** (string) (required)
     The text to be displayed on a button in the web UI. The maximum size is 20 characters.
   * **`description`** (string) (required)
@@ -675,7 +675,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`check_run_id`** (integer) (required)
   The unique identifier of the check run.
@@ -741,7 +741,7 @@ For more information about how to re-run GitHub Actions jobs, see "Re-run a job 
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`check_run_id`** (integer) (required)
   The unique identifier of the check run.
@@ -796,20 +796,20 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`check_suite_id`** (integer) (required)
   The unique identifier of the check suite.
 
 * **`check_name`** (string)
-  Returns check runs with the specified name.
+  Returns check runs with the specified `name`.
 
 * **`status`** (string)
-  Returns check runs with the specified status.
+  Returns check runs with the specified `status`.
   Can be one of: `queued`, `in_progress`, `completed`
 
 * **`filter`** (string)
-  Filters check runs by their completed\_at timestamp. latest returns the most recent check runs.
+  Filters check runs by their `completed_at` timestamp. `latest` returns the most recent check runs.
   Default: `latest`
   Can be one of: `latest`, `all`
 
@@ -980,20 +980,20 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`ref`** (string) (required)
-  The commit reference. Can be a commit SHA, branch name (heads/BRANCH\_NAME), or tag name (tags/TAG\_NAME). For more information, see "Git References" in the Git documentation.
+  The commit reference. Can be a commit SHA, branch name (`heads/BRANCH_NAME`), or tag name (`tags/TAG_NAME`). For more information, see "Git References" in the Git documentation.
 
 * **`check_name`** (string)
-  Returns check runs with the specified name.
+  Returns check runs with the specified `name`.
 
 * **`status`** (string)
-  Returns check runs with the specified status.
+  Returns check runs with the specified `status`.
   Can be one of: `queued`, `in_progress`, `completed`
 
 * **`filter`** (string)
-  Filters check runs by their completed\_at timestamp. latest returns the most recent check runs.
+  Filters check runs by their `completed_at` timestamp. `latest` returns the most recent check runs.
   Default: `latest`
   Can be one of: `latest`, `all`
 

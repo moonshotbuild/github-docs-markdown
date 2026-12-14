@@ -124,8 +124,8 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `PATCH /orgs/{org}/interaction-limits/pulls/creation-cap` | write | UAT, IAT | ✗ |
 | `GET /orgs/{org}/rulesets` | write | UAT, IAT | ✗ |
 | `POST /orgs/{org}/rulesets` | write | UAT, IAT | ✗ |
-| `GET /orgs/{org}/rulesets/rule-suites` | write | UAT, IAT | ✗ |
-| `GET /orgs/{org}/rulesets/rule-suites/{rule_suite_id}` | write | UAT, IAT | ✗ |
+| `GET /orgs/{org}/rulesets/rule-suites` | write | UAT, IAT | ✓ |
+| `GET /orgs/{org}/rulesets/rule-suites/{rule_suite_id}` | write | UAT, IAT | ✓ |
 | `GET /orgs/{org}/rulesets/{ruleset_id}` | write | UAT, IAT | ✗ |
 | `PUT /orgs/{org}/rulesets/{ruleset_id}` | write | UAT, IAT | ✗ |
 | `DELETE /orgs/{org}/rulesets/{ruleset_id}` | write | UAT, IAT | ✗ |
@@ -531,6 +531,13 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /orgs/{org}/projectsV2/{project_number}/items` | read | UAT, IAT | ✗ |
 | `GET /orgs/{org}/projectsV2/{project_number}/items/{item_id}` | read | UAT, IAT | ✗ |
 | `GET /orgs/{org}/projectsV2/{project_number}/views/{view_number}/items` | read | UAT, IAT | ✗ |
+
+## Organization permissions for "Rulesets"
+
+| Endpoint | Access | Tokens | Additional Permissions |
+|----------|--------|--------|------------------------|
+| `GET /orgs/{org}/rulesets/rule-suites` | read | UAT, IAT | ✓ |
+| `GET /orgs/{org}/rulesets/rule-suites/{rule_suite_id}` | read | UAT, IAT | ✓ |
 
 ## Organization permissions for "Secrets"
 
@@ -1227,8 +1234,6 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /repos/{owner}/{repo}/private-vulnerability-reporting` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/properties/values` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/rules/branches/{branch}` | read | UAT, IAT | ✗ |
-| `GET /repos/{owner}/{repo}/rulesets` | read | UAT, IAT | ✗ |
-| `GET /repos/{owner}/{repo}/rulesets/{ruleset_id}` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/stargazers/count` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/stargazers/history` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/stats/code_frequency` | read | UAT, IAT | ✗ |
@@ -1374,8 +1379,10 @@ Some endpoints require more than one permission. Other endpoints work with any o
 
 | Endpoint | Access | Tokens | Additional Permissions |
 |----------|--------|--------|------------------------|
+| `GET /repos/{owner}/{repo}/rulesets` | read | UAT, IAT | ✓ |
 | `GET /repos/{owner}/{repo}/rulesets/rule-suites` | read | UAT, IAT | ✓ |
 | `GET /repos/{owner}/{repo}/rulesets/rule-suites/{rule_suite_id}` | read | UAT, IAT | ✓ |
+| `GET /repos/{owner}/{repo}/rulesets/{ruleset_id}` | read | UAT, IAT | ✓ |
 
 ## Repository permissions for "Secret scanning alerts"
 

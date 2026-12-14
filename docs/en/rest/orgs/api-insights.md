@@ -49,10 +49,10 @@ Under normal conditions, you can expect API data to appear within 4–6 hours af
   The ID of the actor
 
 - **`min_timestamp`** (string) (required)
-  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`max_timestamp`** (string)
-  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`page`** (integer)
   The page number of the results to fetch. For more information, see "Using pagination in the REST API."
@@ -121,10 +121,10 @@ Under normal conditions, you can expect API data to appear within 4–6 hours af
   The organization name. The name is not case sensitive.
 
 - **`min_timestamp`** (string) (required)
-  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`max_timestamp`** (string)
-  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`page`** (integer)
   The page number of the results to fetch. For more information, see "Using pagination in the REST API."
@@ -194,10 +194,10 @@ Under normal conditions, you can expect API data to appear within 4–6 hours af
   The organization name. The name is not case sensitive.
 
 - **`min_timestamp`** (string) (required)
-  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`max_timestamp`** (string)
-  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 ### HTTP response status codes
 
@@ -245,10 +245,10 @@ Under normal conditions, you can expect API data to appear within 4–6 hours af
   The ID of the user to query for stats
 
 - **`min_timestamp`** (string) (required)
-  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`max_timestamp`** (string)
-  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 ### HTTP response status codes
 
@@ -292,10 +292,10 @@ Under normal conditions, you can expect API data to appear within 4–6 hours af
   The organization name. The name is not case sensitive.
 
 - **`min_timestamp`** (string) (required)
-  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`max_timestamp`** (string)
-  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`actor_type`** (string) (required)
   The type of the actor
@@ -346,10 +346,10 @@ Under normal conditions, you can expect API data to appear within 4–6 hours af
   The organization name. The name is not case sensitive.
 
 - **`min_timestamp`** (string) (required)
-  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`max_timestamp`** (string)
-  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`timestamp_increment`** (string) (required)
   The increment of time used to breakdown the query results (5m, 10m, 1h, etc.)
@@ -402,10 +402,10 @@ Under normal conditions, you can expect API data to appear within 4–6 hours af
   The ID of the user to query for stats
 
 - **`min_timestamp`** (string) (required)
-  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`max_timestamp`** (string)
-  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`timestamp_increment`** (string) (required)
   The increment of time used to breakdown the query results (5m, 10m, 1h, etc.)
@@ -459,10 +459,10 @@ Under normal conditions, you can expect API data to appear within 4–6 hours af
   The ID of the actor
 
 - **`min_timestamp`** (string) (required)
-  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`max_timestamp`** (string)
-  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`timestamp_increment`** (string) (required)
   The increment of time used to breakdown the query results (5m, 10m, 1h, etc.)
@@ -512,10 +512,10 @@ Under normal conditions, you can expect API data to appear within 4–6 hours af
   The ID of the user to query for stats
 
 - **`min_timestamp`** (string) (required)
-  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The minimum timestamp to query for stats. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`max_timestamp`** (string)
-  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  The maximum timestamp to query for stats. Defaults to the time 30 days ago. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`page`** (integer)
   The page number of the results to fetch. For more information, see "Using pagination in the REST API."

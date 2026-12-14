@@ -69,10 +69,10 @@ Only GitHub Apps can use this endpoint.
   The permission to use to filter the results.
 
 - **`last_used_before`** (string)
-  Only show fine-grained personal access tokens used before the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show fine-grained personal access tokens used before the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`last_used_after`** (string)
-  Only show fine-grained personal access tokens used after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show fine-grained personal access tokens used after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`token_id`** (array)
   The ID of the token
@@ -166,7 +166,7 @@ Only GitHub Apps can use this endpoint.
 #### Body parameters
 
 - **`pat_request_ids`** (array of integers)
-  Unique identifiers of the requests for access via fine-grained personal access token. Must be formed of between 1 and 100 pat_request_id values.
+  Unique identifiers of the requests for access via fine-grained personal access token. Must be formed of between 1 and 100 `pat_request_id` values.
 
 - **`action`** (string) (required)
   Action to apply to the requests.
@@ -530,10 +530,10 @@ Only GitHub Apps can use this endpoint.
   The permission to use to filter the results.
 
 - **`last_used_before`** (string)
-  Only show fine-grained personal access tokens used before the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show fine-grained personal access tokens used before the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`last_used_after`** (string)
-  Only show fine-grained personal access tokens used after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show fine-grained personal access tokens used after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 - **`token_id`** (array)
   The ID of the token

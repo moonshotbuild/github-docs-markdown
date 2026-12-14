@@ -50,7 +50,7 @@ Enterprise owners, billing managers, and authorized users with fine-grained "Vie
   The slug version of the enterprise name.
 
 * **`day`** (string) (required)
-  The day to request data for, in YYYY-MM-DD format.
+  The day to request data for, in `YYYY-MM-DD` format.
 
 ### HTTP response status codes
 
@@ -154,7 +154,7 @@ Enterprise owners, billing managers, and authorized users with fine-grained "Vie
   The slug version of the enterprise name.
 
 * **`day`** (string) (required)
-  The day to request data for, in YYYY-MM-DD format.
+  The day to request data for, in `YYYY-MM-DD` format.
 
 ### HTTP response status codes
 
@@ -208,7 +208,7 @@ Enterprise owners, billing managers, and authorized users with fine-grained "Vie
   The slug version of the enterprise name.
 
 * **`day`** (string) (required)
-  The day to request data for, in YYYY-MM-DD format.
+  The day to request data for, in `YYYY-MM-DD` format.
 
 ### HTTP response status codes
 
@@ -260,7 +260,7 @@ Enterprise owners, billing managers, and authorized users with fine-grained "Vie
   The slug version of the enterprise name.
 
 * **`day`** (string) (required)
-  The day to request data for, in YYYY-MM-DD format.
+  The day to request data for, in `YYYY-MM-DD` format.
 
 ### HTTP response status codes
 
@@ -362,7 +362,7 @@ For more information about organization metrics attribution, see How are metrics
   The organization name. The name is not case sensitive.
 
 * **`day`** (string) (required)
-  The day to request data for, in YYYY-MM-DD format.
+  The day to request data for, in `YYYY-MM-DD` format.
 
 ### HTTP response status codes
 
@@ -467,7 +467,7 @@ For more information about organization metrics attribution, see How are metrics
   The organization name. The name is not case sensitive.
 
 * **`day`** (string) (required)
-  The day to request data for, in YYYY-MM-DD format.
+  The day to request data for, in `YYYY-MM-DD` format.
 
 ### HTTP response status codes
 
@@ -522,7 +522,7 @@ For more information about organization metrics attribution, see How are metrics
   The organization name. The name is not case sensitive.
 
 * **`day`** (string) (required)
-  The day to request data for, in YYYY-MM-DD format.
+  The day to request data for, in `YYYY-MM-DD` format.
 
 ### HTTP response status codes
 
@@ -577,7 +577,7 @@ For more information about organization metrics attribution, see How are metrics
   The organization name. The name is not case sensitive.
 
 * **`day`** (string) (required)
-  The day to request data for, in YYYY-MM-DD format.
+  The day to request data for, in `YYYY-MM-DD` format.
 
 ### HTTP response status codes
 

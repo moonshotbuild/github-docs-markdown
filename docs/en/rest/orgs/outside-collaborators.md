@@ -41,7 +41,7 @@ List all users who are outside collaborators of an organization.
   The organization name. The name is not case sensitive.
 
 - **`filter`** (string)
-  Filter the list of outside collaborators. 2fa_disabled means that only outside collaborators without two-factor authentication enabled will be returned. 2fa_insecure means that only outside collaborators with insecure 2FA methods will be returned.
+  Filter the list of outside collaborators. `2fa_disabled` means that only outside collaborators without two-factor authentication enabled will be returned. `2fa_insecure` means that only outside collaborators with insecure 2FA methods will be returned.
   Default: `all`
   Can be one of: `2fa_disabled`, `2fa_insecure`, `all`
 
@@ -121,7 +121,7 @@ When an organization member is converted to an outside collaborator, they'll onl
 #### Body parameters
 
 - **`async`** (boolean)
-  When set to true, the request will be performed asynchronously. Returns a 202 status code when the job is successfully queued.
+  When set to `true`, the request will be performed asynchronously. Returns a 202 status code when the job is successfully queued.
   Default: `false`
 
 ### HTTP response status codes

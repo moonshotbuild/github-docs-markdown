@@ -51,7 +51,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -157,7 +157,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -258,7 +258,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -312,7 +312,7 @@ DELETE /repos/{owner}/{repo}/comments/{comment_id}
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`comment_id`** (integer) (required)
   The unique identifier of the comment.
@@ -364,7 +364,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`commit_sha`** (string) (required)
   The SHA of the commit.
@@ -426,7 +426,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`commit_sha`** (string) (required)
   The SHA of the commit.

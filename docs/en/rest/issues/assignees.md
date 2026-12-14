@@ -45,7 +45,7 @@ Lists the available assignees for issues in a repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -122,7 +122,7 @@ Otherwise a 404 status code is returned.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`assignee`** (string) (required)
 
@@ -167,7 +167,7 @@ Adds up to 10 assignees to an issue. Users already assigned to an issue are not 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -544,7 +544,7 @@ Removes one or more assignees from an issue.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -603,7 +603,7 @@ Otherwise a 404 status code is returned.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.

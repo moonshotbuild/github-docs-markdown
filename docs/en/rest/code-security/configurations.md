@@ -148,10 +148,10 @@ OAuth app tokens and personal access tokens (classic) need the admin:enterprise 
   A description of the code security configuration
 
 - **`advanced_security`** (string)
-  The enablement status of GitHub Advanced Security features. enabled will enable both Code Security and Secret Protection features.
+  The enablement status of GitHub Advanced Security features. `enabled` will enable both Code Security and Secret Protection features.
   Warning
 
-  code_security and secret_protection are deprecated values for this field. Prefer the individual code_security and secret_protection fields to set the status of these features.
+  `code_security` and `secret_protection` are deprecated values for this field. Prefer the individual `code_security` and `secret_protection` fields to set the status of these features.
   Default: `disabled`
   Can be one of: `enabled`, `disabled`, `code_security`, `secret_protection`
 
@@ -182,8 +182,8 @@ OAuth app tokens and personal access tokens (classic) need the admin:enterprise 
 
 - **`dependabot_reachability`** (string)
   The enablement status of reachability analysis for Dependabot. Only available for enterprises with access to reachability analysis.
-  Requires Dependabot alerts to be enabled when set to enabled. Must be disabled when Dependabot alerts is disabled.
-  not_set leaves existing repository settings unchanged.
+  Requires Dependabot alerts to be enabled when set to `enabled`. Must be `disabled` when Dependabot alerts is `disabled`.
+  `not_set` leaves existing repository settings unchanged.
   Default: `disabled`
   Can be one of: `enabled`, `disabled`, `not_set`
 
@@ -515,10 +515,10 @@ OAuth app tokens and personal access tokens (classic) need the admin:enterprise 
   A description of the code security configuration
 
 - **`advanced_security`** (string)
-  The enablement status of GitHub Advanced Security features. enabled will enable both Code Security and Secret Protection features.
+  The enablement status of GitHub Advanced Security features. `enabled` will enable both Code Security and Secret Protection features.
   Warning
 
-  code_security and secret_protection are deprecated values for this field. Prefer the individual code_security and secret_protection fields to set the status of these features.
+  `code_security` and `secret_protection` are deprecated values for this field. Prefer the individual `code_security` and `secret_protection` fields to set the status of these features.
   Can be one of: `enabled`, `disabled`, `code_security`, `secret_protection`
 
 - **`code_security`** (string)
@@ -544,8 +544,8 @@ OAuth app tokens and personal access tokens (classic) need the admin:enterprise 
 
 - **`dependabot_reachability`** (string)
   The enablement status of reachability analysis for Dependabot. Only available for enterprises with access to reachability analysis.
-  Requires Dependabot alerts to be enabled when set to enabled. Must be disabled when Dependabot alerts is disabled.
-  not_set leaves existing repository settings unchanged. Omit this field to preserve the configuration's current value.
+  Requires Dependabot alerts to be enabled when set to `enabled`. Must be `disabled` when Dependabot alerts is `disabled`.
+  `not_set` leaves existing repository settings unchanged. Omit this field to preserve the configuration's current value.
   Can be one of: `enabled`, `disabled`, `not_set`
 
 - **`dependabot_security_updates`** (string)
@@ -918,7 +918,7 @@ OAuth app tokens and personal access tokens (classic) need the read:enterprise s
 
 - **`status`** (string)
   A comma-separated list of statuses. If specified, only repositories with these attachment statuses will be returned.
-  Can be: all, attached, attaching, removed, enforced, failed, updating, removed_by_enterprise, enterprise_enforced
+  Can be: `all`, `attached`, `attaching`, `removed`, `enforced`, `failed`, `updating`, `removed_by_enterprise`, `enterprise_enforced`
   Default: `all`
 
 ### HTTP response status codes
@@ -1109,10 +1109,10 @@ OAuth app tokens and personal access tokens (classic) need the write:org scope t
   A description of the code security configuration
 
 - **`advanced_security`** (string)
-  The enablement status of GitHub Advanced Security features. enabled will enable both Code Security and Secret Protection features.
+  The enablement status of GitHub Advanced Security features. `enabled` will enable both Code Security and Secret Protection features.
   Warning
 
-  code_security and secret_protection are deprecated values for this field. Prefer the individual code_security and secret_protection fields to set the status of these features.
+  `code_security` and `secret_protection` are deprecated values for this field. Prefer the individual `code_security` and `secret_protection` fields to set the status of these features.
   Default: `disabled`
   Can be one of: `enabled`, `disabled`, `code_security`, `secret_protection`
 
@@ -1143,8 +1143,8 @@ OAuth app tokens and personal access tokens (classic) need the write:org scope t
 
 - **`dependabot_reachability`** (string)
   The enablement status of reachability analysis for Dependabot. Only available for organizations with access to reachability analysis.
-  Requires Dependabot alerts to be enabled when set to enabled. Must be disabled when Dependabot alerts is disabled.
-  not_set leaves existing repository settings unchanged.
+  Requires Dependabot alerts to be enabled when set to `enabled`. Must be `disabled` when Dependabot alerts is `disabled`.
+  `not_set` leaves existing repository settings unchanged.
   Default: `disabled`
   Can be one of: `enabled`, `disabled`, `not_set`
 
@@ -1482,10 +1482,10 @@ OAuth app tokens and personal access tokens (classic) need the write:org scope t
   A description of the code security configuration
 
 - **`advanced_security`** (string)
-  The enablement status of GitHub Advanced Security features. enabled will enable both Code Security and Secret Protection features.
+  The enablement status of GitHub Advanced Security features. `enabled` will enable both Code Security and Secret Protection features.
   Warning
 
-  code_security and secret_protection are deprecated values for this field. Prefer the individual code_security and secret_protection fields to set the status of these features.
+  `code_security` and `secret_protection` are deprecated values for this field. Prefer the individual `code_security` and `secret_protection` fields to set the status of these features.
   Can be one of: `enabled`, `disabled`, `code_security`, `secret_protection`
 
 - **`code_security`** (string)
@@ -1511,8 +1511,8 @@ OAuth app tokens and personal access tokens (classic) need the write:org scope t
 
 - **`dependabot_reachability`** (string)
   The enablement status of reachability analysis for Dependabot. Only available for organizations with access to reachability analysis.
-  Requires Dependabot alerts to be enabled when set to enabled. Must be disabled when Dependabot alerts is disabled.
-  not_set leaves existing repository settings unchanged. Omit this field to preserve the configuration's current value.
+  Requires Dependabot alerts to be enabled when set to `enabled`. Must be `disabled` when Dependabot alerts is `disabled`.
+  `not_set` leaves existing repository settings unchanged. Omit this field to preserve the configuration's current value.
   Can be one of: `enabled`, `disabled`, `not_set`
 
 - **`dependabot_security_updates`** (string)
@@ -1729,11 +1729,11 @@ OAuth app tokens and classic PATs require the write:org scope. Directly applying
 #### Body parameters
 
 - **`scope`** (string) (required)
-  The type of repositories to attach the configuration to. selected means the configuration will be attached to only the repositories specified by selected_repository_ids
+  The type of repositories to attach the configuration to. `selected` means the configuration will be attached to only the repositories specified by `selected_repository_ids`
   Can be one of: `all`, `all_without_configurations`, `public`, `private_or_internal`, `selected`
 
 - **`selected_repository_ids`** (array of integers)
-  An array of repository IDs to attach the configuration to. You can only provide a list of repository ids when the scope is set to selected.
+  An array of repository IDs to attach the configuration to. You can only provide a list of repository ids when the `scope` is set to `selected`.
 
 ### HTTP response status codes
 
@@ -1877,7 +1877,7 @@ OAuth app tokens and personal access tokens (classic) need the read:org scope to
 
 - **`status`** (string)
   A comma-separated list of statuses. If specified, only repositories with these attachment statuses will be returned.
-  Can be: all, attached, attaching, detached, removed, enforced, failed, updating, removed_by_enterprise, enterprise_enforced
+  Can be: `all`, `attached`, `attaching`, `detached`, `removed`, `enforced`, `failed`, `updating`, `removed_by_enterprise`, `enterprise_enforced`
   Default: `all`
 
 ### HTTP response status codes
@@ -1931,7 +1931,7 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 

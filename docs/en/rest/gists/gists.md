@@ -56,7 +56,7 @@ Lists the authenticated user's gists or if called anonymously, this endpoint ret
 #### Path and query parameters
 
 * **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -157,7 +157,7 @@ Don't name your files "gistfile" with a numerical suffix. This is the format of 
 * **`files`** (object) (required)
   Names and content for the files that make up the gist
   * **`key`** (object)
-    A user-defined key to represent an item in files.
+    A user-defined key to represent an item in `files`.
     * **`content`** (string) (required)
       Content of the file
 
@@ -286,7 +286,7 @@ Note: With pagination, you can fetch up to 3000 gists. For example, you can fetc
 #### Path and query parameters
 
 * **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -340,7 +340,7 @@ List the authenticated user's starred gists:
 #### Path and query parameters
 
 * **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -457,12 +457,12 @@ application/vnd.github.raw+json: Returns the raw markdown. This is the default i
   The description of the gist.
 
 * **`files`** (object)
-  The gist files to be updated, renamed, or deleted. Each key must match the current filename
-  (including extension) of the targeted gist file. For example: hello.py.
-  To delete a file, set the whole file to null. For example: hello.py : null. The file will also be
-  deleted if the specified object does not contain at least one of content or filename.
+  The gist files to be updated, renamed, or deleted. Each `key` must match the current filename
+  (including extension) of the targeted gist file. For example: `hello.py`.
+  To delete a file, set the whole file to null. For example: `hello.py : null`. The file will also be
+  deleted if the specified object does not contain at least one of `content` or `filename`.
   * **`key`** (object)
-    A user-defined key to represent an item in files.
+    A user-defined key to represent an item in `files`.
     * **`content`** (string)
       The new content of the file.
     * **`filename`** (string or null)
@@ -1072,7 +1072,7 @@ Lists public gists for the specified user:
   The handle for the GitHub user account.
 
 * **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."

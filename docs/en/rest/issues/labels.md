@@ -45,7 +45,7 @@ Lists all labels for an issue.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -137,7 +137,7 @@ Adds labels to an issue.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -145,7 +145,7 @@ Adds labels to an issue.
 #### Body parameters
 
 - **`labels`** (array)
-  The labels to add to the issue's existing labels. You can also pass an array of labels directly, but GitHub recommends passing an object with the labels key. To replace all of the labels for an issue, use "Set labels for an issue."
+  The labels to add to the issue's existing labels. You can also pass an `array` of labels directly, but GitHub recommends passing an object with the `labels` key. To replace all of the labels for an issue, use "Set labels for an issue."
 
 ### HTTP response status codes
 
@@ -202,7 +202,7 @@ Removes any previous labels and sets the new labels for an issue.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -210,7 +210,7 @@ Removes any previous labels and sets the new labels for an issue.
 #### Body parameters
 
 - **`labels`** (array of strings)
-  The names of the labels to set for the issue. The labels you set replace any existing labels. You can pass an empty array to remove all labels. Alternatively, you can pass a single label as a string or an array of labels directly, but GitHub recommends passing an object with the labels key. You can also add labels to the existing labels for an issue. For more information, see "Add labels to an issue."
+  The names of the labels to set for the issue. The labels you set replace any existing labels. You can pass an empty array to remove all labels. Alternatively, you can pass a single label as a `string` or an `array` of labels directly, but GitHub recommends passing an object with the `labels` key. You can also add labels to the existing labels for an issue. For more information, see "Add labels to an issue."
 
 ### HTTP response status codes
 
@@ -267,7 +267,7 @@ Removes all labels from an issue.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -317,7 +317,7 @@ Removes the specified label from the issue, and returns the remaining labels on 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`issue_number`** (integer) (required)
   The number that identifies the issue.
@@ -371,7 +371,7 @@ Lists all labels for a repository.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -424,15 +424,15 @@ Creates a label for the specified repository with the given name and color. The 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 - **`name`** (string) (required)
-  The name of the label. Emoji can be added to label names, using either native emoji or colon-style markup. For example, typing :strawberry: will render the emoji . For a full list of available emoji and codes, see "Emoji cheat sheet."
+  The name of the label. Emoji can be added to label names, using either native emoji or colon-style markup. For example, typing `:strawberry:` will render the emoji . For a full list of available emoji and codes, see "Emoji cheat sheet."
 
 - **`color`** (string)
-  The hexadecimal color code for the label, without the leading #.
+  The hexadecimal color code for the label, without the leading `#`.
 
 - **`description`** (string)
   A short description of the label. Must be 100 characters or fewer.
@@ -518,7 +518,7 @@ Gets a label using the given name.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`name`** (string) (required)
 
@@ -565,17 +565,17 @@ Updates a label using the given label name.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`name`** (string) (required)
 
 #### Body parameters
 
 - **`new_name`** (string)
-  The new name of the label. Emoji can be added to label names, using either native emoji or colon-style markup. For example, typing :strawberry: will render the emoji . For a full list of available emoji and codes, see "Emoji cheat sheet."
+  The new name of the label. Emoji can be added to label names, using either native emoji or colon-style markup. For example, typing `:strawberry:` will render the emoji . For a full list of available emoji and codes, see "Emoji cheat sheet."
 
 - **`color`** (string)
-  The hexadecimal color code for the label, without the leading #.
+  The hexadecimal color code for the label, without the leading `#`.
 
 - **`description`** (string)
   A short description of the label. Must be 100 characters or fewer.
@@ -629,7 +629,7 @@ Deletes a label using the given label name.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`name`** (string) (required)
 
@@ -672,7 +672,7 @@ Lists labels for issues in a milestone.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`milestone_number`** (integer) (required)
   The number that identifies the milestone.

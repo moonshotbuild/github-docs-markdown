@@ -98,21 +98,21 @@ List all notifications for the current user, sorted by most recently updated.
 #### Path and query parameters
 
 * **`all`** (boolean)
-  If true, show notifications marked as read.
+  If `true`, show notifications marked as read.
   Default: `false`
 
 * **`is_done`** (boolean)
-  Whether to return only done notifications (true) or exclude them (false). When omitted, notifications are not filtered by done status. Use all=true\&is\_done=true for done notifications or all=true\&is\_done=false for both read and unread inbox notifications. If all is omitted or false, is\_done=true returns no notifications.
+  Whether to return only done notifications (`true`) or exclude them (`false`). When omitted, notifications are not filtered by done status. Use `all=true&is_done=true` for done notifications or `all=true&is_done=false` for both read and unread inbox notifications. If `all` is omitted or `false`, `is_done=true` returns no notifications.
 
 * **`participating`** (boolean)
-  If true, only shows notifications in which the user is directly participating or mentioned.
+  If `true`, only shows notifications in which the user is directly participating or mentioned.
   Default: `false`
 
 * **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`before`** (string)
-  Only show notifications updated before the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show notifications updated before the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`page`** (integer)
   The page number of the results to fetch. For more information, see "Using pagination in the REST API."
@@ -328,7 +328,7 @@ Marks all notifications as "read" for the current user. If the number of notific
 #### Body parameters
 
 * **`last_read_at`** (string)
-  Describes the last point that notifications were checked. Anything updated since this time will not be marked as read. If you omit this parameter, all notifications are marked as read. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ. Default: The current timestamp.
+  Describes the last point that notifications were checked. Anything updated since this time will not be marked as read. If you omit this parameter, all notifications are marked as read. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`. Default: The current timestamp.
 
 * **`read`** (boolean)
   Whether the notification has been read.
@@ -383,7 +383,7 @@ Gets information about a notification thread.
 #### Path and query parameters
 
 * **`thread_id`** (integer) (required)
-  The unique identifier of the notification thread. This corresponds to the value returned in the id field when you retrieve notifications (for example with the GET /notifications operation).
+  The unique identifier of the notification thread. This corresponds to the value returned in the `id` field when you retrieve notifications (for example with the `GET /notifications` operation).
 
 ### HTTP response status codes
 
@@ -590,7 +590,7 @@ Marks a thread as "read." Marking a thread as "read" is equivalent to clicking a
 #### Path and query parameters
 
 * **`thread_id`** (integer) (required)
-  The unique identifier of the notification thread. This corresponds to the value returned in the id field when you retrieve notifications (for example with the GET /notifications operation).
+  The unique identifier of the notification thread. This corresponds to the value returned in the `id` field when you retrieve notifications (for example with the `GET /notifications` operation).
 
 ### HTTP response status codes
 
@@ -632,7 +632,7 @@ Marks a thread as "done." Marking a thread as "done" is equivalent to marking a 
 #### Path and query parameters
 
 * **`thread_id`** (integer) (required)
-  The unique identifier of the notification thread. This corresponds to the value returned in the id field when you retrieve notifications (for example with the GET /notifications operation).
+  The unique identifier of the notification thread. This corresponds to the value returned in the `id` field when you retrieve notifications (for example with the `GET /notifications` operation).
 
 ### HTTP response status codes
 
@@ -671,7 +671,7 @@ Note that subscriptions are only generated if a user is participating in a conve
 #### Path and query parameters
 
 * **`thread_id`** (integer) (required)
-  The unique identifier of the notification thread. This corresponds to the value returned in the id field when you retrieve notifications (for example with the GET /notifications operation).
+  The unique identifier of the notification thread. This corresponds to the value returned in the `id` field when you retrieve notifications (for example with the `GET /notifications` operation).
 
 ### HTTP response status codes
 
@@ -725,7 +725,7 @@ Unsubscribing from a conversation in a repository that you are not watching is f
 #### Path and query parameters
 
 * **`thread_id`** (integer) (required)
-  The unique identifier of the notification thread. This corresponds to the value returned in the id field when you retrieve notifications (for example with the GET /notifications operation).
+  The unique identifier of the notification thread. This corresponds to the value returned in the `id` field when you retrieve notifications (for example with the `GET /notifications` operation).
 
 #### Body parameters
 
@@ -780,7 +780,7 @@ Mutes all future notifications for a conversation until you comment on the threa
 #### Path and query parameters
 
 * **`thread_id`** (integer) (required)
-  The unique identifier of the notification thread. This corresponds to the value returned in the id field when you retrieve notifications (for example with the GET /notifications operation).
+  The unique identifier of the notification thread. This corresponds to the value returned in the `id` field when you retrieve notifications (for example with the `GET /notifications` operation).
 
 ### HTTP response status codes
 
@@ -827,24 +827,24 @@ Lists all notifications for the current user in the specified repository.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`all`** (boolean)
-  If true, show notifications marked as read.
+  If `true`, show notifications marked as read.
   Default: `false`
 
 * **`is_done`** (boolean)
-  Whether to return only done notifications (true) or exclude them (false). When omitted, notifications are not filtered by done status. Use all=true\&is\_done=true for done notifications or all=true\&is\_done=false for both read and unread inbox notifications. If all is omitted or false, is\_done=true returns no notifications.
+  Whether to return only done notifications (`true`) or exclude them (`false`). When omitted, notifications are not filtered by done status. Use `all=true&is_done=true` for done notifications or `all=true&is_done=false` for both read and unread inbox notifications. If `all` is omitted or `false`, `is_done=true` returns no notifications.
 
 * **`participating`** (boolean)
-  If true, only shows notifications in which the user is directly participating or mentioned.
+  If `true`, only shows notifications in which the user is directly participating or mentioned.
   Default: `false`
 
 * **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`before`** (string)
-  Only show notifications updated before the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show notifications updated before the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -895,12 +895,12 @@ Marks all notifications in a repository as "read" for the current user. If the n
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 * **`last_read_at`** (string)
-  Describes the last point that notifications were checked. Anything updated since this time will not be marked as read. If you omit this parameter, all notifications are marked as read. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ. Default: The current timestamp.
+  Describes the last point that notifications were checked. Anything updated since this time will not be marked as read. If you omit this parameter, all notifications are marked as read. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`. Default: The current timestamp.
 
 ### HTTP response status codes
 

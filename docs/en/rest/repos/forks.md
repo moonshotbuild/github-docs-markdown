@@ -39,10 +39,10 @@ GET /repos/{owner}/{repo}/forks
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`sort`** (string)
-  The sort order. stargazers will sort by star count.
+  The sort order. `stargazers` will sort by star count.
   Default: `newest`
   Can be one of: `newest`, `oldest`, `stargazers`, `watchers`
 
@@ -253,7 +253,7 @@ Although this endpoint works with GitHub Apps, the GitHub App must be installed 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 

@@ -39,10 +39,10 @@ GET /repos/{owner}/{repo}/branches
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`protected`** (boolean)
-  Setting to true returns only branches protected by branch protections or rulesets. When set to false, only unprotected branches are returned. Omitting this parameter returns all branches.
+  Setting to `true` returns only branches protected by branch protections or rulesets. When set to `false`, only unprotected branches are returned. Omitting this parameter returns all branches.
 
 - **`per_page`** (integer)
   The number of results per page (max 100). For more information, see "Using pagination in the REST API."
@@ -210,7 +210,7 @@ GET /repos/{owner}/{repo}/branches/{branch}
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -504,7 +504,7 @@ In order to rename the default branch, fine-grained access tokens also need the 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`branch`** (string) (required)
   The name of the branch. Cannot contain wildcard characters. To use wildcard characters in branch names, use the GraphQL API.
@@ -564,7 +564,7 @@ Sync a branch of a forked repository to keep it up-to-date with the upstream rep
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -619,7 +619,7 @@ POST /repos/{owner}/{repo}/merges
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 

@@ -589,11 +589,11 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   The handle for the GitHub user account.
 
 - **`subject_type`** (string)
-  Identifies which additional information you'd like to receive about the person's hovercard. Can be organization, repository, issue, pull_request. Required when using subject_id.
+  Identifies which additional information you'd like to receive about the person's hovercard. Can be `organization`, `repository`, `issue`, `pull_request`. Required when using `subject_id`.
   Can be one of: `organization`, `repository`, `issue`, `pull_request`
 
 - **`subject_id`** (string)
-  Uses the ID for the subject_type you specified. Required when using subject_type.
+  Uses the ID for the `subject_type` you specified. Required when using `subject_type`.
 
 ### HTTP response status codes
 

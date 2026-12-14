@@ -222,7 +222,7 @@ Initiates the generation of a migration archive.
 
 * **`exclude`** (array of strings)
   Exclude related items from being returned in the response in order to improve performance of the request.
-  Supported values are: repositories
+  Supported values are: `repositories`
 
 ### HTTP response status codes
 

@@ -131,15 +131,15 @@ OAuth tokens and personal access tokens (classic) need the admin:org scope to us
   List of runner IDs to add to the runner group.
 
 * **`allows_public_repositories`** (boolean)
-  Whether the runner group can be used by public repositories.
+  Whether the runner group can be used by `public` repositories.
   Default: `false`
 
 * **`restricted_to_workflows`** (boolean)
-  If true, the runner group will be restricted to running only the workflows specified in the selected\_workflows array.
+  If `true`, the runner group will be restricted to running only the workflows specified in the `selected_workflows` array.
   Default: `false`
 
 * **`selected_workflows`** (array of strings)
-  List of workflows the runner group should be allowed to run. This setting will be ignored unless restricted\_to\_workflows is set to true.
+  List of workflows the runner group should be allowed to run. This setting will be ignored unless `restricted_to_workflows` is set to `true`.
 
 * **`network_configuration_id`** (string)
   The identifier of a hosted compute network configuration.
@@ -267,15 +267,15 @@ OAuth app tokens and personal access tokens (classic) need the admin:org scope t
   Can be one of: `selected`, `all`, `private`
 
 * **`allows_public_repositories`** (boolean)
-  Whether the runner group can be used by public repositories.
+  Whether the runner group can be used by `public` repositories.
   Default: `false`
 
 * **`restricted_to_workflows`** (boolean)
-  If true, the runner group will be restricted to running only the workflows specified in the selected\_workflows array.
+  If `true`, the runner group will be restricted to running only the workflows specified in the `selected_workflows` array.
   Default: `false`
 
 * **`selected_workflows`** (array of strings)
-  List of workflows the runner group should be allowed to run. This setting will be ignored unless restricted\_to\_workflows is set to true.
+  List of workflows the runner group should be allowed to run. This setting will be ignored unless `restricted_to_workflows` is set to `true`.
 
 * **`network_configuration_id`** (string or null)
   The identifier of a hosted compute network configuration.

@@ -80,13 +80,13 @@ You must use a JWT to access this endpoint.
   The URL to which the payloads will be delivered.
 
 * **`content_type`** (string)
-  The media type used to serialize the payloads. Supported values include json and form. The default is form.
+  The media type used to serialize the payloads. Supported values include `json` and `form`. The default is `form`.
 
 * **`secret`** (string)
-  If provided, the secret will be used as the key to generate the HMAC hex digest value for delivery signature headers.
+  If provided, the `secret` will be used as the `key` to generate the HMAC hex digest value for delivery signature headers.
 
 * **`insecure_ssl`** (string or number)
-  Determines whether the SSL certificate of the host for url will be verified when delivering payloads. Supported values include 0 (verification is performed) and 1 (verification is not performed). The default is 0. We strongly recommend not setting this to 1 as you are subject to man-in-the-middle and other attacks.
+  Determines whether the SSL certificate of the host for `url` will be verified when delivering payloads. Supported values include `0` (verification is performed) and `1` (verification is not performed). The default is `0`. We strongly recommend not setting this to `1` as you are subject to man-in-the-middle and other attacks.
 
 ### HTTP response status codes
 
@@ -137,10 +137,10 @@ You must use a JWT to access this endpoint.
   Default: `30`
 
 * **`cursor`** (string)
-  Used for pagination: the starting delivery from which the page of deliveries is fetched. Refer to the link header for the next and previous page cursors.
+  Used for pagination: the starting delivery from which the page of deliveries is fetched. Refer to the `link` header for the next and previous page cursors.
 
 * **`status`** (string)
-  Returns webhook deliveries filtered by delivery outcome classification based on status\_code range. A status of success returns deliveries with a status\_code in the 200-399 range (inclusive). A status of failure returns deliveries with a status\_code in the 400-599 range (inclusive).
+  Returns webhook deliveries filtered by delivery outcome classification based on `status_code` range. A `status` of `success` returns deliveries with a `status_code` in the 200-399 range (inclusive). A `status` of `failure` returns deliveries with a `status_code` in the 400-599 range (inclusive).
   Can be one of: `success`, `failure`
 
 ### HTTP response status codes

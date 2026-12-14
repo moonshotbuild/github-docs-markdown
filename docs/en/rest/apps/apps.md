@@ -327,7 +327,7 @@ You must use a JWT to access this endpoint.
   Default: `1`
 
 * **`since`** (string)
-  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: YYYY-MM-DDTHH:MM:SSZ.
+  Only show results that were last updated after the given time. This is a timestamp in ISO 8601 format: `YYYY-MM-DDTHH:MM:SSZ`.
 
 * **`outdated`** (string)
 
@@ -1219,16 +1219,16 @@ Invalid tokens will return 404 NOT FOUND.
   The access token used to authenticate to the GitHub API.
 
 * **`target`** (string)
-  The name of the user or organization to scope the user access token to. Required unless target\_id is specified.
+  The name of the user or organization to scope the user access token to. Required unless `target_id` is specified.
 
 * **`target_id`** (integer)
-  The ID of the user or organization to scope the user access token to. Required unless target is specified.
+  The ID of the user or organization to scope the user access token to. Required unless `target` is specified.
 
 * **`repositories`** (array of strings)
-  The list of repository names to scope the user access token to. repositories may not be specified if repository\_ids is specified.
+  The list of repository names to scope the user access token to. `repositories` may not be specified if `repository_ids` is specified.
 
 * **`repository_ids`** (array of integers)
-  The list of repository IDs to scope the user access token to. repository\_ids may not be specified if repositories is specified.
+  The list of repository IDs to scope the user access token to. `repository_ids` may not be specified if `repositories` is specified.
 
 * **`permissions`** (object)
   The permissions granted to the fine-grained access token.
@@ -1657,7 +1657,7 @@ You must use a JWT to access this endpoint.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 

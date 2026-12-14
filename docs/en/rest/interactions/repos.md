@@ -51,7 +51,7 @@ Shows which type of GitHub user can interact with this repository and when the r
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -99,7 +99,7 @@ Temporarily restricts interactions to a certain type of GitHub user within the g
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -108,7 +108,7 @@ Temporarily restricts interactions to a certain type of GitHub user within the g
   Can be one of: `existing_users`, `contributors_only`, `collaborators_only`
 
 * **`expiry`** (string)
-  The duration of the interaction restriction. Default: one\_day.
+  The duration of the interaction restriction. Default: `one_day`.
   Can be one of: `one_day`, `three_days`, `one_week`, `one_month`, `six_months`
 
 ### HTTP response status codes
@@ -160,7 +160,7 @@ Removes all interaction restrictions from the given repository. You must have ow
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -206,7 +206,7 @@ Only users with maintainer permissions can view the bypass list.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -281,7 +281,7 @@ The bypass list can only hold a maximum of 100 users.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -342,7 +342,7 @@ You can remove a maximum of 100 users per request.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -401,7 +401,7 @@ Only users with admin access to the repository can view the cap configuration.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -454,7 +454,7 @@ Only users with admin access to the repository can configure the cap.
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 

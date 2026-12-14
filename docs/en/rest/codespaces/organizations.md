@@ -303,11 +303,11 @@ OAuth app tokens and personal access tokens (classic) need the admin:org scope t
 #### Body parameters
 
 * **`visibility`** (string) (required)
-  Which users can access codespaces in the organization. disabled means that no users can access codespaces in the organization.
+  Which users can access codespaces in the organization. `disabled` means that no users can access codespaces in the organization.
   Can be one of: `disabled`, `selected_members`, `all_members`, `all_members_and_outside_collaborators`
 
 * **`selected_usernames`** (array of strings)
-  The usernames of the organization members who should have access to codespaces in the organization. Required when visibility is selected\_members. The provided list of usernames will replace any existing value.
+  The usernames of the organization members who should have access to codespaces in the organization. Required when `visibility` is `selected_members`. The provided list of usernames will replace any existing value.
 
 ### HTTP response status codes
 

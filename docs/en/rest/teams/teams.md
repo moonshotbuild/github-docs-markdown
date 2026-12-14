@@ -162,27 +162,27 @@ When you create a new team, you automatically become a team maintainer without e
   The level of privacy this team should have. The options are:
   For a non-nested team:
 
-  secret - only visible to organization owners and members of this team.
-  closed - visible to all members of this organization.
-  Default: secret
+  `secret` - only visible to organization owners and members of this team.
+  `closed` - visible to all members of this organization.
+  Default: `secret`
   For a parent or child team:
-  closed - visible to all members of this organization.
-  Default for child team: closed
+  `closed` - visible to all members of this organization.
+  Default for child team: `closed`
   Can be one of: `secret`, `closed`
 
 * **`notification_setting`** (string)
   The notification setting the team has chosen. The options are:
 
-  notifications\_enabled - team members receive notifications when the team is @mentioned.
-  notifications\_disabled - no one receives notifications.
-  Default: notifications\_enabled
+  `notifications_enabled` - team members receive notifications when the team is @mentioned.
+  `notifications_disabled` - no one receives notifications.
+  Default: `notifications_enabled`
   Can be one of: `notifications_enabled`, `notifications_disabled`
 
 * **`parent_team_id`** (integer)
   The ID of a team to set as the parent team.
 
 * **`parent_team_slug`** (string)
-  The slug of a team to set as the parent team. Ignored when parent\_team\_id is also provided.
+  The slug of a team to set as the parent team. Ignored when `parent_team_id` is also provided.
 
 ### HTTP response status codes
 
@@ -391,20 +391,20 @@ You can also specify a team by org\_id and team\_id using the route PATCH /organ
   The description of the team.
 
 * **`privacy`** (string)
-  The level of privacy this team should have. Editing teams without specifying this parameter leaves privacy intact. When a team is nested, the privacy for parent teams cannot be secret. The options are:
+  The level of privacy this team should have. Editing teams without specifying this parameter leaves `privacy` intact. When a team is nested, the `privacy` for parent teams cannot be `secret`. The options are:
   For a non-nested team:
 
-  secret - only visible to organization owners and members of this team.
-  closed - visible to all members of this organization.
+  `secret` - only visible to organization owners and members of this team.
+  `closed` - visible to all members of this organization.
   For a parent or child team:
-  closed - visible to all members of this organization.
+  `closed` - visible to all members of this organization.
   Can be one of: `secret`, `closed`
 
 * **`notification_setting`** (string)
-  The notification setting the team has chosen. Editing teams without specifying this parameter leaves notification\_setting intact. The options are:
+  The notification setting the team has chosen. Editing teams without specifying this parameter leaves `notification_setting` intact. The options are:
 
-  notifications\_enabled - team members receive notifications when the team is @mentioned.
-  notifications\_disabled - no one receives notifications.
+  `notifications_enabled` - team members receive notifications when the team is @mentioned.
+  `notifications_disabled` - no one receives notifications.
   Can be one of: `notifications_enabled`, `notifications_disabled`
 
 * **`permission`** (string)
@@ -416,7 +416,7 @@ You can also specify a team by org\_id and team\_id using the route PATCH /organ
   The ID of a team to set as the parent team.
 
 * **`parent_team_slug`** (string or null)
-  The slug of a team to set as the parent team. Ignored when parent\_team\_id is also provided.
+  The slug of a team to set as the parent team. Ignored when `parent_team_id` is also provided.
 
 ### HTTP response status codes
 
@@ -757,7 +757,7 @@ You can also specify a team by org\_id and team\_id using the route GET /organiz
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -939,12 +939,12 @@ For more information about the permission levels, see "Repository permission lev
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 * **`permission`** (string)
-  The permission to grant the team on this repository. We accept the following permissions to be set: pull, triage, moderate, push, maintain, admin and you can also specify a custom repository role name, if the owning organization has defined any. If no permission is specified, the team's permission attribute will be used to determine what permission to grant the team on this repository.
+  The permission to grant the team on this repository. We accept the following permissions to be set: `pull`, `triage`, `moderate`, `push`, `maintain`, `admin` and you can also specify a custom repository role name, if the owning organization has defined any. If no permission is specified, the team's `permission` attribute will be used to determine what permission to grant the team on this repository.
 
 ### HTTP response status codes
 
@@ -997,7 +997,7 @@ You can also specify a team by org\_id and team\_id using the route DELETE /orga
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1151,20 +1151,20 @@ With nested teams, the privacy for parent teams cannot be secret.
   The description of the team.
 
 * **`privacy`** (string)
-  The level of privacy this team should have. Editing teams without specifying this parameter leaves privacy intact. The options are:
+  The level of privacy this team should have. Editing teams without specifying this parameter leaves `privacy` intact. The options are:
   For a non-nested team:
 
-  secret - only visible to organization owners and members of this team.
-  closed - visible to all members of this organization.
+  `secret` - only visible to organization owners and members of this team.
+  `closed` - visible to all members of this organization.
   For a parent or child team:
-  closed - visible to all members of this organization.
+  `closed` - visible to all members of this organization.
   Can be one of: `secret`, `closed`
 
 * **`notification_setting`** (string)
-  The notification setting the team has chosen. Editing teams without specifying this parameter leaves notification\_setting intact. The options are:
+  The notification setting the team has chosen. Editing teams without specifying this parameter leaves `notification_setting` intact. The options are:
 
-  notifications\_enabled - team members receive notifications when the team is @mentioned.
-  notifications\_disabled - no one receives notifications.
+  `notifications_enabled` - team members receive notifications when the team is @mentioned.
+  `notifications_disabled` - no one receives notifications.
   Can be one of: `notifications_enabled`, `notifications_disabled`
 
 * **`permission`** (string)
@@ -1176,7 +1176,7 @@ With nested teams, the privacy for parent teams cannot be secret.
   The ID of a team to set as the parent team.
 
 * **`parent_team_slug`** (string or null)
-  The slug of a team to set as the parent team. Ignored when parent\_team\_id is also provided.
+  The slug of a team to set as the parent team. Ignored when `parent_team_id` is also provided.
 
 ### HTTP response status codes
 
@@ -1363,7 +1363,7 @@ You can also get information about the specified repository, including what perm
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -1418,12 +1418,12 @@ Note that, if you choose not to pass any parameters, you'll need to set Content-
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 * **`permission`** (string)
-  The permission to grant the team on this repository. If no permission is specified, the team's permission attribute will be used to determine what permission to grant the team on this repository.
+  The permission to grant the team on this repository. If no permission is specified, the team's `permission` attribute will be used to determine what permission to grant the team on this repository.
   Can be one of: `pull`, `moderate`, `push`, `admin`
 
 ### HTTP response status codes
@@ -1479,7 +1479,7 @@ If the authenticated user is an organization owner or a team maintainer, they ca
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 

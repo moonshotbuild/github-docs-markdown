@@ -54,7 +54,7 @@ OAuth app tokens and personal access tokens (classic) need the codespace scope t
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -300,7 +300,7 @@ OAuth app tokens and personal access tokens (classic) need the codespace scope t
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
@@ -311,7 +311,7 @@ OAuth app tokens and personal access tokens (classic) need the codespace scope t
   The requested location for a new codespace. Best efforts are made to respect this upon creation. Assigned by IP if not provided.
 
 * **`geo`** (string)
-  The geographic area for this codespace. If not specified, the value is assigned by IP. This property replaces location, which is closing down.
+  The geographic area for this codespace. If not specified, the value is assigned by IP. This property replaces `location`, which is closing down.
   Can be one of: `EuropeWest`, `SoutheastAsia`, `UsEast`, `UsWest`
 
 * **`client_ip`** (string)
@@ -813,7 +813,7 @@ OAuth app tokens and personal access tokens (classic) need the codespace scope t
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 ### HTTP response status codes
 
@@ -871,7 +871,7 @@ OAuth app tokens and personal access tokens (classic) need the codespace scope t
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`ref`** (string)
   The branch or commit to check for a default devcontainer path. If not specified, the default branch will be checked.
@@ -952,10 +952,10 @@ OAuth app tokens and personal access tokens (classic) need the codespace scope t
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`ref`** (string) (required)
-  The git reference that points to the location of the devcontainer configuration to use for the permission check. The value of ref will typically be a branch name (heads/BRANCH\_NAME). For more information, see "Git References" in the Git documentation.
+  The git reference that points to the location of the devcontainer configuration to use for the permission check. The value of `ref` will typically be a branch name (`heads/BRANCH_NAME`). For more information, see "Git References" in the Git documentation.
 
 * **`devcontainer_path`** (string) (required)
   Path to the devcontainer.json configuration to use for the permission check.
@@ -1012,7 +1012,7 @@ OAuth app tokens and personal access tokens (classic) need the codespace scope t
   The account owner of the repository. The name is not case sensitive.
 
 * **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 * **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -1023,7 +1023,7 @@ OAuth app tokens and personal access tokens (classic) need the codespace scope t
   The requested location for a new codespace. Best efforts are made to respect this upon creation. Assigned by IP if not provided.
 
 * **`geo`** (string)
-  The geographic area for this codespace. If not specified, the value is assigned by IP. This property replaces location, which is closing down.
+  The geographic area for this codespace. If not specified, the value is assigned by IP. This property replaces `location`, which is closing down.
   Can be one of: `EuropeWest`, `SoutheastAsia`, `UsEast`, `UsWest`
 
 * **`client_ip`** (string)
@@ -1190,7 +1190,7 @@ OAuth app tokens and personal access tokens (classic) need the codespace scope t
   The requested location for a new codespace. Best efforts are made to respect this upon creation. Assigned by IP if not provided.
 
 * **`geo`** (string)
-  The geographic area for this codespace. If not specified, the value is assigned by IP. This property replaces location, which is closing down.
+  The geographic area for this codespace. If not specified, the value is assigned by IP. This property replaces `location`, which is closing down.
   Can be one of: `EuropeWest`, `SoutheastAsia`, `UsEast`, `UsWest`
 
 * **`client_ip`** (string)
@@ -1522,7 +1522,7 @@ OAuth app tokens and personal access tokens (classic) need the codespace scope t
   The name of the codespace.
 
 * **`export_id`** (string) (required)
-  The ID of the export operation, or latest. Currently only latest is currently supported.
+  The ID of the export operation, or `latest`. Currently only `latest` is currently supported.
 
 ### HTTP response status codes
 

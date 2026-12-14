@@ -203,7 +203,7 @@ GitHub Apps must use a JWT to access this endpoint. OAuth apps must use basic au
   Can be one of: `created`, `updated`
 
 * **`direction`** (string)
-  To return the oldest accounts first, set to asc. Ignored without the sort parameter.
+  To return the oldest accounts first, set to `asc`. Ignored without the `sort` parameter.
   Can be one of: `asc`, `desc`
 
 * **`per_page`** (integer)
@@ -395,7 +395,7 @@ GitHub Apps must use a JWT to access this endpoint. OAuth apps must use basic au
   Can be one of: `created`, `updated`
 
 * **`direction`** (string)
-  To return the oldest accounts first, set to asc. Ignored without the sort parameter.
+  To return the oldest accounts first, set to `asc`. Ignored without the `sort` parameter.
   Can be one of: `asc`, `desc`
 
 * **`per_page`** (integer)

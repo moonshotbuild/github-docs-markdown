@@ -51,7 +51,7 @@ If you request matching references for a branch named feature but the branch fea
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ref`** (string) (required)
   The Git reference. For more information, see "Git References" in the Git documentation.
@@ -109,7 +109,7 @@ You need to explicitly request a pull request to trigger a test merge commit, wh
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ref`** (string) (required)
   The Git reference. For more information, see "Git References" in the Git documentation.
@@ -165,12 +165,12 @@ Creates a reference for your repository. You are unable to create new references
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 #### Body parameters
 
 - **`ref`** (string) (required)
-  The name of the fully qualified reference (ie: refs/heads/master). If it doesn't start with 'refs' and have at least two slashes, it will be rejected.
+  The name of the fully qualified reference (ie: `refs/heads/master`). If it doesn't start with 'refs' and have at least two slashes, it will be rejected.
 
 - **`sha`** (string) (required)
   The SHA1 value for this reference.
@@ -224,7 +224,7 @@ Updates the provided reference to point to a new SHA. For more information, see 
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ref`** (string) (required)
   The Git reference. For more information, see "Git References" in the Git documentation.
@@ -235,7 +235,7 @@ Updates the provided reference to point to a new SHA. For more information, see 
   The SHA1 value to set this reference to
 
 - **`force`** (boolean)
-  Indicates whether to force the update or to make sure the update is a fast-forward update. Leaving this out or setting it to false will make sure you're not overwriting work.
+  Indicates whether to force the update or to make sure the update is a fast-forward update. Leaving this out or setting it to `false` will make sure you're not overwriting work.
   Default: `false`
 
 ### HTTP response status codes
@@ -287,7 +287,7 @@ Deletes the provided reference.
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`ref`** (string) (required)
   The Git reference. For more information, see "Git References" in the Git documentation.

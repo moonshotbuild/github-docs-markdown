@@ -51,7 +51,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -161,7 +161,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -169,13 +169,13 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
 #### Body parameters
 
 - **`commit_id`** (string)
-  The SHA of the commit that needs a review. Not using the latest commit SHA may render your review comment outdated if a subsequent commit modifies the line you specify as the position. Defaults to the most recent commit in the pull request when you do not specify a value.
+  The SHA of the commit that needs a review. Not using the latest commit SHA may render your review comment outdated if a subsequent commit modifies the line you specify as the `position`. Defaults to the most recent commit in the pull request when you do not specify a value.
 
 - **`body`** (string)
-  Required when using REQUEST_CHANGES or COMMENT for the event parameter. The body text of the pull request review.
+  Required when using `REQUEST_CHANGES` or `COMMENT` for the `event` parameter. The body text of the pull request review.
 
 - **`event`** (string)
-  The review action you want to perform. The review actions include: APPROVE, REQUEST_CHANGES, or COMMENT. By leaving this blank, you set the review action state to PENDING, which means you will need to submit the pull request review when you are ready.
+  The review action you want to perform. The review actions include: `APPROVE`, `REQUEST_CHANGES`, or `COMMENT`. By leaving this blank, you set the review action state to `PENDING`, which means you will need to submit the pull request review when you are ready.
   Can be one of: `APPROVE`, `REQUEST_CHANGES`, `COMMENT`
 
 - **`comments`** (array of objects)
@@ -183,7 +183,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   - **`path`** (string) (required)
     The relative path to the file that necessitates a review comment.
   - **`position`** (integer)
-    The position in the diff where you want to add a review comment. Note this value is not the same as the line number in the file. The position value equals the number of lines down from the first "@@" hunk header in the file you want to add a comment. The line just below the "@@" line is position 1, the next line is position 2, and so on. The position in the diff continues to increase through lines of whitespace and additional hunks until the beginning of a new file.
+    The position in the diff where you want to add a review comment. Note this value is not the same as the line number in the file. The `position` value equals the number of lines down from the first "@@" hunk header in the file you want to add a comment. The line just below the "@@" line is position 1, the next line is position 2, and so on. The position in the diff continues to increase through lines of whitespace and additional hunks until the beginning of a new file.
   - **`body`** (string) (required)
     Text of the review comment.
   - **`line`** (integer)
@@ -296,7 +296,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -353,7 +353,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -418,7 +418,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -477,7 +477,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -622,7 +622,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -693,7 +693,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The account owner of the repository. The name is not case sensitive.
 
 - **`repo`** (string) (required)
-  The name of the repository without the .git extension. The name is not case sensitive.
+  The name of the repository without the `.git` extension. The name is not case sensitive.
 
 - **`pull_number`** (integer) (required)
   The number that identifies the pull request.
@@ -707,7 +707,7 @@ application/vnd.github-commitcomment.full+json: Returns raw, text, and HTML repr
   The body text of the pull request review
 
 - **`event`** (string) (required)
-  The review action you want to perform. The review actions include: APPROVE, REQUEST_CHANGES, or COMMENT. When you leave this blank, the API returns HTTP 422 (Unrecognizable entity) and sets the review action state to PENDING, which means you will need to re-submit the pull request review using a review action.
+  The review action you want to perform. The review actions include: `APPROVE`, `REQUEST_CHANGES`, or `COMMENT`. When you leave this blank, the API returns HTTP 422 (Unrecognizable entity) and sets the review action state to `PENDING`, which means you will need to re-submit the pull request review using a review action.
   Can be one of: `APPROVE`, `REQUEST_CHANGES`, `COMMENT`
 
 ### HTTP response status codes

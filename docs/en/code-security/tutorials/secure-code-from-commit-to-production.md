@@ -67,7 +67,7 @@ AI agents ship code faster than security teams can review it by hand. GitHub clo
 
   Secure your codebase by blocking pull requests that fail code scanning checks.
 
-### Resolve alerts with draft pull requests
+### Resolve alerts with pull requests
 
 * [About autofix for code scanning](/en/code-security/concepts/code-scanning/autofix-for-code-scanning)
 
@@ -76,6 +76,10 @@ AI agents ship code faster than security teams can review it by hand. GitHub clo
 * [Resolving code scanning alerts](/en/code-security/how-tos/manage-security-alerts/manage-code-scanning-alerts/resolve-alerts)
 
   From the security view, you can view, fix, or dismiss alerts for potential vulnerabilities or errors in your project's code.
+
+* [Reviewing agentic autofix pull requests](/en/code-security/tutorials/manage-security-alerts/reviewing-agentic-autofix-pull-requests)
+
+  Review proposed fixes from agentic autofix and decide whether they resolve vulnerabilities before merging.
 
 * [About security campaigns](/en/code-security/concepts/security-at-scale/about-security-campaigns)
 
