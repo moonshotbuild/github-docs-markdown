@@ -75,7 +75,7 @@ For more information, see [Copilot connectors](/en/copilot/concepts/customizatio
 
 Copilot CLI plugins are distributable packages that provide a simple way to extend the functionality of the CLI.
 
-They bundle multiple customization components together into a single installable unit. You can install plugins directly from a repository, from a plugin marketplace, or from a local path.
+They bundle multiple customization components together into a single installable unit. Install plugins from a plugin marketplace. Direct installs from a repository or local path are deprecated. <!-- markdownlint-disable-line GHD046 -->
 
 For more information, see [Plugins for GitHub Copilot](/en/copilot/concepts/agents/about-plugins).
 

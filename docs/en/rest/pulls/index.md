@@ -21,6 +21,10 @@ Use the REST API to manage pull requests and pull request reviews.
 
   Use the REST API to get, update, and disable Agent Merge for pull requests.
 
+* [REST API endpoints for pull request artifacts](/en/rest/pulls/artifacts)
+
+  Use the REST API to manage pull request artifacts.
+
 * [REST API endpoints for pull request review comments](/en/rest/pulls/comments)
 
   Use the REST API to interact with pull request review comments.

@@ -47,4 +47,4 @@ Delegate tasks to GitHub Copilot agents, track their progress, and review the re
 
 * [Getting pull requests ready to merge with Agent Merge](/en/copilot/how-tos/copilot-on-github/use-copilot-agents/watch-and-fix-pull-requests)
 
-  Let Copilot watch your pull requests, and fix failed workflows and merge conflicts, while you focus on other work.
+  Let Copilot watch your pull requests, and fix failed workflows, merge conflicts, and review feedback, while you focus on other work.

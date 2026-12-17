@@ -128,5 +128,5 @@ In repository settings, **Allow Copilot to use MCP tools when reviewing pull req
 
 ## Further reading
 
-* [GitHub Copilot code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
+* [Agentic code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
 * [Review output from Copilot](/en/copilot/how-tos/copilot-on-github/use-copilot-agents/review-copilot-output)

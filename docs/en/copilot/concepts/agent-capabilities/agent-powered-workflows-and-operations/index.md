@@ -21,9 +21,9 @@ Learn how agents work autonomously, use tools to act on your behalf, and operate
 
 ## Links
 
-* [GitHub Copilot code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
+* [Agentic code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
 
-  Copilot reviews your pull requests, identifies issues, and suggests fixes you can apply in a couple of clicks.
+  Use GitHub Copilot for agentic code review locally or in the cloud to identify issues and suggest fixes you can apply directly to your work.
 
 * [Copilot automations](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations)
 

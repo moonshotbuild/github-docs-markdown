@@ -109,10 +109,11 @@ to copying only the default branch of the template.
 
 ## CodeCoverageParametersInput - input object
 
-Enforce minimum line coverage thresholds on pull requests. This rule evaluates
-uploaded coverage data but does not wait for coverage uploads. To ensure
-coverage is evaluated before merging, make each status check associated with a
-coverage upload a required status check.
+Block pull request merges when line coverage is below a minimum or drops more
+than an allowed amount compared to the default branch. This rule doesn't wait
+for coverage uploads: if no coverage data exists for the latest commit, the
+merge isn't blocked. To make sure coverage is evaluated, make the status checks
+that upload coverage required. Changes must be merged through a pull request.
 
 ### Input fields for `CodeCoverageParametersInput`
 
@@ -1242,11 +1243,9 @@ visibility argument.
 
 * `pinnedIssues` (PinnedIssueConnection): A list of pinned issues for this repository. _(Pagination: `after`, `before`, `first`, `last`)_
 * `planFeatures` (RepositoryPlanFeatures!): Returns information about the availability of certain features and limits based on the repository's billing plan.
-* `planningStatuses` (PlanningStatusConnection): The planning statuses issues in this repository can be in, or null when issue
-statuses aren't available for this repository or viewer. Planning statuses are
-returned in display order. Issue statuses are in public preview and subject to
-change. They're rolling out gradually, so they might not be available in your
-repositories yet. _(Pagination: `after`, `before`, `first`, `last`)_
+* `planningStatuses` (PlanningStatusConnection): The planning statuses issues in this repository can be in. Planning statuses
+are returned in display order. Issue statuses are in public preview and
+subject to change. _(Pagination: `after`, `before`, `first`, `last`)_
 * `primaryLanguage` (Language): The primary language of the repository's code.
 * `project` (Project): Find project by number. **Deprecated:** Projects (classic) is being deprecated in favor of the new Projects experience, see: https://github.blog/changelog/2024-05-23-sunset-notice-projects-classic/. Removal on 2025-04-01 UTC.
   * `number` (Int!): The project number to find.
@@ -2172,13 +2171,15 @@ The rule types supported in rulesets.
 
 * `AUTHORIZATION`: Authorization.
 * `BRANCH_NAME_PATTERN`: Branch name pattern.
-* `CODE_COVERAGE`: Enforce minimum line coverage thresholds on pull requests. This rule evaluates
-uploaded coverage data but does not wait for coverage uploads. To ensure
-coverage is evaluated before merging, make each status check associated with a
-coverage upload a required status check.
-* `CODE_QUALITY`: Choose which severity levels of code quality results should block pull request
-merges. When configured, a code quality analysis must be done on the pull
-request before the changes can be merged.
+* `CODE_COVERAGE`: Block pull request merges when line coverage is below a minimum or drops more
+than an allowed amount compared to the default branch. This rule doesn't wait
+for coverage uploads: if no coverage data exists for the latest commit, the
+merge isn't blocked. To make sure coverage is evaluated, make the status
+checks that upload coverage required. Changes must be merged through a pull request.
+* `CODE_QUALITY`: Choose which severity levels of code quality findings block pull request
+merges. When Code Quality is enabled, merges wait for analysis to finish, and
+findings at or above the selected severity must be fixed or dismissed. If Code
+Quality isn't enabled on the repository, this rule has no effect.
 * `CODE_SCANNING`: Choose which tools must provide code scanning results before the reference is
 updated. When configured, code scanning must be enabled and have results for
 both the commit and the reference being updated.

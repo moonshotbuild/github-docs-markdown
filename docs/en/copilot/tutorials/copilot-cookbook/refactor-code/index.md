@@ -52,3 +52,7 @@ Discover ways that you can use GitHub Copilot to refactor your code.
 * [Translating code to a different programming language](/en/copilot/tutorials/copilot-cookbook/refactor-code/translate-code)
 
   Copilot Chat can help you rewrite code to perform the same operations but in a different programming language.
+
+* [Migrating CI/CD workflows to GitHub Actions](/en/copilot/tutorials/copilot-cookbook/refactor-code/migrate-cicd-workflows)
+
+  Let GitHub Copilot help translate your pipeline so you can focus on keeping builds, tests, and deployments working as intended.

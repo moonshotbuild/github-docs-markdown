@@ -32,3 +32,7 @@ Use the REST API to interact with Dependabot alerts and secrets for an organizat
 * [REST API endpoints for Dependabot secrets](/en/rest/dependabot/secrets)
 
   Use the REST API to manage Dependabot secrets for an organization or repository.
+
+* [REST API endpoints for Dependabot updates](/en/rest/dependabot/updates)
+
+  Use the REST API to trigger and monitor Dependabot version updates for a repository.

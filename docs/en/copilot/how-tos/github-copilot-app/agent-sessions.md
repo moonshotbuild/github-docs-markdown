@@ -99,7 +99,7 @@ Use **Manage sessions** to view, search, and filter sessions and chats, includin
 
 Cloud and local sandboxes protect sessions in different ways:
 
-* **Cloud sandbox**: Runs the entire session in an isolated environment hosted by GitHub. Use a cloud sandbox when you want to keep the session off your machine or run several resource-intensive tasks in parallel. Select **Cloud** from the **Environment** dropdown menu when starting a session. You can then follow and steer the session from any Copilot client.
+* **Cloud sandbox**: Runs the entire session in an isolated environment hosted by GitHub. Use a cloud sandbox when you want to keep the session off your machine or run several resource-intensive tasks in parallel. Select **Cloud** from the **Environment** dropdown menu when starting a session. You can then follow and steer the session from any Copilot client. In a cloud session, Copilot can use computer use to interact with desktop applications and a web browser in the sandbox. See [Using the GitHub Copilot app to interact with desktop applications](/en/copilot/how-tos/github-copilot-app/computer-use#using-computer-use-in-cloud-sessions).
 * **Local sandbox**: Runs the session on your machine, but restricts the filesystem, network, and credential access available to agent-run tools. Use local sandboxing when the agent needs your local tools or development services, but you want to limit its access to the rest of your machine. Configure the default for new local repository and working tree sessions in the project settings, or use `/sandbox on` or `/sandbox off` to change an active local session.
 
 > [!NOTE]
@@ -126,6 +126,8 @@ If **Environments** is not visible, select **Experimental** in app settings and 
 > The `/security-review` slash command is currently in public preview and subject to change.
 
 You can run the `/security-review` slash command in an active agent session to review your current workstream changes for high-confidence vulnerabilities. The command returns prioritized findings with severity and confidence scores, plus suggested fixes you can apply and verify in the same session.
+
+To include GitHub secret scanning detectors in a review, open app settings, select **Experimental**, then turn on **AI secret detection**. This setting is off by default until January 29, 2027, when secret scanning will be on by default for eligible on-demand security reviews. For information about what secret scanning detects, its scope, and the billing notice, see [Scan for secrets in an on-demand security review](/en/copilot/how-tos/use-copilot-agents/use-secret-scanning-in-security-review).
 
 1. Open an active session that has in-progress code changes.
 2. In the prompt box, type `/security-review` and press <kbd>Enter</kbd>.

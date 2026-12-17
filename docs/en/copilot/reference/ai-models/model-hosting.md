@@ -57,18 +57,17 @@ Used for:
 * Claude Sonnet 5.5
 * Claude Opus 4.8
 * Claude Opus 5.5
-* Claude Fable 5
 * Claude Fable 5.1
 * Claude Fable 5.2
 
 > [!WARNING]
-> When Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use.
+> When Claude Fable 5.1 or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use.
 >
-> Customers can request to use Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled.
+> Customers can request to use Claude Fable 5.1 or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5.1 and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled.
 >
 > To learn whether your enterprise is eligible and request access, contact your GitHub account team.
 >
-> Approval for access does not automatically enable Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2, continue to operate under ZDR.
+> Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5.1 and Claude Fable 5.2, continue to operate under ZDR.
 >
 > Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally.
 
@@ -78,7 +77,7 @@ These models are hosted by Amazon Web Services, Anthropic PBC, and Google Cloud 
 
 <!-- markdownlint-disable GHD046 -->
 
-* Anthropic PBC: GitHub maintains a [zero data retention agreement](https://privacy.anthropic.com/en/articles/8956058-i-have-a-zero-retention-agreement-with-anthropic-what-products-does-it-apply-to) with Anthropic for generally available Anthropic features in GitHub Copilot. Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2 are not covered by this agreement by default. Enterprises that meet eligibility requirements can use Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2 with zero data retention through the end of 2026 under a separate time-bound exemption; contact your account manager to learn more. Some Anthropic features in beta or public preview—including tool search via the Messages API—are also not covered by this agreement. For these features, data may be retained by Anthropic in accordance with [Anthropic's ZDR documentation](https://platform.claude.com/docs/en/build-with-claude/zero-data-retention). GitHub will update this page as ZDR coverage changes.
+* Anthropic PBC: GitHub maintains a [zero data retention agreement](https://privacy.anthropic.com/en/articles/8956058-i-have-a-zero-retention-agreement-with-anthropic-what-products-does-it-apply-to) with Anthropic for generally available Anthropic features in GitHub Copilot. Claude Fable 5.1 and Claude Fable 5.2 are not covered by this agreement by default. Enterprises that meet eligibility requirements can use Claude Fable 5.1 and Claude Fable 5.2 with zero data retention through the end of 2026 under a separate time-bound exemption; contact your account manager to learn more. Some Anthropic features in beta or public preview—including tool search via the Messages API—are also not covered by this agreement. For these features, data may be retained by Anthropic in accordance with [Anthropic's ZDR documentation](https://platform.claude.com/docs/en/build-with-claude/zero-data-retention). GitHub will update this page as ZDR coverage changes.
 
 <!-- markdownlint-enable GHD046 -->
 
@@ -92,8 +91,6 @@ When using Claude, input prompts and output completions continue to run through 
 
 Used for:
 
-* Gemini 3.8 Flash
-* Gemini 4 Argon
 * Gemini 4 Carbon
 * Gemini 4 Hydrogen
 * Gemini 4 Neon
@@ -109,7 +106,6 @@ When using Gemini models, input prompts and output completions continue to run t
 Used for:
 
 * Grok 4.5
-* Grok 4.6
 * Grok 4.7
 
 These models are hosted on xAI. xAI operates these models in GitHub Copilot under a zero data retention API policy. This means xAI commits that user content (both inputs sent to the model and outputs generated by the model):
@@ -157,16 +153,17 @@ Open-weight models have publicly available weights. Hosting differs by model and
 Used for:
 
 * Kimi K3
+* Kimi K3.1 Pro
 
-Kimi K3 was developed by Moonshot AI. It is an open-weight model that may be less aligned than other Copilot models, with an elevated risk of geographic bias. Before you enable the model, review the [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3) and run your own evaluations.
+Kimi K3 and Kimi K3.1 Pro were developed by Moonshot AI. They are open-weight models that may be less aligned than other Copilot models, with an elevated risk of geographic bias. Before you enable either model, review the [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3) or the [Kimi K3.1 Pro model card](https://huggingface.co/moonshotai/Kimi-K3.1-Pro), and run your own evaluations.
 
-Kimi K3 is hosted by GitHub on Fireworks AI.
+Kimi K3 and Kimi K3.1 Pro are hosted by GitHub on Fireworks AI.
 
 Kimi K3 is covered by a zero data retention agreement with the hosting provider. Fireworks AI does not use prompts or completions to train models, and prompts and completions are not sent to Moonshot AI.
 
 GitHub does not use Copilot Business or Copilot Enterprise customer data to train AI models. For individual subscribers—Copilot Free, Copilot Pro, Copilot Pro+, and Copilot Max users—GitHub may use Copilot interaction data, including prompts (inputs), suggestions (outputs), and code snippets generated during Copilot sessions to train and improve AI models, in accordance with our [GitHub General Privacy Statement](/en/site-policy/privacy-policies/github-general-privacy-statement) and applicable user settings. Individual subscribers can opt out of having their data used for AI model training. To manage this setting, see [Managing GitHub Copilot policies as an individual subscriber](/en/copilot/how-tos/manage-your-account/manage-policies#model-training-and-improvements).
 
-When using Kimi K3, input prompts and output completions continue to run through GitHub Copilot's content filters.
+When using Kimi K3 or Kimi K3.1 Pro, input prompts and output completions continue to run through GitHub Copilot's content filters.
 
 ## Inline suggestions
 

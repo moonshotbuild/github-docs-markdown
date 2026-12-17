@@ -154,3 +154,7 @@ document_type: "homepage"
 
   Thanks for visiting Chez Mona at Microsoft Ignite!
   Explore the latest releases and keep building on what you started in the labs.
+
+* [GitHub Noodles documentation](/en/github-noodles)
+
+  Use GitHub Noodles to turn ideas into shared plans, decisions, and prototypes, then chat with GitHub Copilot or hand work off to an agent with full context.

@@ -74,7 +74,7 @@ curl -L \
   * `false_positives`: integer
   * `false_positive_rate`: integer
   * `bypass_rate`: integer
-  * `default_setting`: string, enum: `disabled`, `enabled`
+  * `default_setting`: string, enum: `not-set`, `disabled`, `enabled`
   * `enterprise_setting`: string or null, enum: `not-set`, `disabled`, `enabled`, `null`
   * `setting`: string, enum: `not-set`, `disabled`, `enabled`
 * `custom_pattern_overrides`: array of objects:
@@ -87,7 +87,7 @@ curl -L \
   * `false_positives`: integer
   * `false_positive_rate`: integer
   * `bypass_rate`: integer
-  * `default_setting`: string, enum: `disabled`, `enabled`
+  * `default_setting`: string, enum: `not-set`, `disabled`, `enabled`
   * `enterprise_setting`: string or null, enum: `not-set`, `disabled`, `enabled`, `null`
   * `setting`: string, enum: `not-set`, `disabled`, `enabled`
 
@@ -98,6 +98,8 @@ PATCH /orgs/{org}/secret-scanning/pattern-configurations
 ```
 
 Updates the secret scanning pattern configurations for an organization.
+At least one of provider_pattern_settings or custom_pattern_settings must be a non-empty array.
+Omit pattern_config_version when creating a configuration. When updating an existing configuration, provide its current pattern_config_version.
 Personal access tokens (classic) need the write:org scope to use this endpoint.
 
 ### Parameters
@@ -118,7 +120,7 @@ Personal access tokens (classic) need the write:org scope to use this endpoint.
   The version of the entity. This is used to confirm you're updating the current version of the entity and mitigate unintentionally overriding someone else's update.
 
 - **`provider_pattern_settings`** (array of objects)
-  Pattern settings for provider patterns.
+  Settings for provider patterns. `token_type` and `push_protection_setting` are required for each pattern.
   - **`token_type`** (string)
     The ID of the pattern to configure.
   - **`push_protection_setting`** (string)
@@ -126,7 +128,7 @@ Personal access tokens (classic) need the write:org scope to use this endpoint.
     Can be one of: `not-set`, `disabled`, `enabled`
 
 - **`custom_pattern_settings`** (array of objects)
-  Pattern settings for custom patterns.
+  Settings for custom patterns. `token_type`, `push_protection_setting`, and a non-empty `custom_pattern_version` are required for each pattern.
   - **`token_type`** (string)
     The ID of the pattern to configure.
   - **`custom_pattern_version`** (string or null)

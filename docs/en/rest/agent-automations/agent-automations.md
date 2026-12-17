@@ -1877,6 +1877,102 @@ Array of objects:
         * `minimum`: integer
         * `maximum`: integer
 
+## Get repository automation configuration
+
+```
+GET /agents/repos/{owner}/{repo}/automations/configuration
+```
+
+Note
+
+This endpoint is in public preview and is subject to change.
+
+Returns server-resolved automation enablement, management permission for the
+authenticated caller's token, and effective repository policy constraints.
+Requires repository automation read permission, but remains available when
+the automation rollout, public repository restrictions, or admin policy
+disables automations. This read does not authorize a subsequent mutation or
+guarantee that any particular automation can execute.
+To call this endpoint, OAuth app tokens and personal access tokens (classic)
+need the repo scope, or the public_repo scope for public repositories.
+Fine-grained user tokens need "Agent tasks" repository permissions (read)
+when the repository uses Agent tasks permission mode, or "Contents"
+repository permissions (read) in legacy mode. GitHub App installation access
+tokens are not supported.
+Fine-grained access tokens for "Get repository automation configuration"
+This endpoint works with the following fine-grained token types:
+
+GitHub App user access tokens
+Fine-grained personal access tokens
+
+The required fine-grained token permission depends on the repository permission mode:
+
+"Agent tasks" repository permissions (read) when Agent tasks permission mode is enabled
+"Contents" repository permissions (read) in legacy mode
+
+GitHub App installation access tokens are not supported for this endpoint.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+- **`repo`** (string) (required)
+  The name of the repository. The name is not case sensitive.
+
+### HTTP response status codes
+
+- **200** - Repository automation configuration resolved successfully
+
+- **401** - Authentication required
+
+- **404** - Repository not found or access denied
+
+- **503** - Configuration could not be resolved; retry rather than treating this as a policy decision
+
+### Code examples
+
+#### Example 1: Status Code 200
+
+**Request:**
+
+```curl
+curl -L \
+  -X GET \
+  https://api.github.com/agents/repos/OWNER/REPO/automations/configuration
+```
+
+**Response schema (Status: 200):**
+
+* `automations_enabled`: required, boolean
+* `can_manage_automations`: required, boolean
+* `allow_read_access_triggers`: required, boolean
+* `require_trigger_scoped_writes`: required, boolean
+
+#### Example 2: Status Code 200
+
+**Request:**
+
+```curl
+curl -L \
+  -X GET \
+  https://api.github.com/agents/repos/OWNER/REPO/automations/configuration
+```
+
+**Response schema (Status: 200):**
+
+* `automations_enabled`: required, boolean
+* `can_manage_automations`: required, boolean
+* `allow_read_access_triggers`: required, boolean
+* `require_trigger_scoped_writes`: required, boolean
+
 ## Get an automation
 
 ```

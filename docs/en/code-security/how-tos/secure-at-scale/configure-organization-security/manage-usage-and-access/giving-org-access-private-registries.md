@@ -44,7 +44,7 @@ Code scanning default setup supports the following registry types:
 Additionally, *Git Source* registries are supported for granting code scanning access to configuration files in internal or private repositories. For more information about customizing code scanning using custom configuration files, see [Workflow configuration options for code scanning](/en/code-security/reference/code-scanning/workflow-configuration-options#custom-configuration-files).
 
 > [!TIP]
-> You can define one of each type of registry for each organization. If the codebases in your organization use more than one registry of a given type, you should set up a unified access point or define access to the most important registry for the codebases in that organization.
+> If the codebases in your organization use more than one registry of a given type, you can define one private registry configuration for each of them. You control whether each configuration applies to all repositories in your organization or selected repositories.
 
 ### Defining registry access for code scanning default setup
 

@@ -119,6 +119,7 @@ curl -L \
   * `budget_entity_name`: string
   * `user`: string
   * `consumed_amount`: number
+  * `budget_thresholds`: object, additional properties: object
   * `budget_product_sku`: required, string
   * `budget_alerting`: required, object:
     * `will_alert`: required, boolean
@@ -155,6 +156,7 @@ curl -L \
   * `budget_entity_name`: string
   * `user`: string
   * `consumed_amount`: number
+  * `budget_thresholds`: object, additional properties: object
   * `budget_product_sku`: required, string
   * `budget_alerting`: required, object:
     * `will_alert`: required, boolean
@@ -365,6 +367,8 @@ curl -L \
   * `will_alert`: boolean
   * `alert_recipients`: array of string
 * `consumed_amount`: number
+* `budget_thresholds`: object, additional properties: array
+* `has_next_page`: boolean
 
 ## Update a budget for an organization
 

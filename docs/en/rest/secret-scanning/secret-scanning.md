@@ -74,7 +74,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
   Cannot be combined with the `exclude_providers` parameter.
 
 * **`resolution`** (string)
-  A comma-separated list of resolutions. Only secret scanning alerts with one of these resolutions are listed. Valid resolutions are `false_positive`, `wont_fix`, `revoked`, `pattern_edited`, `pattern_deleted` or `used_in_tests`.
+  A comma-separated list of resolutions. Only secret scanning alerts with one of these resolutions are listed. Valid resolutions are `false_positive`, `wont_fix`, `revoked`, `used_in_tests`, `pattern_edited`, `pattern_deleted`, or `hidden_by_config`.
 
 * **`assignee`** (string)
   Filters alerts by assignee. Use `*` to get all assigned alerts, `none` to get all unassigned alerts, or a GitHub username to get alerts assigned to a specific user.
@@ -138,7 +138,11 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
 
 * **200** - OK
 
+* **400** - The state, sort field, sort direction, or pagination cursor is invalid.
+
 * **404** - Resource not found
+
+* **422** - A filter is invalid or the requested combination of parameters is not supported.
 
 * **503** - Service unavailable
 
@@ -167,7 +171,7 @@ Array of objects:
 * `html_url`: string, format: uri, read-only
 * `locations_url`: string, format: uri
 * `state`: string, enum: `open`, `resolved`
-* `resolution`: string or null, enum: `false_positive`, `wont_fix`, `revoked`, `used_in_tests`, `null`
+* `resolution`: string or null, enum: `false_positive`, `wont_fix`, `revoked`, `used_in_tests`, `pattern_edited`, `pattern_deleted`, `hidden_by_config`, `null`
 * `resolved_at`: string or null, format: date-time
 * `resolved_by`: any of:
   * **null**
@@ -282,7 +286,7 @@ GET /repos/{owner}/{repo}/secret-scanning/alerts
 ```
 
 Lists secret scanning alerts for an eligible repository, from newest to oldest.
-The authenticated user must be an administrator for the repository or for the organization that owns the repository to use this endpoint.
+The authenticated user must be a repository administrator, an organization owner or security manager, or have a custom role with permission to view secret scanning alerts.
 OAuth app tokens and personal access tokens (classic) need the repo or security\_events scope to use this endpoint. If this endpoint is only used with public repositories, the token can use the public\_repo scope instead.
 
 ### Parameters
@@ -323,7 +327,7 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
   Cannot be combined with the `exclude_providers` parameter.
 
 * **`resolution`** (string)
-  A comma-separated list of resolutions. Only secret scanning alerts with one of these resolutions are listed. Valid resolutions are `false_positive`, `wont_fix`, `revoked`, `pattern_edited`, `pattern_deleted` or `used_in_tests`.
+  A comma-separated list of resolutions. Only secret scanning alerts with one of these resolutions are listed. Valid resolutions are `false_positive`, `wont_fix`, `revoked`, `used_in_tests`, `pattern_edited`, `pattern_deleted`, or `hidden_by_config`.
 
 * **`assignee`** (string)
   Filters alerts by assignee. Use `*` to get all assigned alerts, `none` to get all unassigned alerts, or a GitHub username to get alerts assigned to a specific user.
@@ -387,7 +391,11 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
 
 * **200** - OK
 
-* **404** - Repository is public or secret scanning is disabled for the repository
+* **400** - The state, sort field, sort direction, or pagination cursor is invalid.
+
+* **404** - Secret scanning is disabled for the repository, or the repository was not found.
+
+* **422** - A filter is invalid or the requested combination of parameters is not supported.
 
 * **503** - Service unavailable
 
@@ -416,7 +424,7 @@ Array of objects:
 * `html_url`: string, format: uri, read-only
 * `locations_url`: string, format: uri
 * `state`: string, enum: `open`, `resolved`
-* `resolution`: string or null, enum: `false_positive`, `wont_fix`, `revoked`, `used_in_tests`, `null`
+* `resolution`: string or null, enum: `false_positive`, `wont_fix`, `revoked`, `used_in_tests`, `pattern_edited`, `pattern_deleted`, `hidden_by_config`, `null`
 * `resolved_at`: string or null, format: date-time
 * `resolved_by`: any of:
   * **null**
@@ -484,7 +492,7 @@ GET /repos/{owner}/{repo}/secret-scanning/alerts/{alert_number}
 ```
 
 Gets a single secret scanning alert detected in an eligible repository.
-The authenticated user must be an administrator for the repository or for the organization that owns the repository to use this endpoint.
+The authenticated user must be a repository administrator, an organization owner or security manager, or have a custom role with permission to view secret scanning alerts.
 OAuth app tokens and personal access tokens (classic) need the repo or security\_events scope to use this endpoint. If this endpoint is only used with public repositories, the token can use the public\_repo scope instead.
 
 ### Parameters
@@ -515,7 +523,9 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
 
 * **304** - Not modified
 
-* **404** - Repository is public, or secret scanning is disabled for the repository, or the resource is not found
+* **400** - The alert number is invalid.
+
+* **404** - Secret scanning is disabled for the repository, or the resource was not found.
 
 * **503** - Service unavailable
 
@@ -542,7 +552,7 @@ curl -L \
 * `html_url`: string, format: uri, read-only
 * `locations_url`: string, format: uri
 * `state`: string, enum: `open`, `resolved`
-* `resolution`: string or null, enum: `false_positive`, `wont_fix`, `revoked`, `used_in_tests`, `null`
+* `resolution`: string or null, enum: `false_positive`, `wont_fix`, `revoked`, `used_in_tests`, `pattern_edited`, `pattern_deleted`, `hidden_by_config`, `null`
 * `resolved_at`: string or null, format: date-time
 * `resolved_by`: any of:
   * **null**
@@ -614,7 +624,8 @@ PATCH /repos/{owner}/{repo}/secret-scanning/alerts/{alert_number}
 
 Updates the status of a secret scanning alert in an eligible repository.
 You can also use this endpoint to assign or unassign an alert to a user who has write access to the repository.
-The authenticated user must be an administrator for the repository or for the organization that owns the repository to use this endpoint.
+The response omits metadata. To retrieve available metadata, use Get a secret scanning alert.
+The authenticated user must be a repository administrator, an organization owner or security manager, or have a custom role with permission to view and resolve secret scanning alerts.
 OAuth app tokens and personal access tokens (classic) need the repo or security\_events scope to use this endpoint. If this endpoint is only used with public repositories, the token can use the public\_repo scope instead.
 Note
 
@@ -660,15 +671,15 @@ If delegated alert dismissal is enabled, resolving or reopening an alert also re
 
 ### HTTP response status codes
 
-* **200** - OK
+* **200** - The updated alert. This response omits metadata.
 
-* **400** - Bad request, resolution comment is invalid or the resolution was not changed.
+* **400** - The alert number is invalid, the resolution comment exceeds 280 characters, or another argument is invalid.
 
 * **403** - Delegated alert dismissal is enabled and the authenticated user is not a valid reviewer.
 
-* **404** - Repository is public, or secret scanning is disabled for the repository, or the resource is not found
+* **404** - Secret scanning is disabled for the repository, or the resource was not found.
 
-* **422** - State does not match the resolution or resolution comment, assignee does not have write access to the repository, or the requested validity change could not be applied to this alert
+* **422** - The state and resolution are inconsistent, a resolution comment was provided without a new resolution, the assignee is invalid, or the requested validity change cannot be applied.
 
 * **503** - Service unavailable
 
@@ -699,7 +710,7 @@ GET /repos/{owner}/{repo}/secret-scanning/alerts/{alert_number}/locations
 ```
 
 Lists all locations for a given secret scanning alert for an eligible repository.
-The authenticated user must be an administrator for the repository or for the organization that owns the repository to use this endpoint.
+The authenticated user must be a repository administrator, an organization owner or security manager, or have a custom role with permission to view secret scanning alerts.
 OAuth app tokens and personal access tokens (classic) need the repo or security\_events scope to use this endpoint. If this endpoint is only used with public repositories, the token can use the public\_repo scope instead.
 
 ### Parameters
@@ -732,7 +743,9 @@ OAuth app tokens and personal access tokens (classic) need the repo or security\
 
 * **200** - OK
 
-* **404** - Repository is public, or secret scanning is disabled for the repository, or the resource is not found
+* **400** - The alert number is invalid.
+
+* **404** - Secret scanning is disabled for the repository, or the resource was not found.
 
 * **503** - Service unavailable
 
@@ -891,6 +904,7 @@ GET /repos/{owner}/{repo}/secret-scanning/scan-history
 ```
 
 Lists the latest default incremental and backfill scans by type for a repository.
+Each custom pattern backfill appears as a single entry in custom\_pattern\_backfill\_scans with type set to mixed. Its status covers all scanned content types.
 Note
 
 This endpoint requires GitHub Advanced Security.

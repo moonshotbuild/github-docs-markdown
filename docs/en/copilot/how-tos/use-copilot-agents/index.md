@@ -31,6 +31,10 @@ Learn how to use GitHub Copilot agents.
 
   Learn how to request a code review from GitHub Copilot.
 
+* [Scan for secrets in an on-demand security review](/en/copilot/how-tos/use-copilot-agents/use-secret-scanning-in-security-review)
+
+  Find exposed credentials while reviewing code with Copilot CLI, Copilot app, Visual Studio Code Chat, or supported Copilot SDK integrations.
+
 * [Using dynamic workflows](/en/copilot/how-tos/use-copilot-agents/use-dynamic-workflows)
 
   Find, run, monitor, and resume dynamic workflows in GitHub Copilot CLI and the GitHub Copilot app.

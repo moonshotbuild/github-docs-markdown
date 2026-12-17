@@ -57,7 +57,7 @@ Copilot Fusion only adds model calls when a task warrants them. This means a str
 
 Copilot Fusion draws on a mix of models: versatile models for straightforward work, and models with stronger reasoning for harder problems. Reasoning effort and model choice are set per step. The model pool changes as new models become available and as GitHub evaluates which models perform best.
 
-While Copilot Fusion works, you can follow the progress of each step and the model being used. Intermediate drafts might be revised or discarded, so Copilot Fusion only shows you the final response.
+While Copilot Fusion works, you can follow the progress of each step and the model being used. The conversation timeline may display a preview response from a first pass. A preview isn't the final response and Copilot might revise or discard it.
 
 Copilot Fusion doesn't have a context window of its own. Each step runs within the context limits of the model running it. The context window shown for Copilot Fusion is a conservative value based on the smallest limits among the models it uses.
 

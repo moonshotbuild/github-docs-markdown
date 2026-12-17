@@ -703,6 +703,8 @@ Your GitHub App can make requests to the following REST endpoints with a user ac
 
 * [`GET /orgs/{org}/code-scanning/alerts`](/en/rest/code-scanning/code-scanning#list-code-scanning-alerts-for-an-organization)
 
+* [`POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes`](/en/rest/code-scanning/code-scanning#send-code-scanning-alerts-to-agentic-autofix)
+
 * [`GET /repos/{owner}/{repo}/code-scanning/ai-scan`](/en/rest/code-scanning/code-scanning#get-ai-scan-enablement-for-a-repository)
 
 * [`PATCH /repos/{owner}/{repo}/code-scanning/ai-scan`](/en/rest/code-scanning/code-scanning#update-ai-scan-enablement-for-a-repository)
@@ -1086,6 +1088,12 @@ Your GitHub App can make requests to the following REST endpoints with a user ac
 * [`PUT /repos/{owner}/{repo}/dependabot/secrets/{secret_name}`](/en/rest/dependabot/secrets#create-or-update-a-repository-secret)
 
 * [`DELETE /repos/{owner}/{repo}/dependabot/secrets/{secret_name}`](/en/rest/dependabot/secrets#delete-a-repository-secret)
+
+* [`POST /repos/{owner}/{repo}/dependabot/updates`](/en/rest/dependabot/updates#trigger-a-dependabot-version-update)
+
+* [`POST /repos/{owner}/{repo}/dependabot/updates/multi-ecosystem-groups/{group_name}`](/en/rest/dependabot/updates#trigger-dependabot-version-updates-for-a-multi-ecosystem-group)
+
+* [`GET /repos/{owner}/{repo}/dependabot/updates/{update_job_id}`](/en/rest/dependabot/updates#get-a-dependabot-version-update-job)
 
 ## dependency-graph
 
@@ -1842,6 +1850,16 @@ Your GitHub App can make requests to the following REST endpoints with a user ac
 * [`GET /repos/{owner}/{repo}/pulls/{pull_number}`](/en/rest/pulls/pulls#get-a-pull-request)
 
 * [`PATCH /repos/{owner}/{repo}/pulls/{pull_number}`](/en/rest/pulls/pulls#update-a-pull-request)
+
+* [`GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts`](/en/rest/pulls/artifacts#list-pull-request-artifacts)
+
+* [`GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}`](/en/rest/pulls/artifacts#get-a-pull-request-artifact)
+
+* [`PUT /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}`](/en/rest/pulls/artifacts#create-or-update-a-pull-request-artifact)
+
+* [`PATCH /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}`](/en/rest/pulls/artifacts#update-a-pull-request-artifact)
+
+* [`DELETE /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}`](/en/rest/pulls/artifacts#delete-a-pull-request-artifact)
 
 * [`GET /repos/{owner}/{repo}/pulls/{pull_number}/comments`](/en/rest/pulls/comments#list-review-comments-on-a-pull-request)
 

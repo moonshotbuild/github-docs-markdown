@@ -35,6 +35,10 @@ Govern how enterprise members can use Copilot across clients.
 
   Avoid overly restrictive configuration by overriding default settings for specific enterprise teams.
 
+* [Scoping and testing enterprise-managed settings with enterprise teams](/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/scope-and-test-settings-for-teams)
+
+  Apply managed settings to specific enterprise teams, and verify how changes affect users with different team memberships.
+
 * [Managing plugin marketplaces and plugins with enterprise-managed settings](/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/manage-plugin-marketplaces-and-plugins)
 
   Choose where enterprise members get customizations and distribute approved tools through shared plugin marketplaces.

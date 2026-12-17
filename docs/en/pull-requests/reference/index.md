@@ -57,6 +57,10 @@ Find detailed reference information on managing pull requests, including reviews
 
   Review pull requests to provide feedback, suggest changes, and ensure code quality before merging.
 
+* [Pull request artifacts](/en/pull-requests/reference/pull-request-artifacts)
+
+  Find availability, supported content types, and publishing options for pull request artifacts.
+
 * [Status checks](/en/pull-requests/reference/status-checks)
 
   Understand how status checks ensure commits meet repository conditions, assist pull request reviews, and manage validations like builds, tests, and deployments.

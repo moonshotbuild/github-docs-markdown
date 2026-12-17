@@ -19,27 +19,32 @@ Reference documentation for GraphQL schema types in the Code scanning category.
 
 ## CodeQualityParameters - object
 
-Choose which severity levels of code quality results should block pull request
-merges. When configured, a code quality analysis must be done on the pull
-request before the changes can be merged.
+Choose which severity levels of code quality findings block pull request merges.
+When Code Quality is enabled, merges wait for analysis to finish, and findings
+at or above the selected severity must be fixed or dismissed. If Code Quality
+isn't enabled on the repository, this rule has no effect.
 
 ### Fields for `CodeQualityParameters`
 
-* `severity` (CodeQualitySeverity!): The lowest severity level at which code quality reviews need to be resolved before commits can be merged.
+* `severity` (CodeQualitySeverity!): The lowest severity of code quality findings that must be fixed or dismissed
+before merging. "All" also includes findings without a severity.
 
 ## CodeQualityParametersInput - input object
 
-Choose which severity levels of code quality results should block pull request
-merges. When configured, a code quality analysis must be done on the pull
-request before the changes can be merged.
+Choose which severity levels of code quality findings block pull request merges.
+When Code Quality is enabled, merges wait for analysis to finish, and findings
+at or above the selected severity must be fixed or dismissed. If Code Quality
+isn't enabled on the repository, this rule has no effect.
 
 ### Input fields for `CodeQualityParametersInput`
 
-* `severity` (CodeQualitySeverity!): The lowest severity level at which code quality reviews need to be resolved before commits can be merged.
+* `severity` (CodeQualitySeverity!): The lowest severity of code quality findings that must be fixed or dismissed
+before merging. "All" also includes findings without a severity.
 
 ## CodeQualitySeverity - enum
 
-The lowest severity level at which code quality reviews need to be resolved before commits can be merged.
+The lowest severity of code quality findings that must be fixed or dismissed
+before merging. "All" also includes findings without a severity.
 
 ### Values for `CodeQualitySeverity`
 

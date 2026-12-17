@@ -19,6 +19,10 @@ Configure local sandboxing for your sessions in the GitHub Copilot app and Copil
 
 ## Links
 
+* [Inspecting and testing Copilot's work in a cloud sandbox](/en/copilot/how-tos/cloud-and-local-sandboxes/inspecting-and-testing-copilots-work-in-a-cloud-sandbox)
+
+  Access the cloud sandbox where Copilot works, so you can debug and test its changes like you would locally.
+
 * [Managing cloud sandboxes for your organization or enterprise](/en/copilot/how-tos/cloud-and-local-sandboxes/enabling-or-disabling-cloud-sandboxes-for-your-organization)
 
   Decide which members can use Copilot features that run in cloud sandboxes, and keep cloud sandbox spending under control.

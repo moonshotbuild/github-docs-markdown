@@ -34,7 +34,7 @@ When usage exceeds the included allowances for any Copilot plan, additional usag
 
 If you purchased Copilot Pro, Copilot Pro+, or Copilot Max through an in-app purchase on iOS or Android, you can't buy additional GitHub AI Credits through the app store. However, if your GitHub account has a payment method on file, additional paid usage beyond your included AI credits is billed to that payment method based on your budget settings.
 
-To avoid charges beyond your plan, create or edit a **Bundled AI credits budget**, set it to $0 USD, and enable **Stop usage when budget limit is reached**. See [Setting up budgets to control spending on metered products](/en/billing/how-tos/set-up-budgets#managing-budgets-for-your-personal-account).
+To avoid charges beyond your plan, create or edit an **AI credits budget**, set it to $0 USD, and enable **Stop usage when budget limit is reached**. See [Setting up budgets to control spending on metered products](/en/billing/how-tos/set-up-budgets#managing-budgets-for-your-personal-account).
 
 To manage all Copilot billing in one place, cancel your mobile subscription in the App Store or Google Play and re-subscribe on GitHub.com.
 
@@ -129,8 +129,6 @@ Anthropic models include a cache write cost in addition to cached input.
 |                   |                |             |              |                          |        |              |             |        |
 | Claude Sonnet 5.5 | GA             | Versatile   | Default      | Not applicable           |  $2.00 |        $0.10 |       $2.50 | $10.00 |
 |                   |                |             |              |                          |        |              |             |        |
-| Claude Fable 5    | GA             | Powerful    | Default      | Not applicable           | $10.00 |        $1.00 |      $12.50 | $50.00 |
-|                   |                |             |              |                          |        |              |             |        |
 | Claude Fable 5.1  | GA             | Powerful    | Default      | Not applicable           | $10.00 |        $0.25 |      $12.50 | $50.00 |
 |                   |                |             |              |                          |        |              |             |        |
 | Claude Fable 5.2  | GA             | Powerful    | Default      | Not applicable           |  $8.00 |        $0.20 |      $10.00 | $40.00 |
@@ -144,19 +142,15 @@ Anthropic models include a cache write cost in addition to cached input.
 
 <div class="table-nowrap-first-column" role="region" aria-label="Google model pricing" tabindex="0">
 
-| Model                                 | Release status | Category  | Tier    | Threshold (input tokens) | Input | Cached input | Output |
-| ------------------------------------- | -------------- | --------- | ------- | ------------------------ | ----: | -----------: | -----: |
-|                                       |                |           |         |                          |       |              |        |
-| Gemini 3.8 Flash[^gemini-flash-promo] | GA             | Versatile | Default | Not applicable           | $0.75 |       $0.075 |  $3.75 |
-|                                       |                |           |         |                          |       |              |        |
-| Gemini 4 Argon                        | GA             | Powerful  | Default | Not applicable           | $4.00 |        $0.20 | $20.00 |
-|                                       |                |           |         |                          |       |              |        |
-| Gemini 4 Carbon                       | GA             | Powerful  | Default | Not applicable           | $4.00 |        $0.20 | $20.00 |
-|                                       |                |           |         |                          |       |              |        |
-| Gemini 4 Hydrogen                     | GA             | Versatile | Default | Not applicable           | $1.50 |       $0.075 |  $7.50 |
-|                                       |                |           |         |                          |       |              |        |
-| Gemini 4 Neon                         | GA             | Versatile | Default | Not applicable           | $3.00 |        $0.15 | $15.00 |
-|                                       |                |           |         |                          |       |              |        |
+| Model             | Release status | Category  | Tier    | Threshold (input tokens) | Input | Cached input | Output |
+| ----------------- | -------------- | --------- | ------- | ------------------------ | ----: | -----------: | -----: |
+|                   |                |           |         |                          |       |              |        |
+| Gemini 4 Carbon   | GA             | Powerful  | Default | Not applicable           | $4.00 |        $0.20 | $20.00 |
+|                   |                |           |         |                          |       |              |        |
+| Gemini 4 Hydrogen | GA             | Versatile | Default | Not applicable           | $1.50 |       $0.075 |  $7.50 |
+|                   |                |           |         |                          |       |              |        |
+| Gemini 4 Neon     | GA             | Versatile | Default | Not applicable           | $3.00 |        $0.15 | $15.00 |
+|                   |                |           |         |                          |       |              |        |
 
 </div>
 
@@ -199,10 +193,6 @@ Anthropic models include a cache write cost in addition to cached input.
 |          |                |           |              |                          |       |              |        |
 | Grok 4.5 | GA             | Versatile | Long context | > 200K                   | $4.00 |        $1.00 | $12.00 |
 |          |                |           |              |                          |       |              |        |
-| Grok 4.6 | GA             | Versatile | Default      | ≤ 200K                   | $2.00 |        $0.50 |  $6.00 |
-|          |                |           |              |                          |       |              |        |
-| Grok 4.6 | GA             | Versatile | Long context | > 200K                   | $4.00 |        $1.00 | $12.00 |
-|          |                |           |              |                          |       |              |        |
 | Grok 4.7 | GA             | Versatile | Default      | ≤ 200K                   | $2.00 |        $0.50 |  $6.00 |
 |          |                |           |              |                          |       |              |        |
 | Grok 4.7 | GA             | Versatile | Long context | > 200K                   | $4.00 |        $1.00 | $12.00 |
@@ -214,11 +204,13 @@ Anthropic models include a cache write cost in addition to cached input.
 
 <div class="table-nowrap-first-column" role="region" aria-label="Moonshot AI model pricing" tabindex="0">
 
-| Model   | Release status | Category | Input | Cached input | Output |
-| ------- | -------------- | -------- | ----: | -----------: | -----: |
-|         |                |          |       |              |        |
-| Kimi K3 | GA             | Powerful | $3.00 |        $0.30 | $15.00 |
-|         |                |          |       |              |        |
+| Model         | Release status | Category | Input | Cached input | Output |
+| ------------- | -------------- | -------- | ----: | -----------: | -----: |
+|               |                |          |       |              |        |
+| Kimi K3       | GA             | Powerful | $3.00 |        $0.30 | $15.00 |
+|               |                |          |       |              |        |
+| Kimi K3.1 Pro | GA             | Powerful | $2.00 |        $0.20 | $10.00 |
+|               |                |          |       |              |        |
 
 </div>
 
@@ -258,6 +250,8 @@ These figures are estimates only. Consumption generally increases with pull requ
 
 If you choose Adaptive as the review effort level, Copilot selects Lite, Balanced, or Max within the configured maximum review effort. Estimated consumption varies depending on the effort level selected.
 
+If you enable Secret Protection AI Scan for Copilot code review, the secret scanning component consumes additional Secret Protection AI credits. For an estimate, see [Agentic code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-secret-detection-consumption).
+
 GitHub Actions minutes are attributed to the repository, and from there to the enterprise or cost center where applicable. For requests associated with organization members who have paid Copilot licenses, AI credits are charged to the member or organization, depending on how the **Choose how members with a Copilot license are billed** policy is configured.
 
 If the person associated with a review does not have a Copilot seat, usage is billed to the enterprise or cost center instead. For pull requests authored by Copilot cloud agent, usage is attributed first to the human co-author associated with the change. If the co-author cannot be billed, usage is billed directly to the organization. For pull requests authored by other bots, or when a bot requests the review, usage is also billed directly to the organization. These pull requests are eligible for agentic review.
@@ -270,8 +264,6 @@ You can view your current GitHub Actions usage for Copilot code review in the fo
 ## Model multipliers for annual Copilot Pro and Copilot Pro+ subscribers
 
 Copilot Pro and Copilot Pro+ subscribers on **existing annual billing plans** using the **request-based billing** model have different model multipliers. See [Model multipliers for annual plans on request-based billing (legacy)](/en/copilot/reference/copilot-billing/request-based-billing-legacy/model-multipliers-for-annual-plans).
-
-[^gemini-flash-promo]: Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026.
 
 <!-- expires 2027-05-17 -->
 

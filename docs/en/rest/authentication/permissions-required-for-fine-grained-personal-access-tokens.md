@@ -93,11 +93,11 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `DELETE /orgs/{org}/interaction-limits` | write | PAT | ✗ |
 | `GET /orgs/{org}/interaction-limits/pulls/creation-cap` | write | PAT | ✗ |
 | `PATCH /orgs/{org}/interaction-limits/pulls/creation-cap` | write | PAT | ✗ |
-| `GET /orgs/{org}/rulesets` | write | PAT | ✗ |
+| `GET /orgs/{org}/rulesets` | write | PAT | ✓ |
 | `POST /orgs/{org}/rulesets` | write | PAT | ✗ |
 | `GET /orgs/{org}/rulesets/rule-suites` | write | PAT | ✓ |
 | `GET /orgs/{org}/rulesets/rule-suites/{rule_suite_id}` | write | PAT | ✓ |
-| `GET /orgs/{org}/rulesets/{ruleset_id}` | write | PAT | ✗ |
+| `GET /orgs/{org}/rulesets/{ruleset_id}` | write | PAT | ✓ |
 | `PUT /orgs/{org}/rulesets/{ruleset_id}` | write | PAT | ✗ |
 | `DELETE /orgs/{org}/rulesets/{ruleset_id}` | write | PAT | ✗ |
 | `GET /orgs/{org}/rulesets/{ruleset_id}/history` | write | PAT | ✗ |
@@ -830,6 +830,7 @@ Some endpoints require more than one permission. Other endpoints work with any o
 
 | Endpoint | Access | Tokens | Additional Permissions |
 |----------|--------|--------|------------------------|
+| `POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes` | write | PAT | ✓ |
 | `PATCH /repos/{owner}/{repo}/code-scanning/alerts/{alert_number}` | write | PAT | ✗ |
 | `POST /repos/{owner}/{repo}/code-scanning/alerts/{alert_number}/autofix` | write | PAT | ✗ |
 | `DELETE /repos/{owner}/{repo}/code-scanning/analyses/{analysis_id}` | write | PAT | ✗ |
@@ -904,6 +905,7 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | Endpoint | Access | Tokens | Additional Permissions |
 |----------|--------|--------|------------------------|
 | `POST /repos/{owner}/{repo}/branches/{branch}/rename` | write | PAT | ✗ |
+| `POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes` | write | PAT | ✓ |
 | `POST /repos/{owner}/{repo}/code-scanning/alerts/{alert_number}/autofix/commits` | write | PAT | ✗ |
 | `DELETE /repos/{owner}/{repo}/code-scanning/codeql/databases/{language}` | write | PAT | ✗ |
 | `POST /repos/{owner}/{repo}/code-scanning/codeql/variant-analyses` | write | PAT | ✗ |
@@ -915,6 +917,9 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `PUT /repos/{owner}/{repo}/contents/{path}` | write | PAT | ✓ |
 | `DELETE /repos/{owner}/{repo}/contents/{path}` | write | PAT | ✓ |
 | `DELETE /repos/{owner}/{repo}/contents/{path}` | write | PAT | ✓ |
+| `POST /repos/{owner}/{repo}/dependabot/updates` | write | PAT | ✗ |
+| `POST /repos/{owner}/{repo}/dependabot/updates/multi-ecosystem-groups/{group_name}` | write | PAT | ✗ |
+| `GET /repos/{owner}/{repo}/dependabot/updates/{update_job_id}` | write | PAT | ✗ |
 | `POST /repos/{owner}/{repo}/dependency-graph/snapshots` | write | PAT | ✗ |
 | `POST /repos/{owner}/{repo}/dispatches` | write | PAT | ✗ |
 | `POST /repos/{owner}/{repo}/git/blobs` | write | PAT | ✗ |
@@ -1220,6 +1225,9 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `POST /repos/{owner}/{repo}/pulls/comments/{comment_id}/reactions` | write | PAT | ✗ |
 | `DELETE /repos/{owner}/{repo}/pulls/comments/{comment_id}/reactions/{reaction_id}` | write | PAT | ✗ |
 | `PATCH /repos/{owner}/{repo}/pulls/{pull_number}` | write | PAT | ✗ |
+| `PUT /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}` | write | PAT | ✗ |
+| `PATCH /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}` | write | PAT | ✗ |
+| `DELETE /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}` | write | PAT | ✗ |
 | `POST /repos/{owner}/{repo}/pulls/{pull_number}/comments` | write | PAT | ✗ |
 | `POST /repos/{owner}/{repo}/pulls/{pull_number}/comments/{comment_id}/replies` | write | PAT | ✗ |
 | `POST /repos/{owner}/{repo}/pulls/{pull_number}/copilot-code-review` | write | PAT | ✗ |
@@ -1259,6 +1267,8 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /repos/{owner}/{repo}/pulls/comments/{comment_id}` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/pulls/comments/{comment_id}/reactions` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/pulls/{pull_number}` | read | PAT | ✓ |
+| `GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts` | read | PAT | ✗ |
+| `GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/pulls/{pull_number}/comments` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/pulls/{pull_number}/commits` | read | PAT | ✗ |
 | `GET /repos/{owner}/{repo}/pulls/{pull_number}/files` | read | PAT | ✗ |

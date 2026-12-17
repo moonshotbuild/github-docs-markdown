@@ -78,5 +78,16 @@ Commits made in a fork will not count toward your contributions. To make them co
 
 ## Next steps
 
+If commits in public or private repositories are still missing or undercounted after more than 24 hours, confirm that they meet the contribution criteria for commits. For more information, see [Profile contributions reference](/en/account-and-profile/reference/profile-contributions-reference#contribution-criteria-for-commits).
+
+Depending on the support options available to your account, GitHub Support may be able to investigate or rebuild your contribution data. For more information about your options, see [About GitHub Support](/en/support/learning-about-github-support/about-github-support).
+
+If your contribution data is rebuilt:
+
+1. Allow up to 24 hours, then recheck the affected dates on your profile's contributions graph.
+2. If contributions are still missing or undercounted, follow up through the support options available to your account.
+
+## Further reading
+
 * [Profile contributions reference](/en/account-and-profile/reference/profile-contributions-reference)
 * [Viewing contributions on your profile](/en/account-and-profile/how-tos/contribution-settings/viewing-contributions-on-your-profile)

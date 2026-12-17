@@ -25,7 +25,7 @@ Interpret and validate GitHub Copilot usage metrics with guidance on data reconc
 
 * [Coverage and requirements for Copilot usage metrics](/en/copilot/reference/copilot-usage-metrics/usage-metrics-coverage)
 
-  Check which activity Copilot usage metrics include and which IDE versions are required for detailed reporting.
+  Check which activity Copilot usage metrics include and which client versions are required for detailed reporting.
 
 * [Copilot AI adoption phases](/en/copilot/reference/copilot-usage-metrics/ai-adoption-phases)
 

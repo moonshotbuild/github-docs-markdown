@@ -342,6 +342,72 @@ Array of objects:
   * **Simple User** (see above)
 * `assignees`: array of `Simple User` (see above)
 
+## Send code scanning alerts to agentic autofix
+
+```
+POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes
+```
+
+Starts a single agentic autofix session that attempts to fix all of the given code scanning alerts together, in the same way as selecting multiple alerts and assigning them to Copilot from the alert list. You can send up to 25 alerts in a single request.
+The session runs asynchronously. A successful response means that the session was queued, not that the alerts have been fixed.
+Users must have write access to the repository and permission to manage code scanning alerts. GitHub App tokens and fine-grained personal access tokens require write access to both the "Contents" and "Code scanning alerts" repository permissions.
+OAuth app tokens and personal access tokens (classic) need the repo scope to use this endpoint with private or public repositories, or the public\_repo scope to use this endpoint with only public repositories.
+
+### Parameters
+
+#### Headers
+
+* **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+* **`owner`** (string) (required)
+  The account owner of the repository. The name is not case sensitive.
+
+* **`repo`** (string) (required)
+  The name of the repository without the `.git` extension. The name is not case sensitive.
+
+#### Body parameters
+
+* **`alert_numbers`** (array of integers) (required)
+  The numbers of the code scanning alerts to fix in a single agentic autofix session.
+
+### HTTP response status codes
+
+* **202** - The agentic autofix session was queued.
+
+* **400** - Bad Request
+
+* **403** - Response if the repository is archived or if GitHub Advanced Security is not enabled for this repository
+
+* **404** - Resource not found
+
+* **422** - Validation failed, or the endpoint has been spammed.
+
+* **503** - Service unavailable
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X POST \
+  https://api.github.com/repos/OWNER/REPO/code-scanning/agentic-autofixes \
+  -d '{
+  "alert_numbers": [
+    1,
+    3,
+    5
+  ]
+}'
+```
+
+**Response schema (Status: 202):**
+
 ## Get AI Scan enablement for a repository
 
 ```

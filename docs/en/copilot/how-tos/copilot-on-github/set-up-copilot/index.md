@@ -33,6 +33,10 @@ Enable GitHub Copilot and configure features on GitHub.
 
   Set up Copilot to review pull requests.
 
+* [Enabling Agent Merge automatically with pull request policies](/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-agent-merge)
+
+  Keep pull requests across your repositories ready to merge, without each contributor having to turn on Agent Merge.
+
 * [Configuring runners for GitHub Copilot code review](/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-runners)
 
   Use self-hosted runners or larger GitHub-hosted runners for Copilot code review.

@@ -30,7 +30,7 @@ To access the dashboard and export NDJSON reports, see [Viewing the Copilot usag
 For related information, see:
 
 * Guidance on what the metrics suggest and how to act on them: [Interpreting usage and adoption metrics for GitHub Copilot](/en/copilot/reference/copilot-usage-metrics/interpret-copilot-metrics).
-* Supported IDEs and data collection requirements: [Coverage and requirements for Copilot usage metrics](/en/copilot/reference/copilot-usage-metrics/usage-metrics-coverage).
+* Supported clients and data collection requirements: [Coverage and requirements for Copilot usage metrics](/en/copilot/reference/copilot-usage-metrics/usage-metrics-coverage).
 * Repository-level dashboard metrics, including pull request activity and Copilot code review outcomes: [Repository insights metrics](/en/copilot/reference/copilot-usage-metrics/repository-insights-metrics).
 * AI adoption phase definitions and classification rules: [Copilot AI adoption phases](/en/copilot/reference/copilot-usage-metrics/ai-adoption-phases).
 * API report and NDJSON export fields: [Copilot usage metrics API and export fields](/en/copilot/reference/copilot-usage-metrics/metrics-api-fields). Dashboard labels don't always match API field names, and some metrics are available only in one source.

@@ -27,6 +27,10 @@ Review, comment, approve, and manage pull requests effectively to incorporate fe
 
   Review commits, file changes, and diffs in pull requests to provide feedback, approve changes, or request updates before merging.
 
+* [Adding artifacts to a pull request](/en/pull-requests/how-tos/review-pull-requests/adding-artifacts-to-a-pull-request)
+
+  Give reviewers a dedicated place to find demos, analysis, and other evidence about a change.
+
 * [Reviewing stacked pull requests](/en/pull-requests/how-tos/review-pull-requests/reviewing-stacked-pull-requests)
 
   Address review feedback on a pull request anywhere in a stack and cascade your changes through the rest of the stack.

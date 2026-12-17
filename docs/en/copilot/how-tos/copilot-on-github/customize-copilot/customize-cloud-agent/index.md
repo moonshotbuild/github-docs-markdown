@@ -51,6 +51,10 @@ Create specialized agents with tailored expertise and extend their capabilities 
 
   Securely pass secrets and variables to Copilot cloud agent so it can access private resources and configure MCP servers.
 
+* [Connecting Copilot cloud sandboxes to your private network](/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/connect-to-a-private-network)
+
+  Let Copilot reach internal package registries, staging environments, and other private resources from a cloud sandbox, with access limited by your Tailscale grants.
+
 * [Testing and releasing custom agents in your organization or enterprise](/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/test-custom-agents)
 
   Ensure your custom agents are performant and compliant before releasing them to your company.

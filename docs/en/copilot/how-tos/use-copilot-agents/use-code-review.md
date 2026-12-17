@@ -23,13 +23,15 @@ Learn how to request a code review from GitHub Copilot.
 
 GitHub Copilot can review your code and provide feedback. Where possible, Copilot's feedback includes suggested changes which you can apply with a couple of clicks.
 
-For a full introduction to GitHub Copilot code review, see [GitHub Copilot code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review).
+For a full introduction to GitHub Copilot code review, see [Agentic code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review).
 
 Copilot code review uses GitHub Actions to run agentic capabilities. For more information, see [Agentic capabilities for Copilot code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#usage-of-github-actions-runners-for-agentic-capabilities-in-code-review).
 
 <div class="ghd-tool webui">
 
 Copilot code review is also available for organization members without a Copilot license, when enabled by an enterprise administrator or organization owner. See [Copilot code review for organization members without a Copilot license](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#copilot-code-review-without-a-copilot-license).
+
+To enable secret scanning during pull request reviews, see [Configuring code review by GitHub Copilot](/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review#enabling-secret-protection-ai-scan).
 
 ## Using Copilot code review
 
@@ -88,15 +90,13 @@ With review effort levels, you can choose the level of thoroughness of Copilot's
 * **Balanced**: Deeper analysis of complex logic, security-sensitive code, and cross-service changes, using a higher-reasoning model.
 * **Max**: The highest-effort review. Uses multiple high-reasoning models for the most intensive review of pull requests that require the most scrutiny.
 
-Alternatively, you can select **Adaptive** to let Copilot choose Lite, Balanced, or Max based on the complexity and risk of your pull request. Adaptive never picks a level above the maximum review effort level set for your enterprise, organization, or repository. Unless you set a different default, the review effort level defaults to Balanced, not Adaptive.
+Alternatively, you can select **Adaptive** to let Copilot choose Lite, Balanced, or Max based on the complexity and risk of your pull request. Adaptive never picks a level above the maximum review effort level set for your enterprise, organization, or repository. Unless you set a different default, the review effort level defaults to Balanced.
 
-> [!NOTE] Adaptive is currently in public preview and subject to change.
-
-Higher effort levels consume more AI credits. As a rough guide, a review costs approximately $0.25 USD on average with Lite, $1.50 USD with Balanced, and $10 USD with Max. Actual costs vary by review, depending on factors such as pull request size. For estimated ranges, see [GitHub Copilot code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-consumption).
+Higher effort levels consume more AI credits. As a rough guide, a review costs approximately $0.25 USD on average with Lite, $1.50 USD with Balanced, and $10 USD with Max. Actual costs vary by review, depending on factors such as pull request size. For estimated ranges, see [Agentic code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-consumption).
 
 You can select Copilot review effort in the pull request before you request a review from Copilot, under the **Reviewers** section where Copilot appears as a reviewer. You can also set a default Copilot review effort, or set Adaptive as the default, in your settings. Organization owners and repository administrators can set a default Copilot review effort for automatic reviews.
 
-For more information, see [GitHub Copilot code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#review-effort-level).
+For more information, see [Agentic code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#review-effort-level).
 
 ## Pull request approvals from Copilot
 

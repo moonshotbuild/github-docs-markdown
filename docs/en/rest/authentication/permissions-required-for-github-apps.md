@@ -122,11 +122,11 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `DELETE /orgs/{org}/interaction-limits` | write | UAT, IAT | ✗ |
 | `GET /orgs/{org}/interaction-limits/pulls/creation-cap` | write | UAT, IAT | ✗ |
 | `PATCH /orgs/{org}/interaction-limits/pulls/creation-cap` | write | UAT, IAT | ✗ |
-| `GET /orgs/{org}/rulesets` | write | UAT, IAT | ✗ |
+| `GET /orgs/{org}/rulesets` | write | UAT, IAT | ✓ |
 | `POST /orgs/{org}/rulesets` | write | UAT, IAT | ✗ |
 | `GET /orgs/{org}/rulesets/rule-suites` | write | UAT, IAT | ✓ |
 | `GET /orgs/{org}/rulesets/rule-suites/{rule_suite_id}` | write | UAT, IAT | ✓ |
-| `GET /orgs/{org}/rulesets/{ruleset_id}` | write | UAT, IAT | ✗ |
+| `GET /orgs/{org}/rulesets/{ruleset_id}` | write | UAT, IAT | ✓ |
 | `PUT /orgs/{org}/rulesets/{ruleset_id}` | write | UAT, IAT | ✗ |
 | `DELETE /orgs/{org}/rulesets/{ruleset_id}` | write | UAT, IAT | ✗ |
 | `GET /orgs/{org}/rulesets/{ruleset_id}/history` | write | UAT, IAT | ✗ |
@@ -536,8 +536,10 @@ Some endpoints require more than one permission. Other endpoints work with any o
 
 | Endpoint | Access | Tokens | Additional Permissions |
 |----------|--------|--------|------------------------|
+| `GET /orgs/{org}/rulesets` | read | UAT, IAT | ✓ |
 | `GET /orgs/{org}/rulesets/rule-suites` | read | UAT, IAT | ✓ |
 | `GET /orgs/{org}/rulesets/rule-suites/{rule_suite_id}` | read | UAT, IAT | ✓ |
+| `GET /orgs/{org}/rulesets/{ruleset_id}` | read | UAT, IAT | ✓ |
 
 ## Organization permissions for "Secrets"
 
@@ -907,6 +909,7 @@ Some endpoints require more than one permission. Other endpoints work with any o
 
 | Endpoint | Access | Tokens | Additional Permissions |
 |----------|--------|--------|------------------------|
+| `POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes` | write | UAT, IAT | ✓ |
 | `PATCH /repos/{owner}/{repo}/code-scanning/alerts/{alert_number}` | write | UAT, IAT | ✗ |
 | `POST /repos/{owner}/{repo}/code-scanning/alerts/{alert_number}/autofix` | write | UAT, IAT | ✗ |
 | `DELETE /repos/{owner}/{repo}/code-scanning/analyses/{analysis_id}` | write | UAT, IAT | ✗ |
@@ -981,6 +984,7 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | Endpoint | Access | Tokens | Additional Permissions |
 |----------|--------|--------|------------------------|
 | `POST /repos/{owner}/{repo}/branches/{branch}/rename` | write | UAT, IAT | ✗ |
+| `POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes` | write | UAT, IAT | ✓ |
 | `POST /repos/{owner}/{repo}/code-scanning/alerts/{alert_number}/autofix/commits` | write | UAT, IAT | ✗ |
 | `DELETE /repos/{owner}/{repo}/code-scanning/codeql/databases/{language}` | write | UAT, IAT | ✗ |
 | `POST /repos/{owner}/{repo}/code-scanning/codeql/variant-analyses` | write | UAT, IAT | ✗ |
@@ -992,6 +996,9 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `PUT /repos/{owner}/{repo}/contents/{path}` | write | UAT, IAT | ✓ |
 | `DELETE /repos/{owner}/{repo}/contents/{path}` | write | UAT, IAT | ✓ |
 | `DELETE /repos/{owner}/{repo}/contents/{path}` | write | UAT, IAT | ✓ |
+| `POST /repos/{owner}/{repo}/dependabot/updates` | write | UAT, IAT | ✗ |
+| `POST /repos/{owner}/{repo}/dependabot/updates/multi-ecosystem-groups/{group_name}` | write | UAT, IAT | ✗ |
+| `GET /repos/{owner}/{repo}/dependabot/updates/{update_job_id}` | write | UAT, IAT | ✗ |
 | `POST /repos/{owner}/{repo}/dependency-graph/snapshots` | write | UAT, IAT | ✗ |
 | `POST /repos/{owner}/{repo}/dispatches` | write | UAT, IAT | ✗ |
 | `POST /repos/{owner}/{repo}/git/blobs` | write | UAT, IAT | ✗ |
@@ -1299,6 +1306,9 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `POST /repos/{owner}/{repo}/pulls/comments/{comment_id}/reactions` | write | UAT, IAT | ✗ |
 | `DELETE /repos/{owner}/{repo}/pulls/comments/{comment_id}/reactions/{reaction_id}` | write | UAT, IAT | ✗ |
 | `PATCH /repos/{owner}/{repo}/pulls/{pull_number}` | write | UAT, IAT | ✗ |
+| `PUT /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}` | write | UAT, IAT | ✗ |
+| `PATCH /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}` | write | UAT, IAT | ✗ |
+| `DELETE /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}` | write | UAT, IAT | ✗ |
 | `POST /repos/{owner}/{repo}/pulls/{pull_number}/comments` | write | UAT, IAT | ✗ |
 | `POST /repos/{owner}/{repo}/pulls/{pull_number}/comments/{comment_id}/replies` | write | UAT, IAT | ✗ |
 | `POST /repos/{owner}/{repo}/pulls/{pull_number}/copilot-code-review` | write | UAT, IAT | ✗ |
@@ -1338,6 +1348,8 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `GET /repos/{owner}/{repo}/pulls/comments/{comment_id}` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/pulls/comments/{comment_id}/reactions` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/pulls/{pull_number}` | read | UAT, IAT | ✓ |
+| `GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts` | read | UAT, IAT | ✗ |
+| `GET /repos/{owner}/{repo}/pulls/{pull_number}/artifacts/{identifier}` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/pulls/{pull_number}/comments` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/pulls/{pull_number}/commits` | read | UAT, IAT | ✗ |
 | `GET /repos/{owner}/{repo}/pulls/{pull_number}/files` | read | UAT, IAT | ✗ |

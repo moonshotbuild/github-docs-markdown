@@ -45,6 +45,8 @@ Thorough reviews go beyond reading the diff top to bottom. GitHub gives you tool
 
 * **Assess security and dependencies.** Dependency review shows how a pull request changes dependencies and whether it introduces known vulnerabilities, and code scanning surfaces alerts on the proposed changes.
 
+* **Check the Artifacts tab** for supporting evidence and confirm which commit an artifact describes before relying on its conclusions. Pull request artifacts are in public preview. See [Adding artifacts to a pull request](/en/pull-requests/how-tos/review-pull-requests/adding-artifacts-to-a-pull-request#viewing-artifacts).
+
 * **Automate reviews with Copilot.** Copilot can perform automated code reviews on a pull request, comment on specific lines, and suggest changes, helping you catch common issues before a human reviewer looks at the code.
 
 ## Further reading
@@ -53,4 +55,4 @@ Thorough reviews go beyond reading the diff top to bottom. GitHub gives you tool
 
 * [Reviewing dependency changes in a pull request](/en/pull-requests/how-tos/review-pull-requests/reviewing-dependency-changes-in-a-pull-request)
 
-* [GitHub Copilot code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review).
+* [Agentic code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review).

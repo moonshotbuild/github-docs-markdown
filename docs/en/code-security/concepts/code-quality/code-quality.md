@@ -34,7 +34,7 @@ Code Quality analyzes your code with deterministic CodeQL rules and AI-powered a
 Administrators can also review findings across repositories in security overview. They can see current quality posture across the organization, review how open findings have changed over time, and identify which repositories need attention. See [Exploring GitHub Code Quality results in your organization](/en/code-security/how-tos/maintain-quality-code/explore-code-quality).
 
 > [!NOTE]
-> On pull requests, Code Quality posts rules-based CodeQL findings only. If you also want AI-powered reviews of your pull requests, you can enable GitHub Copilot code review separately. See [GitHub Copilot code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review).
+> On pull requests, Code Quality posts rules-based CodeQL findings only. If you also want AI-powered reviews of your pull requests, you can enable GitHub Copilot code review separately. See [Agentic code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review).
 
 ### Supported languages
 

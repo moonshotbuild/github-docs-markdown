@@ -185,6 +185,10 @@ Learn to use and manage the repositories that allow you to store and collaborate
 
   You can add a CITATION file to your repository to help users correctly cite your software.
 
+* [About .github directories and repositories](/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-dot-github-directories-and-repositories)
+
+  Configure repository features and share selected defaults across repositories by using `.github` locations.
+
 * [Disabling issues](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-issues)
 
   You may wish to turn issues off for your repository if you do not accept contributions or bug reports.

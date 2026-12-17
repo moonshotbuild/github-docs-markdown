@@ -36,8 +36,9 @@ Create a repository for the marketplace. You can start with the [plugin marketpl
 1. Add a `marketplace.json` catalog file to `.github/plugin/`.
 2. Add each plugin directory at the path listed by its `source` field. For example, if the source is `./plugins/frontend-design`, add the `frontend-design` directory under `plugins/` in the repository.
 3. Add a stable, kebab-case value for the marketplace's `name`.
-4. Update `.github/CODEOWNERS`, contribution instructions, and issue and pull request templates to match how you want to maintain the marketplace.
-5. If you use the starter template, follow its README to run `npm run verify`. The template describes this command as checking the catalog, manifests, tests, and evaluation coverage. Keep its `.github/workflows/validate.yml` workflow enabled to run model-free checks on pull requests and pushes. Check the current README and workflow because template checks can change.
+4. If people will use the marketplace in Copilot CLI, include an `owner` object with a `name` in the catalog.
+5. Update `.github/CODEOWNERS`, contribution instructions, and issue and pull request templates to match how you want to maintain the marketplace.
+6. If you use the starter template, follow its README to run `npm run verify`. The template describes this command as checking the catalog, manifests, tests, and evaluation coverage. Keep its `.github/workflows/validate.yml` workflow enabled to run model-free checks on pull requests and pushes. Check the current README and workflow because template checks can change.
 
 The `marketplace.json` file is the required marketplace catalog. It provides marketplace metadata and lists plugins. The top-level `plugins` field is an array of plugin entries with metadata such as each plugin's name, description, version, and source. For a sample catalog, see [`marketplace.json` in `github/awesome-copilot`](https://github.com/github/awesome-copilot/blob/main/.github/plugin/marketplace.json?utm_source=create-share-plugin-marketplace-awesome-demo\&utm_medium=docs\&utm_campaign=universe-2026).
 
@@ -49,7 +50,9 @@ Review plugin changes as shared agent infrastructure. Test the plugin behavior b
 
 ## Share the marketplace
 
-People who add the marketplace or receive its plugins need read access to the repository and must be signed in to GitHub in their client. For a private marketplace, host it in your organization and grant access to its users. Organization membership alone does not guarantee access to a private repository.
+People who add the marketplace or receive its plugins need read access to the repository. Sign-in requirements depend on the client. For example, Copilot CLI can fetch a public marketplace with Git without requiring you to sign in to GitHub in the CLI.
+
+For a private marketplace, host it in your organization and grant access to its users. Organization membership alone does not guarantee access to a private repository.
 
 After publishing the repository, share its URL with people who need to add it to a client. You can also make plugins available through shared settings:
 

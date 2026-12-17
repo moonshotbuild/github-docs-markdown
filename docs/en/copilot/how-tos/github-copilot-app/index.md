@@ -57,11 +57,15 @@ A desktop application for agent-driven development that brings parallel workstre
 
 * [Using the GitHub Copilot app to interact with desktop applications](/en/copilot/how-tos/github-copilot-app/computer-use)
 
-  With computer use, allow Copilot to interact with local desktop applications from the GitHub Copilot app.
+  With computer use, allow Copilot to interact with desktop applications from the GitHub Copilot app, on your computer or in a cloud session.
 
 * [Working with canvas extensions in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions)
 
   Find or create a canvas for working with an agent in the GitHub Copilot app.
+
+* [Requesting an agentic code review in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/agentic-code-review)
+
+  Use `/review` in an active session to get feedback on your code changes.
 
 * [Viewing and fixing security alerts in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/view-and-fix-security-alerts)
 

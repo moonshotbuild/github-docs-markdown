@@ -23,7 +23,7 @@ You can customize your repository, enable or disable optional features for your 
 
 * [Customizing your repository](/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository)
 
-  You can choose the way your repository appears by customizing your repository.
+  You can customize your repository's appearance and configure how people and tools work with it.
 
 * [Enabling features for your repository](/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository)
 

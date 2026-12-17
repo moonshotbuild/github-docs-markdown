@@ -127,9 +127,9 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 
   Use Copilot agents to investigate complex questions across code, repositories, and the web, then produce detailed findings with citations.
 
-* [GitHub Copilot code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
+* [Agentic code review](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)
 
-  Copilot reviews your pull requests, identifies issues, and suggests fixes you can apply in a couple of clicks.
+  Use GitHub Copilot for agentic code review locally or in the cloud to identify issues and suggest fixes you can apply directly to your work.
 
 * [Copilot automations](/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations)
 
@@ -391,6 +391,10 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 
   Set up Copilot to review pull requests.
 
+* [Enabling Agent Merge automatically with pull request policies](/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-agent-merge)
+
+  Keep pull requests across your repositories ready to merge, without each contributor having to turn on Agent Merge.
+
 * [Configuring runners for GitHub Copilot code review](/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-runners)
 
   Use self-hosted runners or larger GitHub-hosted runners for Copilot code review.
@@ -450,6 +454,10 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 * [Configure secrets and variables for Copilot cloud agent](/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/configure-secrets-and-variables)
 
   Securely pass secrets and variables to Copilot cloud agent so it can access private resources and configure MCP servers.
+
+* [Connecting Copilot cloud sandboxes to your private network](/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/connect-to-a-private-network)
+
+  Let Copilot reach internal package registries, staging environments, and other private resources from a cloud sandbox, with access limited by your Tailscale grants.
 
 * [Testing and releasing custom agents in your organization or enterprise](/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/test-custom-agents)
 
@@ -513,7 +521,7 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 
 * [Getting pull requests ready to merge with Agent Merge](/en/copilot/how-tos/copilot-on-github/use-copilot-agents/watch-and-fix-pull-requests)
 
-  Let Copilot watch your pull requests, and fix failed workflows and merge conflicts, while you focus on other work.
+  Let Copilot watch your pull requests, and fix failed workflows, merge conflicts, and review feedback, while you focus on other work.
 
 * [Installing the GitHub Copilot extension in your environment](/en/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension)
 
@@ -606,6 +614,10 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 * [Using custom agents in your IDE](/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-custom-agents)
 
   You can create specialized agents with tailored expertise for specific development tasks, and invoke them from chat in your IDE.
+
+* [Requesting an agentic code review in your IDE](/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/agentic-code-review)
+
+  Use the `/review` command in agent mode to get feedback on code changes without leaving your IDE.
 
 * [Using GitHub Copilot in your IDE to interact with your browser](/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/browser-use)
 
@@ -751,6 +763,10 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 
   Run Copilot CLI in a GitHub Actions workflow using the built-in `GITHUB_TOKEN`, without a personal access token.
 
+* [Inspecting and testing Copilot's work in a cloud sandbox](/en/copilot/how-tos/cloud-and-local-sandboxes/inspecting-and-testing-copilots-work-in-a-cloud-sandbox)
+
+  Access the cloud sandbox where Copilot works, so you can debug and test its changes like you would locally.
+
 * [Using local sandboxing](/en/copilot/how-tos/cloud-and-local-sandboxes/using-local-sandboxing)
 
   Enable local sandboxing to restrict what Copilot can access on your machine in Copilot CLI or VS Code.
@@ -785,11 +801,15 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 
 * [Using the GitHub Copilot app to interact with desktop applications](/en/copilot/how-tos/github-copilot-app/computer-use)
 
-  With computer use, allow Copilot to interact with local desktop applications from the GitHub Copilot app.
+  With computer use, allow Copilot to interact with desktop applications from the GitHub Copilot app, on your computer or in a cloud session.
 
 * [Working with canvas extensions in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/working-with-canvas-extensions)
 
   Find or create a canvas for working with an agent in the GitHub Copilot app.
+
+* [Requesting an agentic code review in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/agentic-code-review)
+
+  Use `/review` in an active session to get feedback on your code changes.
 
 * [Viewing and fixing security alerts in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/view-and-fix-security-alerts)
 
@@ -1059,6 +1079,10 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 
   Learn how to request a code review from GitHub Copilot.
 
+* [Scan for secrets in an on-demand security review](/en/copilot/how-tos/use-copilot-agents/use-secret-scanning-in-security-review)
+
+  Find exposed credentials while reviewing code with Copilot CLI, Copilot app, Visual Studio Code Chat, or supported Copilot SDK integrations.
+
 * [Using dynamic workflows](/en/copilot/how-tos/use-copilot-agents/use-dynamic-workflows)
 
   Find, run, monitor, and resume dynamic workflows in GitHub Copilot CLI and the GitHub Copilot app.
@@ -1226,6 +1250,10 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 * [Overriding enterprise-managed settings for enterprise teams](/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/override-settings-for-teams)
 
   Avoid overly restrictive configuration by overriding default settings for specific enterprise teams.
+
+* [Scoping and testing enterprise-managed settings with enterprise teams](/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/scope-and-test-settings-for-teams)
+
+  Apply managed settings to specific enterprise teams, and verify how changes affect users with different team memberships.
 
 * [Managing plugin marketplaces and plugins with enterprise-managed settings](/en/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/manage-plugin-marketplaces-and-plugins)
 
@@ -1465,7 +1493,7 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 
 * [Coverage and requirements for Copilot usage metrics](/en/copilot/reference/copilot-usage-metrics/usage-metrics-coverage)
 
-  Check which activity Copilot usage metrics include and which IDE versions are required for detailed reporting.
+  Check which activity Copilot usage metrics include and which client versions are required for detailed reporting.
 
 * [Copilot AI adoption phases](/en/copilot/reference/copilot-usage-metrics/ai-adoption-phases)
 
@@ -1598,6 +1626,10 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 * [Translating code to a different programming language](/en/copilot/tutorials/copilot-cookbook/refactor-code/translate-code)
 
   Copilot Chat can help you rewrite code to perform the same operations but in a different programming language.
+
+* [Migrating CI/CD workflows to GitHub Actions](/en/copilot/tutorials/copilot-cookbook/refactor-code/migrate-cicd-workflows)
+
+  Let GitHub Copilot help translate your pipeline so you can focus on keeping builds, tests, and deployments working as intended.
 
 * [Generating unit tests](/en/copilot/tutorials/copilot-cookbook/testing-code/generate-unit-tests)
 

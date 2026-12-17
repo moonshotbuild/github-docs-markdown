@@ -169,6 +169,10 @@ Discover how to create, review, and merge pull requests, resolve merge conflicts
 
   Review commits, file changes, and diffs in pull requests to provide feedback, approve changes, or request updates before merging.
 
+* [Adding artifacts to a pull request](/en/pull-requests/how-tos/review-pull-requests/adding-artifacts-to-a-pull-request)
+
+  Give reviewers a dedicated place to find demos, analysis, and other evidence about a change.
+
 * [Reviewing stacked pull requests](/en/pull-requests/how-tos/review-pull-requests/reviewing-stacked-pull-requests)
 
   Address review feedback on a pull request anywhere in a stack and cascade your changes through the rest of the stack.
@@ -300,6 +304,10 @@ Discover how to create, review, and merge pull requests, resolve merge conflicts
 * [Pull request reviews](/en/pull-requests/reference/pull-request-reviews)
 
   Review pull requests to provide feedback, suggest changes, and ensure code quality before merging.
+
+* [Pull request artifacts](/en/pull-requests/reference/pull-request-artifacts)
+
+  Find availability, supported content types, and publishing options for pull request artifacts.
 
 * [Status checks](/en/pull-requests/reference/status-checks)
 

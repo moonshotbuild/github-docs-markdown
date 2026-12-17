@@ -461,6 +461,10 @@ Create integrations, retrieve data, and automate your workflows with the GitHub 
 
   Use the REST API to manage Dependabot secrets for an organization or repository.
 
+* [REST API endpoints for Dependabot updates](/en/rest/dependabot/updates)
+
+  Use the REST API to trigger and monitor Dependabot version updates for a repository.
+
 * [REST API endpoints for dependency review](/en/rest/dependency-graph/dependency-review)
 
   Use the REST API to interact with dependency changes.
@@ -728,6 +732,10 @@ Create integrations, retrieve data, and automate your workflows with the GitHub 
 * [REST API endpoints for Agent Merge](/en/rest/pulls/agent-merge)
 
   Use the REST API to get, update, and disable Agent Merge for pull requests.
+
+* [REST API endpoints for pull request artifacts](/en/rest/pulls/artifacts)
+
+  Use the REST API to manage pull request artifacts.
 
 * [REST API endpoints for pull request review comments](/en/rest/pulls/comments)
 

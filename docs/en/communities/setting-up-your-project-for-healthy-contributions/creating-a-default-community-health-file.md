@@ -87,3 +87,7 @@ You cannot create a default license file. License files must be added to individ
    * Store all other supported files in the root of the repository, the `.github` folder, or the `docs` folder.
 
    For more information, see [Creating new files](/en/repositories/working-with-files/managing-files/creating-new-files).
+
+## Further reading
+
+* [About .github directories and repositories](/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-dot-github-directories-and-repositories)

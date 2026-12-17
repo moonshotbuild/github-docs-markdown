@@ -166,7 +166,7 @@ curl -L \
 * `html_url`: required, string or null
 * `details_url`: required, string or null
 * `status`: required, string, enum: `queued`, `in_progress`, `completed`, `waiting`, `requested`, `pending`
-* `conclusion`: required, string or null, enum: `success`, `failure`, `neutral`, `cancelled`, `skipped`, `timed_out`, `action_required`, `null`
+* `conclusion`: required, string or null, enum: `success`, `failure`, `neutral`, `cancelled`, `skipped`, `timed_out`, `action_required`, `stale`, `null`
 * `started_at`: required, string or null, format: date-time
 * `completed_at`: required, string or null, format: date-time
 * `output`: required, object:
@@ -336,7 +336,7 @@ curl -L \
 * `html_url`: required, string or null
 * `details_url`: required, string or null
 * `status`: required, string, enum: `queued`, `in_progress`, `completed`, `waiting`, `requested`, `pending`
-* `conclusion`: required, string or null, enum: `success`, `failure`, `neutral`, `cancelled`, `skipped`, `timed_out`, `action_required`, `null`
+* `conclusion`: required, string or null, enum: `success`, `failure`, `neutral`, `cancelled`, `skipped`, `timed_out`, `action_required`, `stale`, `null`
 * `started_at`: required, string or null, format: date-time
 * `completed_at`: required, string or null, format: date-time
 * `output`: required, object:
@@ -849,7 +849,7 @@ curl -L \
   * `html_url`: required, string or null
   * `details_url`: required, string or null
   * `status`: required, string, enum: `queued`, `in_progress`, `completed`, `waiting`, `requested`, `pending`
-  * `conclusion`: required, string or null, enum: `success`, `failure`, `neutral`, `cancelled`, `skipped`, `timed_out`, `action_required`, `null`
+  * `conclusion`: required, string or null, enum: `success`, `failure`, `neutral`, `cancelled`, `skipped`, `timed_out`, `action_required`, `stale`, `null`
   * `started_at`: required, string or null, format: date-time
   * `completed_at`: required, string or null, format: date-time
   * `output`: required, object:

@@ -103,6 +103,10 @@ Build skills and knowledge about GitHub Copilot through examples and hands-on ac
 
   Copilot Chat can help you rewrite code to perform the same operations but in a different programming language.
 
+* [Migrating CI/CD workflows to GitHub Actions](/en/copilot/tutorials/copilot-cookbook/refactor-code/migrate-cicd-workflows)
+
+  Let GitHub Copilot help translate your pipeline so you can focus on keeping builds, tests, and deployments working as intended.
+
 * [Generating unit tests](/en/copilot/tutorials/copilot-cookbook/testing-code/generate-unit-tests)
 
   Copilot Chat can help with generating unit tests for a function.

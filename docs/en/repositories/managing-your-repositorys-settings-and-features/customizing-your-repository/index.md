@@ -1,7 +1,7 @@
 ---
 source_path: "/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository"
 title: "Customizing your repository"
-intro: "You can choose the way your repository appears by customizing your repository."
+intro: "You can customize your repository's appearance and configure how people and tools work with it."
 product: "Repositories"
 document_type: "subcategory"
 breadcrumbs:
@@ -15,7 +15,7 @@ breadcrumbs:
 
 # Customizing your repository
 
-You can choose the way your repository appears by customizing your repository.
+You can customize your repository's appearance and configure how people and tools work with it.
 
 ## Links
 
@@ -50,3 +50,7 @@ You can choose the way your repository appears by customizing your repository.
 * [About CITATION files](/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files)
 
   You can add a CITATION file to your repository to help users correctly cite your software.
+
+* [About .github directories and repositories](/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-dot-github-directories-and-repositories)
+
+  Configure repository features and share selected defaults across repositories by using .github locations.

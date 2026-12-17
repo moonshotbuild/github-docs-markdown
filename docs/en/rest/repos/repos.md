@@ -2126,6 +2126,9 @@ A transfer request will need to be accepted by the new owner when transferring a
 - **`new_name`** (string)
   The new name to be given to the repository.
 
+- **`custom_properties`** (object)
+  Custom property values to set when the transfer does not require approval from the new owner. The keys are custom property names, and the values are the corresponding custom property values.
+
 - **`team_ids`** (array of integers)
   ID of the team or teams to add to the repository. Teams can only be added to organization-owned repositories.
 
@@ -2149,7 +2152,11 @@ curl -L \
     12,
     345
   ],
-  "new_name": "octorepo"
+  "new_name": "octorepo",
+  "custom_properties": {
+    "environment": "production",
+    "team": "octoengineering"
+  }
 }'
 ```
 

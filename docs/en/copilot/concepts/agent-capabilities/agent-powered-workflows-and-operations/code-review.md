@@ -1,7 +1,7 @@
 ---
 source_path: "/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review"
-title: "GitHub Copilot code review"
-intro: "Copilot reviews your pull requests, identifies issues, and suggests fixes you can apply in a couple of clicks."
+title: "Agentic code review"
+intro: "Use GitHub Copilot for agentic code review locally or in the cloud to identify issues and suggest fixes you can apply directly to your work."
 product: "GitHub Copilot"
 document_type: "article"
 breadcrumbs:
@@ -17,31 +17,45 @@ breadcrumbs:
     href: "/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review"
 ---
 
-# GitHub Copilot code review
+# Agentic code review
 
-Copilot reviews your pull requests, identifies issues, and suggests fixes you can apply in a couple of clicks.
+Use GitHub Copilot for agentic code review locally or in the cloud to identify issues and suggest fixes you can apply directly to your work.
+
+<!-- expires 2026-12-31 -->
+
+> [!NOTE]
+> Through December 31, 2026, automatic Copilot code reviews run with Adaptive effort will receive a 30% discount. [Terms](http://gh.io/ccr-holiday-promotion-2026) apply.
+
+<!-- end expires 2026-12-31 -->
 
 ## Introduction
 
 Copilot code review reviews code written in any language, and provides feedback. It reviews your code from multiple angles to identify issues and suggest fixes. You can apply suggested changes with a couple of clicks.
 
-This article provides an overview of Copilot code review. To learn how to request a code review from Copilot, see [Using GitHub Copilot code review](/en/copilot/how-tos/use-copilot-agents/request-a-code-review/use-code-review).
-
 ## Availability
 
-Copilot code review is supported in:
+Copilot code review is supported on the following surfaces. To learn how to request a code review on each surface, see the links below.
 
-* GitHub.com
-* GitHub CLI
-* GitHub Mobile
-* VS Code
-* Visual Studio
-* Xcode
-* JetBrains IDEs
-* Azure DevOps
+* GitHub.com, see [Using GitHub Copilot code review on GitHub](/en/copilot/how-tos/copilot-on-github/use-copilot-agents/copilot-code-review).
+* GitHub CLI. For the cloud experience, see [Using GitHub Copilot code review](/en/copilot/how-tos/use-copilot-agents/use-code-review?tool=cli). For local reviews, see [Local code review](#local-code-review).
+* GitHub Copilot app. For the cloud experience, use the CLI instructions linked above. For local reviews, see [Local code review](#local-code-review).
+* GitHub Mobile, see [Using GitHub Copilot code review](/en/copilot/how-tos/use-copilot-agents/use-code-review?tool=mobile).
+* VS Code, see [Using GitHub Copilot code review](/en/copilot/how-tos/use-copilot-agents/use-code-review?tool=vscode). For local reviews, see [Local code review](#local-code-review).
+* Visual Studio, see [Using GitHub Copilot code review](/en/copilot/how-tos/use-copilot-agents/use-code-review?tool=visualstudio). For local reviews, see [Local code review](#local-code-review).
+* Xcode, see [Using GitHub Copilot code review](/en/copilot/how-tos/use-copilot-agents/use-code-review?tool=xcode). For local reviews, see [Local code review](#local-code-review).
+* JetBrains IDEs, see [Using GitHub Copilot code review](/en/copilot/how-tos/use-copilot-agents/use-code-review?tool=jetbrains). For local reviews, see [Local code review](#local-code-review).
+* Azure DevOps, see [Get started with Copilot code review for pull requests](https://learn.microsoft.com/en-us/azure/devops/repos/git/copilot-code-reviews?view=azure-devops) in the Microsoft Learn documentation.
 
 > [!NOTE]
 > If you receive Copilot from an organization, your organization must enable the **Copilot code review** option in the Copilot policy settings. This applies to reviews on GitHub.com or in GitHub Mobile. See [Managing policies and features for GitHub Copilot in your organization](/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies).
+
+## Local code review
+
+You can ask Copilot to review your local code changes before you commit them or open a pull request. You can start a local review in the surfaces below, using the `/review` slash command.
+
+* **Copilot CLI**: Reviews your code changes. You can add a prompt, path, or file pattern to narrow the review. See [Requesting a code review with GitHub Copilot CLI](/en/copilot/how-tos/copilot-cli/use-copilot-cli/agentic-code-review).
+* **GitHub Copilot app**: Reviews the changes in your current session. See [Slash commands for the GitHub Copilot app](/en/copilot/reference/github-copilot-app-reference/slash-commands).
+* **In your IDE**: Reviews the changes in your current session. See [Requesting an agentic code review in your IDE](/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/agentic-code-review).
 
 ## Copilot code review without a Copilot license
 
@@ -117,6 +131,13 @@ If you choose Adaptive as the review effort level, Copilot selects Lite, Balance
 Repository and organization administrators can set the default review effort level for automatic code reviews. For configuration steps, see [Configuring code review by GitHub Copilot](/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review#customizing-copilot-code-review-1).
 
 ## Code review usage and billing
+
+<!-- expires 2026-12-31 -->
+
+> [!NOTE]
+> Through December 31, 2026, automatic Copilot code reviews run with Adaptive effort will receive a 30% discount. [Terms](http://gh.io/ccr-holiday-promotion-2026) apply.
+
+<!-- end expires 2026-12-31 -->
 
 Each time Copilot reviews a pull request or reviews code in your IDE, the interaction consumes AI credits. The amount depends on the model used and the number of tokens processed.
 
@@ -198,6 +219,31 @@ For full instructions, see [Configuring code review by GitHub Copilot](/en/copil
 > [!NOTE]
 > Unless Copilot has been configured to review each push to a pull request, it will only review a pull request once. If you make changes to the pull request after it has been automatically reviewed and you want Copilot to re-review it, you can request this manually. Click the <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-sync" aria-label="Re-request review" role="img"><path d="M1.705 8.005a.75.75 0 0 1 .834.656 5.5 5.5 0 0 0 9.592 2.97l-1.204-1.204a.25.25 0 0 1 .177-.427h3.646a.25.25 0 0 1 .25.25v3.646a.25.25 0 0 1-.427.177l-1.38-1.38A7.002 7.002 0 0 1 1.05 8.84a.75.75 0 0 1 .656-.834ZM8 2.5a5.487 5.487 0 0 0-4.131 1.869l1.204 1.204A.25.25 0 0 1 4.896 6H1.25A.25.25 0 0 1 1 5.75V2.104a.25.25 0 0 1 .427-.177l1.38 1.38A7.002 7.002 0 0 1 14.95 7.16a.75.75 0 0 1-1.49.178A5.5 5.5 0 0 0 8 2.5Z"></path></svg> button next to Copilot's name in the **Reviewers** menu.
 
+## Secret Protection AI Scan
+
+The **Secret Protection AI Scan** setting enables secret detection in Copilot code review. When a review runs, the scan uses known patterns to detect credentials with recognizable formats. It also uses large language models and GitHub's purpose-built model to identify secrets without recognizable formats, such as passwords and credentials in connection strings. The scan checks added lines in pull request changes and reports findings in review comments.
+
+Secret Protection scans consume
+Secret Protection AI credits. Secret detection does not require a separate plan, but you need access to Copilot code review.
+
+Once you enable the setting, secret detection runs at all review effort levels (Lite, Balanced, and Max), including when Adaptive selects the effort level. The setting remains opt in.
+
+For enablement steps, see [Configuring code review by GitHub Copilot](/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review#enabling-secret-protection-ai-scan).
+
+### Estimated secret detection consumption
+
+The following table shows the estimated AI credits consumption of the secret detection component of a Copilot code review review. This consumption is in addition to the review consumption in [Estimated consumption](#estimated-consumption).
+
+| Copilot code review review effort level | Typical range per scan                      |
+| --------------------------------------- | ------------------------------------------- |
+| Lite, Balanced, or Max                  | 2 to 10 AI credits ($0.02 USD to $0.10 USD) |
+
+These figures are estimates only and cover the secret scanning component of a review. They are not a range for the total consumption of the review. The estimates assume one scan of 1 to 5 different files, each submitted once with up to 1 MiB of scanned content.
+
+Secret scanning rounds the scanned content of each file up to a whole MiB. Each whole MiB uses 2 AI credits (1 AI credit = $0.01 USD). For example, a 1.5 MiB file counts as 2 MiB and uses 4 AI credits ($0.04 USD), and 10 files of up to 1 MiB each use 20 AI credits ($0.20 USD).
+
+Consumption depends on the amount of content and the number of files scanned, not on the number of secrets found. Actual consumption can fall outside these ranges and can change.
+
 ## Review effort level
 
 Copilot code review offers several review effort levels:
@@ -206,9 +252,7 @@ Copilot code review offers several review effort levels:
 * **Balanced**: Routes pull requests to a higher-reasoning model for longer analysis of complex logic, security-sensitive code, and cross-service changes (default). Balanced reviews use more AI credits, and may consume marginally more GitHub Actions minutes, than Lite reviews.
 * **Max**: The highest-effort review. Uses multiple high-reasoning models for the most intensive review of pull requests that require the most scrutiny.
 
-You can select **Adaptive** to let Copilot choose Lite, Balanced, or Max based on the complexity and risk of your pull request. Adaptive never picks a level above the maximum review effort level set for your enterprise, organization, or repository. Unless you set a different default, the review effort level defaults to Balanced, not Adaptive.
-
-> [!NOTE] Max review effort level and Adaptive are currently in public preview and subject to change.
+You can select **Adaptive** to let Copilot choose Lite, Balanced, or Max based on the complexity and risk of your pull request. Adaptive never picks a level above the maximum review effort level set for your enterprise, organization, or repository. Unless you set a different default, the review effort level defaults to Balanced.
 
 Alternatively, you can choose an effort level yourself:
 
@@ -268,7 +312,7 @@ In repository settings, **Allow Copilot to use MCP tools when reviewing pull req
 
 ## Dependency scans
 
-On GitHub.com, repository administrators and organization owners can enable scans for dependencies added or changed in pull requests. The scans are in preview and are off by default.
+On GitHub.com, repository administrators and organization owners can enable scans for dependencies added or changed in pull requests. The scans are off by default.
 
 * **Dependency vulnerabilities** checks for GitHub-reviewed advisories in the GitHub Advisory Database. Low-severity advisories are not reported.
 * **License compliance** checks licenses against a built-in set of commonly allowed open source licenses, not your enterprise's license policy. If a ruleset with the **Require license compliance results before merging** condition applies to the pull request's base branch, this scan does not run.
@@ -337,5 +381,4 @@ For more information, see [Application card: GitHub Copilot Agents](/en/copilot/
 
 ## Next steps
 
-* [Using GitHub Copilot code review](/en/copilot/how-tos/use-copilot-agents/request-a-code-review/use-code-review)
 * [Configuring code review by GitHub Copilot](/en/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review)

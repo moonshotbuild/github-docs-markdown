@@ -244,6 +244,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Cloudsmith | Cloudsmith API Key | cloudsmith_api_key | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Cockroach Labs | CockroachDB Cloud API Key | ccdb_api_key | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Cohere | Cohere API Key | cohere_api_key | ✗ | ✓ | ✓ | ✓ | ✓ | ✗ |
+| Confluent | Confluent Cloud API Secret | confluent_cloud_api_secret | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Contentful | Contentful Personal Access Token | contentful_personal_access_token | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | Contentful | Contentful Web Token | contentful_web_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Contributed Systems | Contributed Systems Credentials | contributed_systems_credentials | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
