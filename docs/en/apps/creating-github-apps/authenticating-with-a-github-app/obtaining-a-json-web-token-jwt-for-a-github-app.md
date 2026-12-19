@@ -1,7 +1,7 @@
 ---
-source_path: "/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app"
-title: "Generating a JSON Web Token (JWT) for a GitHub App"
-intro: "Learn how to create a JSON Web Token (JWT) to authenticate to certain REST API endpoints with your GitHub App."
+source_path: "/en/apps/creating-github-apps/authenticating-with-a-github-app/obtaining-a-json-web-token-jwt-for-a-github-app"
+title: "Obtaining a JSON Web Token (JWT) for a GitHub App"
+intro: "Learn how to obtain a JSON Web Token (JWT) to authenticate to certain REST API endpoints with your GitHub App."
 product: "Apps"
 document_type: "article"
 breadcrumbs:
@@ -11,17 +11,32 @@ breadcrumbs:
     href: "/en/apps/creating-github-apps"
   - title: "Authenticate with a GitHub App"
     href: "/en/apps/creating-github-apps/authenticating-with-a-github-app"
-  - title: "Generate a JWT"
-    href: "/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app"
+  - title: "Obtain a JWT"
+    href: "/en/apps/creating-github-apps/authenticating-with-a-github-app/obtaining-a-json-web-token-jwt-for-a-github-app"
 ---
 
-# Generating a JSON Web Token (JWT) for a GitHub App
+# Obtaining a JSON Web Token (JWT) for a GitHub App
 
-Learn how to create a JSON Web Token (JWT) to authenticate to certain REST API endpoints with your GitHub App.
+Learn how to obtain a JSON Web Token (JWT) to authenticate to certain REST API endpoints with your GitHub App.
 
 ## About JSON Web Tokens (JWTs)
 
-In order to authenticate as an app or generate an installation access token, you must generate a JSON Web Token (JWT). If a REST API endpoint requires a JWT, the documentation for that endpoint will indicate that you must use a JWT to access the endpoint.
+In order to authenticate as an app or generate an installation access token, you must use a JSON Web Token (JWT). If a REST API endpoint requires a JWT, the documentation for that endpoint will indicate that you must use a JWT to access the endpoint.
+
+You can get a JWT in two ways:
+
+* You can **generate the JWT yourself** and sign it with the app's private key. This method works for any app, but you must store the private key securely and rotate it. See [Generating a JSON Web Token (JWT) with a private key](#generating-a-json-web-token-jwt-with-a-private-key).
+* You can use **workload federation**, so that the app can use an OIDC token from a trusted source as the JWT instead. Currently, GitHub Actions is the only supported issuer for workload federation. **The app must be owned by an organization and "private"** (can be installed "Only on this account"). We recommend this method wherever you can use it. See [Using workload federation](#using-workload-federation).
+
+## Using workload federation
+
+Instead of generating your own JWT and signing it with the app's private key, you can use an OIDC token from an issuer that the app trusts. Currently, GitHub Actions is the only supported issuer for workload federation. **The app must be owned by an organization and "private"** (can be installed "Only on this account").
+
+First, you must ask an organization owner or app manager to create a **workload federation policy** for the app that matches your workflow. Then, you can use the OIDC token in place of the JWT for supported endpoints. For instructions and examples, see [Making authenticated API requests with a GitHub App in a GitHub Actions workflow](/en/apps/creating-github-apps/authenticating-with-a-github-app/making-authenticated-api-requests-with-a-github-app-in-a-github-actions-workflow#using-workload-federation).
+
+## Generating a JSON Web Token (JWT) with a private key
+
+Most programming languages have a package that can generate a JWT. To generate a JWT, you must have a private key and the ID of your GitHub App. For more information about generating a private key, see [Managing private keys for GitHub Apps](/en/apps/creating-github-apps/authenticating-with-a-github-app/managing-private-keys-for-github-apps). You can find your app's ID with the `GET /app` REST API endpoint. For more information, see [Apps](/en/rest/apps/apps) in the REST API documentation.
 
 Your JWT must be signed using the `RS256` algorithm and must contain the following claims.
 
@@ -32,24 +47,12 @@ Your JWT must be signed using the `RS256` algorithm and must contain the followi
 | `iss` | Issuer                                | The client ID or application ID of your GitHub App. This value is used to find the right public key to verify the signature of the JWT. You can find your app's IDs on the settings page for your GitHub App. Use of the client ID is recommended. For more information about navigating to the settings page for your GitHub App, see [Modifying a GitHub App registration](/en/apps/maintaining-github-apps/modifying-a-github-app-registration#navigating-to-your-github-app-settings). |
 | `alg` | Message authentication code algorithm | This should be `RS256` since your JWT must be signed using the `RS256` algorithm.                                                                                                                                                                                                                                                                                                                                                                                                          |
 
-To use a JWT, pass it in the `Authorization` header of an API request. For example:
-
-```shell
-curl --request GET \
---url "https://api.github.com/app" \
---header "Accept: application/vnd.github+json" \
---header "Authorization: Bearer YOUR_JWT" \
---header "X-GitHub-Api-Version: 2026-03-10"
-```
-
-In most cases, you can use `Authorization: Bearer` or `Authorization: token` to pass a token. However, if you are passing a JSON web token (JWT), you must use `Authorization: Bearer`.
-
-## Generating a JSON Web Token (JWT)
-
-Most programming languages have a package that can generate a JWT. In all cases, you must have a private key and the ID of your GitHub App. For more information about generating a private key, see [Managing private keys for GitHub Apps](/en/apps/creating-github-apps/authenticating-with-a-github-app/managing-private-keys-for-github-apps). You can find your app's ID with the `GET /app` REST API endpoint. For more information, see [Apps](/en/rest/apps/apps) in the REST API documentation.
-
 > [!NOTE]
 > Instead of creating a JWT, you can use GitHub's Octokit SDKs to authenticate as an app. The SDK will take care of generating a JWT for you and will regenerate the JWT once the token expires. For more information, see [Scripting with the REST API and JavaScript](/en/rest/guides/scripting-with-the-rest-api-and-javascript#authenticating-with-a-github-app).
+
+### Example: Using the `create-github-app-token` action
+
+In a GitHub Actions workflow, the `actions/create-github-app-token` action can generate the JWT and an installation access token for you. See [Making authenticated API requests with a GitHub App in a GitHub Actions workflow](/en/apps/creating-github-apps/authenticating-with-a-github-app/making-authenticated-api-requests-with-a-github-app-in-a-github-actions-workflow#authenticating-with-a-private-key).
 
 ### Example: Using Ruby to generate a JWT
 
@@ -198,3 +201,17 @@ $signature = [Convert]::ToBase64String($rsa.SignData([System.Text.Encoding]::UTF
 $jwt = "$header.$payload.$signature"
 Write-Host $jwt
 ```
+
+## Authenticating with the JWT
+
+To use a JWT, pass it in the `Authorization` header of an API request. In most cases, you can use `Authorization: Bearer` or `Authorization: token` to pass a token. However, in this case, you must use `Authorization: Bearer`. For example:
+
+```shell
+curl --request GET \
+--url "https://api.github.com/app?client_id=YOUR_CLIENT_ID" \
+--header "Accept: application/vnd.github+json" \
+--header "Authorization: Bearer YOUR_JWT" \
+--header "X-GitHub-Api-Version: 2026-03-10"
+```
+
+The `client_id` query parameter is required when you use an OIDC token. If you use a JWT signed with a private key, the parameter is optional and ignored.

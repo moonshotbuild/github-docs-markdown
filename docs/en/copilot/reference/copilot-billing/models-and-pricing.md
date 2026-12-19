@@ -149,6 +149,8 @@ Anthropic models include a cache write cost in addition to cached input.
 |                   |                |           |         |                          |       |              |        |
 | Gemini 4 Hydrogen | GA             | Versatile | Default | Not applicable           | $1.50 |       $0.075 |  $7.50 |
 |                   |                |           |         |                          |       |              |        |
+| Gemini Helium     | GA             | Versatile | Default | Not applicable           | $1.50 |       $0.075 |  $7.50 |
+|                   |                |           |         |                          |       |              |        |
 | Gemini 4 Neon     | GA             | Versatile | Default | Not applicable           | $3.00 |        $0.15 | $15.00 |
 |                   |                |           |         |                          |       |              |        |
 
@@ -170,8 +172,6 @@ Anthropic models include a cache write cost in addition to cached input.
 
 | Model                                     | Release status | Category    | Input | Cached input | Output |
 | ----------------------------------------- | -------------- | ----------- | ----: | -----------: | -----: |
-|                                           |                |             |       |              |        |
-| MAI-Code-1.1-Flash                        | GA             | Lightweight | $0.20 |        $0.02 |  $1.20 |
 |                                           |                |             |       |              |        |
 | MAI Code 2[^mai-code-2-promo]             | GA             | Powerful    | $0.50 |       $0.025 |  $2.50 |
 |                                           |                |             |       |              |        |
@@ -206,8 +206,6 @@ Anthropic models include a cache write cost in addition to cached input.
 
 | Model         | Release status | Category | Input | Cached input | Output |
 | ------------- | -------------- | -------- | ----: | -----------: | -----: |
-|               |                |          |       |              |        |
-| Kimi K3       | GA             | Powerful | $3.00 |        $0.30 | $15.00 |
 |               |                |          |       |              |        |
 | Kimi K3.1 Pro | GA             | Powerful | $2.00 |        $0.20 | $10.00 |
 |               |                |          |       |              |        |

@@ -383,6 +383,29 @@ The assignees list of a code scanning alert has been updated.
 | ------- | -------- | ------------------------------------------------------------ |
 | `alert` | `object` | **Required.** The code scanning alert involved in the event. |
 
+## code\_scanning\_analysis
+
+This event occurs when GitHub finishes processing an uploaded SARIF file. For successful processing, the resulting code scanning analyses and alerts are available through the API.
+To subscribe to this event, a GitHub App must have at least read-level access for the "Code scanning alerts" repository permission.
+
+The code\_scanning\_analysis webhook event is currently in public preview and subject to change.
+
+### Availability
+
+* `repository`
+* `organization`
+* `app`
+
+### Webhook payload object
+
+Processing of an uploaded SARIF file completed successfully or with processing errors.
+
+#### Webhook payload object parameters
+
+| Name                     | Type     | Description                                                    |
+| ------------------------ | -------- | -------------------------------------------------------------- |
+| `code_scanning_analysis` | `object` | **Required.** The completed SARIF upload processing operation. |
+
 ## commit\_comment
 
 This event occurs when there is activity relating to commit comments. For more information about commit comments, see "Commenting on a pull request." For information about the APIs to manage commit comments, see the GraphQL API documentation or "Commit comments" in the REST API documentation.

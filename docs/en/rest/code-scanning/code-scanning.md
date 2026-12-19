@@ -454,7 +454,9 @@ curl -L \
 
 **Response schema (Status: 200):**
 
-Same response schema as [Get the AI Scan setting for an organization](#get-the-ai-scan-setting-for-an-organization).
+* `pr_scan`: required, string, enum: `enabled`, `disabled`
+* `repository_scan`: string, enum: `enabled`, `disabled`
+* `scheduled_repository_scan`: string, enum: `enabled`, `disabled`
 
 ## Update AI Scan enablement for a repository
 
@@ -490,6 +492,10 @@ OAuth app tokens and personal access tokens (classic) need the repo scope to use
   Whether to enable or disable the full repository AI Scan for the repository.
   Can be one of: `enabled`, `disabled`
 
+* **`scheduled_repository_scan`** (string)
+  Whether to enable or disable rescanning the default branch with AI Scan on a weekly schedule. Each scan uses AI credits. To enable scheduled scans, AI Scan for repositories (`repository_scan`) must already be enabled, or be enabled in the same request.
+  Can be one of: `enabled`, `disabled`
+
 ### HTTP response status codes
 
 * **200** - OK
@@ -517,7 +523,7 @@ curl -L \
 
 **Response schema (Status: 200):**
 
-Same response schema as [Get the AI Scan setting for an organization](#get-the-ai-scan-setting-for-an-organization).
+Same response schema as [Get AI Scan enablement for a repository](#get-ai-scan-enablement-for-a-repository).
 
 ## List code scanning alerts for a repository
 

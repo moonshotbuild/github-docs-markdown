@@ -39,9 +39,9 @@ Learn how to authenticate with GitHub Apps.
 
   You can manage private keys to authenticate with your GitHub App.
 
-* [Generating a JSON Web Token (JWT) for a GitHub App](/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app)
+* [Obtaining a JSON Web Token (JWT) for a GitHub App](/en/apps/creating-github-apps/authenticating-with-a-github-app/obtaining-a-json-web-token-jwt-for-a-github-app)
 
-  Learn how to create a JSON Web Token (JWT) to authenticate to certain REST API endpoints with your GitHub App.
+  Learn how to obtain a JSON Web Token (JWT) to authenticate to certain REST API endpoints with your GitHub App.
 
 * [Generating an installation access token for a GitHub App](/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-an-installation-access-token-for-a-github-app)
 

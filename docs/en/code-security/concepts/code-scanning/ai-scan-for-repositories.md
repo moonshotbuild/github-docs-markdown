@@ -24,6 +24,8 @@ Find additional security vulnerabilities across languages and manage the results
 
 AI Scan for repositories uses a proprietary harness and, when available, multiple models to find security vulnerabilities on your repository's default branch. It supports all languages. This extends coverage beyond CodeQL-supported languages and can find additional vulnerabilities in languages CodeQL already analyzes. You can run scans on demand or opt in to weekly scans for individual repositories.
 
+Scans can also flag weak cryptography and identify uses of classical cryptography to review before a post-quantum migration. See [Cryptography alerts](#cryptography-alerts).
+
 AI Scan for repositories adds findings to your code scanning backlog alongside CodeQL alerts. You can use existing workflows to assign alerts, apply agentic autofix, include alerts in security campaigns, and link them to issues.
 
 ## Availability
@@ -63,6 +65,18 @@ People with **write access** can start an on-demand scan. Repository administrat
 The AI agent searches across the repository to identify files and functions to examine. It selects code for further analysis rather than reading every file in full. The agent runs within a time budget. When that budget is exhausted, it stops searching and reports its findings.
 
 AI Scan for repositories runs independently of CodeQL. If the repository already has CodeQL alerts, AI Scan uses those alerts to suppress matching findings.
+
+### Cryptography alerts
+
+> [!NOTE]
+> Cryptographic strength and post-quantum cryptography (PQC) migration alerts are in public preview and subject to change.
+
+Scans flag selected uses of:
+
+* **Weak cryptography** that you may need to replace or configure more securely
+* **Classical cryptography** to review when planning a move to post-quantum cryptography (PQC), even if it isn't considered weak today
+
+These detections are on by default for repositories with AI Scan for repositories enabled. Each alert points to the relevant code or configuration, explains why it was flagged, and recommends what to investigate or change.
 
 ## How AI Scan findings appear in the code scanning backlog
 

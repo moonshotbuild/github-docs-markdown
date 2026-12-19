@@ -93,6 +93,7 @@ Used for:
 
 * Gemini 4 Carbon
 * Gemini 4 Hydrogen
+* Gemini Helium
 * Gemini 4 Neon
 
 GitHub Copilot uses Gemini models hosted on Google Cloud Platform (GCP). When using Gemini models, prompts and metadata are sent to GCP, which makes the [following data commitment](https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance): *Gemini doesn't use your prompts, or its responses, as data to train its models.*
@@ -128,7 +129,6 @@ When using xAI, input prompts and output completions continue to run through Git
 
 Used for:
 
-* MAI Code 1.1 Flash
 * MAI Code 2
 * MAI Code 2 Flash
 
@@ -152,18 +152,15 @@ Open-weight models have publicly available weights. Hosting differs by model and
 
 Used for:
 
-* Kimi K3
 * Kimi K3.1 Pro
 
-Kimi K3 and Kimi K3.1 Pro were developed by Moonshot AI. They are open-weight models that may be less aligned than other Copilot models, with an elevated risk of geographic bias. Before you enable either model, review the [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3) or the [Kimi K3.1 Pro model card](https://huggingface.co/moonshotai/Kimi-K3.1-Pro), and run your own evaluations.
+Kimi K3.1 Pro was developed by Moonshot AI. It is an open-weight model that may be less aligned than other Copilot models, with an elevated risk of geographic bias. Before you enable the model, review the [Kimi K3.1 Pro model card](https://huggingface.co/moonshotai/Kimi-K3.1-Pro), and run your own evaluations.
 
-Kimi K3 and Kimi K3.1 Pro are hosted by GitHub on Fireworks AI.
-
-Kimi K3 is covered by a zero data retention agreement with the hosting provider. Fireworks AI does not use prompts or completions to train models, and prompts and completions are not sent to Moonshot AI.
+Kimi K3.1 Pro is hosted by GitHub on Fireworks AI.
 
 GitHub does not use Copilot Business or Copilot Enterprise customer data to train AI models. For individual subscribers—Copilot Free, Copilot Pro, Copilot Pro+, and Copilot Max users—GitHub may use Copilot interaction data, including prompts (inputs), suggestions (outputs), and code snippets generated during Copilot sessions to train and improve AI models, in accordance with our [GitHub General Privacy Statement](/en/site-policy/privacy-policies/github-general-privacy-statement) and applicable user settings. Individual subscribers can opt out of having their data used for AI model training. To manage this setting, see [Managing GitHub Copilot policies as an individual subscriber](/en/copilot/how-tos/manage-your-account/manage-policies#model-training-and-improvements).
 
-When using Kimi K3 or Kimi K3.1 Pro, input prompts and output completions continue to run through GitHub Copilot's content filters.
+When using Kimi K3.1 Pro, input prompts and output completions continue to run through GitHub Copilot's content filters.
 
 ## Inline suggestions
 

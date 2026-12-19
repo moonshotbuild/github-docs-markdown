@@ -253,7 +253,7 @@ You can use GitHub Copilot to enhance your productivity and assist as you work o
 
 * [About GitHub Copilot Fusion](/en/copilot/concepts/models/copilot-fusion)
 
-  Automatically select the right models and execution pattern for each task.
+  Automatically select the right models and workflow pattern for each task.
 
 * [About GitHub Copilot auto model selection](/en/copilot/concepts/models/auto-model-selection)
 

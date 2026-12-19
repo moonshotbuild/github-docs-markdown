@@ -361,7 +361,7 @@ Sets your preferred model as the default for new conversations. This lets you ch
 
 * Set `model` to `"fusion"` to use Copilot Fusion as the default, so new sessions choose a model or execution pattern automatically unless the user specifies a different model on a per-conversation basis. See [About GitHub Copilot Fusion](/en/copilot/concepts/models/copilot-fusion).
 * Set `model` to `"auto"` to use auto model selection as the default, so new sessions choose a model automatically unless the user specifies a different model on a per-conversation basis. See [About GitHub Copilot auto model selection](/en/copilot/concepts/models/auto-model-selection).
-* Set `model` to a specific model and version to make that model the default for new conversations, for example `"kimi-k3"`.
+* Set `model` to a specific model and version to make that model the default for new conversations, for example `"claude-sonnet-5.5"`.
 
 This key is overridable by enterprise team mapping. In your `managed-settings.json`, use the `{ "overridable": "auto" }` syntax to specialize the key's configuration for an enterprise team. You can then set `"model": "unmanaged"` in an enterprise team settings file, providing a specialization that takes precedence over `managed-settings.json` for members of that enterprise team.
 
@@ -579,13 +579,13 @@ Enforces minimum local sandbox restrictions for Copilot CLI, Copilot Agent Host 
 
 In VS Code, these settings apply to Copilot sessions that use Agent Host's built-in sandbox. This support does not extend to every type of chat session or terminal in VS Code. If your policy permits bypass, users can still turn sandboxing off for the current session when responding to a sandbox-bypass permission prompt. This does not change your organization's policy.
 
-For sessions in the Copilot app, the embedded runtime parses, combines, and enforces the complete managed `sandbox` object, including properties that are not available in the app's repository settings. The app displays the user's repository settings, not the complete effective managed policy, and does not show per-setting managed locks.
+For sessions in the Copilot app, the embedded runtime parses, combines, and enforces the complete managed `sandbox` object, including properties that are not available in the app's repository settings. The app's repository settings show settings that the managed policy enforces as locked, but they don't show the complete effective managed policy.
 
 The following sub-properties are supported:
 
-* `enabled`: `true` requires sandboxing by default. Users cannot disable it through their configuration or the CLI's `--no-sandbox` option. In the GitHub Copilot app, the repository setting and `/sandbox off` command cannot override it. If the effective policy permits bypass, a user can still disable sandboxing for the rest of the current session from an active sandbox-bypass permission prompt. In Copilot CLI, they can also use `/sandbox disable` for this session-only opt-out. Neither changes the saved policy.
+* `enabled`: `true` requires sandboxing by default. Users cannot disable it through their configuration or the CLI's `--no-sandbox` option. In the GitHub Copilot app, the repository setting cannot override it. If the effective policy permits bypass, a user can still disable sandboxing for the rest of the current session, either from an active sandbox-bypass permission prompt or with the `/sandbox` command (`/sandbox disable` in Copilot CLI, or `/sandbox off` in the Copilot app). Neither changes the saved policy.
 * `failIfUnavailable`: `true`, combined with `enabled: true`, makes the managed sandbox mandatory. If Copilot cannot validate, compile, or enforce the sandbox policy with an available sandbox backend, it blocks model and tool execution instead of allowing commands to fail or run unsandboxed. This property does not enable sandboxing by itself.
-* `allowBypass`: `false` prevents individual commands from running outside the sandbox and prevents users from disabling sandboxing for the rest of the current session from an active sandbox-bypass permission prompt. In Copilot CLI, it also prevents users from disabling sandboxing with `/sandbox disable`.
+* `allowBypass`: `false` prevents individual commands from running outside the sandbox and prevents users from disabling sandboxing for the rest of the current session from an active sandbox-bypass permission prompt. It also prevents users from disabling sandboxing with `/sandbox disable` in Copilot CLI or `/sandbox off` in the Copilot app.
 * `addCurrentWorkingDirectory`: `false` prevents the runtime from automatically adding the current working directory to the sandbox's read/write paths.
 * `sandboxMcpServers`: `true` requires local MCP servers started in the session to run in the sandbox. Remote MCP servers do not run in the local sandbox.
 * `sandboxLspServers`: `true` requires language servers started in the session to run in the sandbox. In Copilot CLI, this Boolean defaults to `true` and applies when sandboxing is enabled.

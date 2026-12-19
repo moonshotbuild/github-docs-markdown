@@ -31,6 +31,11 @@ Each feature has its own coverage, availability, and billing requirements.
 
 AI Scan for repositories finds security vulnerabilities across your repository's default branch, in any language. It extends coverage beyond CodeQL-supported languages and can find additional vulnerabilities in languages CodeQL already analyzes.
 
+It also flags selected uses of weak and classical cryptography that may need review as you prepare for post-quantum cryptography (PQC).
+
+> [!NOTE]
+> Cryptographic strength and post-quantum cryptography (PQC) migration alerts are in public preview and subject to change.
+
 People with write access can run scans on demand. Repository administrators and security managers can turn on weekly scans for individual repositories.
 
 Findings are added to your code scanning backlog alongside CodeQL alerts, where you can assign them, link them to issues, include them in security campaigns, or use agentic autofix to help fix them.

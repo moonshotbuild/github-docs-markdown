@@ -951,6 +951,12 @@ Your GitHub App can make requests to the following REST endpoints with a user ac
 
 * [`DELETE /enterprises/{enterprise}/copilot/policies/coding_agent/organizations`](/en/rest/copilot/copilot-coding-agent-management#remove-organizations-from-the-enterprise-coding-agent-policy)
 
+* [`PUT /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud`](/en/rest/copilot/copilot-coding-agent-management#set-the-copilot-in-the-cloud-policy-for-an-enterprise)
+
+* [`POST /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations`](/en/rest/copilot/copilot-coding-agent-management#add-organizations-to-the-enterprise-copilot-in-the-cloud-policy)
+
+* [`DELETE /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations`](/en/rest/copilot/copilot-coding-agent-management#remove-organizations-from-the-enterprise-copilot-in-the-cloud-policy)
+
 * [`GET /orgs/{org}/copilot/billing`](/en/rest/copilot/copilot-user-management#get-copilot-seat-information-and-settings-for-an-organization)
 
 * [`GET /orgs/{org}/copilot/billing/seats`](/en/rest/copilot/copilot-user-management#list-all-copilot-seat-assignments-for-an-organization)

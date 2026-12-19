@@ -218,6 +218,238 @@ curl -L \
 
 **Response schema (Status: 204):**
 
+## Set the Copilot in the cloud policy for an enterprise
+
+```
+PUT /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud
+```
+
+Sets the Copilot in the cloud policy for an enterprise.
+Enterprise owners and users with write_enterprise_ai_controls can set the policy.
+OAuth app tokens and personal access tokens (classic) need either the admin:enterprise or copilot
+scopes to use this endpoint.
+manage_billing:copilot alone is insufficient. Fine-grained personal access tokens are not
+supported. Policy changes propagate asynchronously.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`enterprise`** (string) (required)
+  The slug version of the enterprise name.
+
+#### Body parameters
+
+- **`policy_state`** (string) (required)
+  The enterprise's Copilot in the cloud policy.
+  Can be one of: `enabled_for_all_orgs`, `disabled_for_all_orgs`, `configured_by_org_admins`, `enabled_for_selected_orgs`
+
+### HTTP response status codes
+
+- **204** - A header with no content is returned.
+
+- **400** - Bad Request
+
+- **401** - Requires authentication
+
+- **403** - Forbidden
+
+- **404** - Resource not found
+
+- **422** - Validation failed, or the endpoint has been spammed.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X PUT \
+  https://api.github.com/enterprises/ENTERPRISE/copilot/policies/copilot_in_the_cloud \
+  -d '{
+  "policy_state": "enabled_for_selected_orgs"
+}'
+```
+
+**Response schema (Status: 204):**
+
+## Add organizations to the enterprise Copilot in the cloud policy
+
+```
+POST /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations
+```
+
+Enables Copilot in the cloud for the specified organizations within the enterprise.
+The policy must be set to enabled_for_selected_orgs. Specify organization logins, custom-property
+filters, or both. Filters match explicitly stored values, not inherited defaults, and select
+organizations once without synchronizing future changes.
+Filters select only matching organizations that have Copilot enabled. Every listed organization
+login must belong to the enterprise and have Copilot enabled. If any listed organization is
+ineligible, the request returns 422 and changes no organizations.
+Enterprise owners and users with write_enterprise_ai_controls can use this endpoint.
+OAuth app tokens and personal access tokens (classic) need either the admin:enterprise or copilot
+scopes to use this endpoint.
+manage_billing:copilot alone is insufficient. Fine-grained personal access tokens are not
+supported. Audit log events and user settings cache updates are asynchronous.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`enterprise`** (string) (required)
+  The slug version of the enterprise name.
+
+#### Body parameters
+
+- **`organizations`** (array of strings)
+  Organization logins within this enterprise that have Copilot enabled.
+
+- **`custom_properties`** (array of objects)
+  One-time filters; organizations matching any filter or login are selected.
+  - **`property_name`** (string) (required)
+    The custom property name.
+  - **`values`** (array of strings) (required)
+    Match any of these custom property values.
+
+### HTTP response status codes
+
+- **204** - A header with no content is returned.
+
+- **400** - Bad Request
+
+- **401** - Requires authentication
+
+- **403** - Forbidden
+
+- **404** - Resource not found
+
+- **422** - Validation failed, or the endpoint has been spammed.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X POST \
+  https://api.github.com/enterprises/ENTERPRISE/copilot/policies/copilot_in_the_cloud/organizations \
+  -d '{
+  "organizations": [
+    "my-org"
+  ],
+  "custom_properties": [
+    {
+      "property_name": "department",
+      "values": [
+        "engineering",
+        "security"
+      ]
+    }
+  ]
+}'
+```
+
+**Response schema (Status: 204):**
+
+## Remove organizations from the enterprise Copilot in the cloud policy
+
+```
+DELETE /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations
+```
+
+Disables Copilot in the cloud for the specified organizations within the enterprise.
+The policy must be set to enabled_for_selected_orgs. Specify organization logins, custom-property
+filters, or both. Filters match explicitly stored values, not inherited defaults, and select
+organizations once without synchronizing future changes.
+Filters select only matching organizations that have Copilot enabled. Every listed organization
+login must belong to the enterprise and have Copilot enabled. If any listed organization is
+ineligible, the request returns 422 and changes no organizations.
+Enterprise owners and users with write_enterprise_ai_controls can use this endpoint.
+OAuth app tokens and personal access tokens (classic) need either the admin:enterprise or copilot
+scopes to use this endpoint.
+manage_billing:copilot alone is insufficient. Fine-grained personal access tokens are not
+supported. Audit log events and user settings cache updates are asynchronous.
+
+### Parameters
+
+#### Headers
+
+- **`accept`** (string)
+  Setting to `application/vnd.github+json` is recommended.
+
+#### Path and query parameters
+
+- **`enterprise`** (string) (required)
+  The slug version of the enterprise name.
+
+#### Body parameters
+
+- **`organizations`** (array of strings)
+  Organization logins within this enterprise that have Copilot enabled.
+
+- **`custom_properties`** (array of objects)
+  One-time filters; organizations matching any filter or login are selected.
+  - **`property_name`** (string) (required)
+    The custom property name.
+  - **`values`** (array of strings) (required)
+    Match any of these custom property values.
+
+### HTTP response status codes
+
+- **204** - A header with no content is returned.
+
+- **400** - Bad Request
+
+- **401** - Requires authentication
+
+- **403** - Forbidden
+
+- **404** - Resource not found
+
+- **422** - Validation failed, or the endpoint has been spammed.
+
+### Code examples
+
+#### Example
+
+**Request:**
+
+```curl
+curl -L \
+  -X DELETE \
+  https://api.github.com/enterprises/ENTERPRISE/copilot/policies/copilot_in_the_cloud/organizations \
+  -d '{
+  "organizations": [
+    "my-org"
+  ],
+  "custom_properties": [
+    {
+      "property_name": "department",
+      "values": [
+        "engineering",
+        "security"
+      ]
+    }
+  ]
+}'
+```
+
+**Response schema (Status: 204):**
+
 ## Get Copilot cloud agent permissions for an organization
 
 ```

@@ -46,23 +46,21 @@ The following table shows the model multipliers per supported model.
 >
 > If you use auto model selection in Copilot Chat, Copilot CLI, the GitHub Copilot app, or Copilot cloud agent, you qualify for a 10% discount. For example, if a model has a multiplier of 1x you'll be billed at 0.9x instead.
 
-| Model              | Multiplier |
-| ------------------ | ---------: |
-|                    |            |
-| Claude Haiku 4.5   |       0.33 |
-|                    |            |
-| Claude Opus 4.8    |         27 |
-|                    |            |
-| Claude Sonnet 4.6  |          9 |
-|                    |            |
-| GPT-5.3-Codex      |          6 |
-|                    |            |
-| MAI-Code-1.1-Flash |       0.25 |
-|                    |            |
-| MAI Code 2         |          1 |
-|                    |            |
-| MAI Code 2 Flash   |       0.33 |
-|                    |            |
+| Model             | Multiplier |
+| ----------------- | ---------: |
+|                   |            |
+| Claude Haiku 4.5  |       0.33 |
+|                   |            |
+| Claude Opus 4.8   |         27 |
+|                   |            |
+| Claude Sonnet 4.6 |          9 |
+|                   |            |
+| GPT-5.3-Codex     |          6 |
+|                   |            |
+| MAI Code 2        |          1 |
+|                   |            |
+| MAI Code 2 Flash  |       0.33 |
+|                   |            |
 
 ### Model multiplier for Copilot code review
 

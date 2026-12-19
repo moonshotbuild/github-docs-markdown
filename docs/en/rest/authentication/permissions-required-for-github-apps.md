@@ -36,6 +36,9 @@ Some endpoints require more than one permission. Other endpoints work with any o
 | `PUT /enterprises/{enterprise}/copilot/policies/coding_agent` | write | UAT, IAT | ✗ |
 | `POST /enterprises/{enterprise}/copilot/policies/coding_agent/organizations` | write | UAT, IAT | ✗ |
 | `DELETE /enterprises/{enterprise}/copilot/policies/coding_agent/organizations` | write | UAT, IAT | ✗ |
+| `PUT /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud` | write | UAT, IAT | ✗ |
+| `POST /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations` | write | UAT, IAT | ✗ |
+| `DELETE /enterprises/{enterprise}/copilot/policies/copilot_in_the_cloud/organizations` | write | UAT, IAT | ✗ |
 
 ## Enterprise permissions for "Enterprise Copilot metrics"
 

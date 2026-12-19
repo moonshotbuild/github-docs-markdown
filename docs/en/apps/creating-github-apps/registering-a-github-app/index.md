@@ -43,6 +43,10 @@ Learn about building GitHub Apps.
 
   When registering a GitHub App, you can make it public so that other GitHub accounts can install the app, or private so that you can only install it on the account that owns the app.
 
+* [Creating a workload federation policy for a GitHub App](/en/apps/creating-github-apps/registering-a-github-app/creating-a-workload-federation-policy-for-a-github-app)
+
+  Let trusted sources authenticate as your GitHub App without storing a private key as a secret.
+
 * [Rate limits for GitHub Apps](/en/apps/creating-github-apps/registering-a-github-app/rate-limits-for-github-apps)
 
   Rate limits restrict the rate of traffic to GitHub.com, to help ensure consistent access for all users.

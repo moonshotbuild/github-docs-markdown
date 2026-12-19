@@ -39,6 +39,8 @@ For information on resolving AI findings, see [Fixing code quality findings in r
 
 You can resolve findings individually or assign multiple findings to Copilot.
 
+To use **Assign to Copilot**, your organization or enterprise must have active billing set up for Code Quality. If billing blocks AI usage, **Assign to Copilot** is unavailable. You can still view and dismiss findings. See [GitHub Code Quality billing](/en/billing/concepts/product-billing/github-code-quality).
+
 ### Resolving a single finding
 
 1. Navigate to the **<svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-shield" aria-label="shield" role="img"><path d="M7.467.133a1.748 1.748 0 0 1 1.066 0l5.25 1.68A1.75 1.75 0 0 1 15 3.48V7c0 1.566-.32 3.182-1.303 4.682-.983 1.498-2.585 2.813-5.032 3.855a1.697 1.697 0 0 1-1.33 0c-2.447-1.042-4.049-2.357-5.032-3.855C1.32 10.182 1 8.566 1 7V3.48a1.75 1.75 0 0 1 1.217-1.667Zm.61 1.429a.25.25 0 0 0-.153 0l-5.25 1.68a.25.25 0 0 0-.174.238V7c0 1.358.275 2.666 1.057 3.86.784 1.194 2.121 2.34 4.366 3.297a.196.196 0 0 0 .154 0c2.245-.956 3.582-2.104 4.366-3.298C13.225 9.666 13.5 8.36 13.5 7V3.48a.251.251 0 0 0-.174-.237l-5.25-1.68ZM8.75 4.75v3a.75.75 0 0 1-1.5 0v-3a.75.75 0 0 1 1.5 0ZM9 10.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg> Security and quality** tab of your repository.
@@ -82,6 +84,23 @@ For the best results, start with a single rule that has many high-severity findi
 
    ![Screenshot of the "Standard findings" view. The "3 of 3 selected" checkbox and the "Dismiss" and "Assign to Copilot" buttons are outlined in orange.](/assets/images/help/code-quality/assign-findings-bulk.png)
 5. Copilot will open a pull request with fixes for the selected findings. Review the pull request carefully before merging.
+
+## Listing backlog findings with an AI agent
+
+You can use the GitHub Model Context Protocol (MCP) server to find Code Quality findings from your IDE or another MCP-compatible agent.
+
+Before you begin, Code Quality must be enabled for the repository, and you must have **write** access. See [Enabling GitHub Code Quality](/en/code-security/how-tos/maintain-quality-code/enable-code-quality).
+
+1. Connect the GitHub MCP server to your agent and authenticate with an account that has access to the repository. See [Setting up the GitHub MCP Server](/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server).
+2. Enable the `code_quality` toolset, which is not included in the default toolsets. For example, set the remote server's `X-MCP-Toolsets` header to `default,code_quality` to keep the default toolsets and add the quality tools. See [Configuring toolsets for the GitHub MCP Server](/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/configure-toolsets).
+3. Ask your agent to list findings. For example, replace `OWNER/REPOSITORY` with your repository's owner and name:
+
+   ```text copy
+   List the 10 newest open code quality findings in
+   OWNER/REPOSITORY. Summarize each finding and its file path.
+   ```
+
+The agent can use `list_code_quality_findings` to list open or dismissed findings, sort by creation date, and retrieve additional pages. It can use `get_code_quality_finding` to inspect a finding in more detail. These tools are read-only and do not change your code or dismiss findings. For available parameters, see the [tool reference](https://github.com/github/github-mcp-server/blob/main/README.md#tools) in the GitHub MCP server repository.
 
 ## Verifying that your code quality scores have updated
 

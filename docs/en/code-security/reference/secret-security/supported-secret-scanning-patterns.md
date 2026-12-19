@@ -222,7 +222,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Buildkite | Buildkite Packages Temporary Token | buildkite_packages_temporary_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Buildkite | Buildkite Portal Secret | buildkite_portal_secret | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Buildkite | Buildkite Portal Token | buildkite_portal_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
-| Buildkite | Buildkite User Access Token | buildkite_user_access_token | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
+| Buildkite | Buildkite User Access Token | buildkite_user_access_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Canadian Digital Service | Canadian Digital Service Notify API Key | cds_canada_notify_api_key | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Canva | Canva App Secret | canva_app_secret | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Canva | Canva Connect API Secret | canva_connect_api_secret | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
@@ -237,7 +237,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | CircleCI | CircleCI Project Access Token | circleci_project_access_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | CircleCI | CircleCI Release API Token | circleci_release_integration_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Clojars | Clojars Deploy Token | clojars_deploy_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
-| Cloudflare | Cloudflare Access Service Token | cloudflare_access_service_token | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
+| Cloudflare | Cloudflare Access Service Token | cloudflare_access_service_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Cloudflare | Cloudflare Account API Token | cloudflare_account_api_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Cloudflare | Cloudflare Global User API Key | cloudflare_global_user_api_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Cloudflare | Cloudflare User API Token | cloudflare_user_api_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
@@ -251,6 +251,8 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Coveo | Coveo Access Token | coveo_access_token | ✓ | ✗ | ✗ | ✓ | ✗ | ✗ |
 | Coveo | Coveo API Key | coveo_api_key | ✓ | ✗ | ✗ | ✓ | ✗ | ✗ |
 | crates.io | Crates.io API Token | cratesio_api_token, [Token versions](#token-versions) | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
+| CrowdStrike | CrowdStrike CID | crowdstrike_cid | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
+| CrowdStrike | CrowdStrike Falcon Token | crowdstrike_falcon | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Databento | Databento API Key | databento_api_key | ✓ | ✓ | ✗ | ✓ | ✗ | ✗ |
 | Databricks | Databricks API Token | databricks_access_token, [Token versions](#token-versions) | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ |
 | Databricks | Databricks Account Session Token | databricks_account_session_token | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
@@ -283,7 +285,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Docker | Docker Organization Access Token | docker_organization_access_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Docker | Docker Personal Access Token | docker_personal_access_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Docker | Docker Swarm Join Token | docker_swarm_join_token | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
-| Docker | Docker Swarm Unlock Key | docker_swarm_unlock_key | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
+| Docker | Docker Swarm Unlock Key | docker_swarm_unlock_key | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Doppler | Doppler Audit Token | doppler_audit_token | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | Doppler | Doppler CLI Token | doppler_cli_token | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | Doppler | Doppler Personal Token | doppler_personal_token | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
@@ -308,8 +310,8 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Figma | Figma Personal Access Token | figma_pat | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | Figma | Figma SCIM API Token | figma_scim_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Finicity | Finicity App Key | finicity_app_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
-| Firebase | Firebase Cloud Messaging Server Key | firebase_cloud_messaging_server_key | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
-| Flickr | Flickr API Key | flickr_api_key | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
+| Firebase | Firebase Cloud Messaging Server Key | firebase_cloud_messaging_server_key | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
+| Flickr | Flickr API Key | flickr_api_key | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Flutterwave | Flutterwave Live API Secret Key | flutterwave_live_api_secret_key | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Flutterwave | Flutterwave Test API Secret Key | flutterwave_test_api_secret_key | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Frame.io | Frame.io Developer Token | frameio_developer_token | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
@@ -329,12 +331,13 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | GitLab | GitLab Incoming Mail Token | gitlab_incoming_email_token | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | GitLab | GitLab Agent for Kubernetes Token | gitlab_kubernetes_agent_token | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | GitLab | GitLab OAuth Application Secret | gitlab_oauth_app_secret | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
-| GitLab | GitLab Pipeline Trigger Token | gitlab_pipeline_trigger_token | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
+| GitLab | GitLab Pipeline Trigger Token | gitlab_pipeline_trigger_token | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | GitLab | GitLab Runner Authentication Token | gitlab_runner_auth_token | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | GitLab | GitLab Runner Registration Token | gitlab_runner_registration_token | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | GitLab | GitLab SCIM Token | gitlab_scim_oauth_token | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | GoCardless | GoCardless Live Access Token | gocardless_live_access_token | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ |
 | GoCardless | GoCardless Sandbox Access Token | gocardless_sandbox_access_token | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ |
+| GoDaddy | GoDaddy Personal Access Token | godaddy_personal_access_token | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Google | Google API Key | google_api_key | ✓ | ✓ | ✗ | ✓ | ✗ | ✗ |
 | Google | Google Cloud Service Account Credentials | google_cloud_service_account_credentials | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | Google | Google Cloud Storage Service Account Access Key ID | google_cloud_storage_access_key_secret, google_cloud_storage_service_account_access_key_id | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
@@ -548,7 +551,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Shopify | Shopify Partner API Token | shopify_partner_api_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Shopify | Shopify Private App Password | shopify_private_app_password | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Siemens | Siemens API Token | siemens_api_token | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
-| Siemens | Siemens Code Token | siemens_code_token | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
+| Siemens | Siemens Code Token | siemens_code_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Sindri | Sindri API Key | sindri_api_key, [Token versions](#token-versions) | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Slack | Slack API Token | slack_api_token, [Token versions](#token-versions) | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | Slack | Slack Incoming Webhook URL | slack_incoming_webhook_url | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |

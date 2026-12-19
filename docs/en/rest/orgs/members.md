@@ -574,6 +574,8 @@ If a user has both direct membership in the organization as well as indirect mem
 
 - **403** - Forbidden
 
+- **409** - Conflict
+
 - **451** - Validation failed, or the endpoint has been spammed.
 
 ### Code examples
@@ -785,6 +787,8 @@ If a user has both direct membership in the organization as well as indirect mem
 - **403** - Forbidden
 
 - **404** - Resource not found
+
+- **409** - Conflict
 
 ### Code examples
 

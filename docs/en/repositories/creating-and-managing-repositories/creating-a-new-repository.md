@@ -53,7 +53,7 @@ If you're importing an existing Git repository, check its hash algorithm before 
 
 9. Optionally, if the personal account or organization in which you're creating uses any GitHub Apps from GitHub Marketplace, select any apps you'd like to use in the repository.
 
-10. Optionally, if you have access to Copilot cloud agent, enter a prompt for Copilot to use to populate your repository. After the repository is created, Copilot will open a draft pull request, write the code requested, then request review from you. For more information, see [GitHub Copilot on GitHub.com and GitHub Mobile](/en/copilot/concepts/agents/cloud-agent/about-cloud-agent).
+10. Optionally, if you have access to Copilot in the cloud, enter a prompt for Copilot to use to populate your repository. After the repository is created, Copilot will open a draft pull request, write the code requested, then request review from you. For more information, see [GitHub Copilot on GitHub.com and GitHub Mobile](/en/copilot/concepts/copilot-surfaces/copilot-on-github).
 
 11. Click **Create repository**.
 
@@ -77,9 +77,9 @@ If you create an invalid URL using query parameters, or if you don’t have the 
 | `owner`                              | `https://github.com/new?owner=avocado-corp&visibility=public` creates a public repository owned by the "avocado-corp" organization.                                                                  | Any valid organization name or username. Alternatively, while signed in use `@me` to specify your user account as the owner. |
 | `template_owner` and `template_name` | `https://github.com/new?owner=avocado-corp&template_owner=avocado-corp&template_name=octo-repo` creates a repository owned by the "avocado-corp" using the avocado-corp's template "octo-repo".      | The username of the template owner and the name of the repository template.                                                  |
 
-## Creating a new repository from Copilot Chat
+## Creating a new repository with Copilot
 
-You can create a new repository from Copilot Chat in Visual Studio Code with the Model Context Protocol (MCP). For more information, see [Extending GitHub Copilot Chat with Model Context Protocol (MCP) servers](/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/extend-copilot-chat-with-mcp).
+You can create a repository by chatting with Copilot in Visual Studio Code using the Model Context Protocol (MCP). For more information, see [Extending GitHub Copilot Chat with Model Context Protocol (MCP) servers](/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/extend-copilot-chat-with-mcp).
 
 ## Further reading
 

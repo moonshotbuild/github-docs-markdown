@@ -153,6 +153,10 @@ Go deeper with GitHub by integrating with our APIs and webhooks, customizing you
 
   When registering a GitHub App, you can make it public so that other GitHub accounts can install the app, or private so that you can only install it on the account that owns the app.
 
+* [Creating a workload federation policy for a GitHub App](/en/apps/creating-github-apps/registering-a-github-app/creating-a-workload-federation-policy-for-a-github-app)
+
+  Let trusted sources authenticate as your GitHub App without storing a private key as a secret.
+
 * [Rate limits for GitHub Apps](/en/apps/creating-github-apps/registering-a-github-app/rate-limits-for-github-apps)
 
   Rate limits restrict the rate of traffic to GitHub.com, to help ensure consistent access for all users.
@@ -181,9 +185,9 @@ Go deeper with GitHub by integrating with our APIs and webhooks, customizing you
 
   You can manage private keys to authenticate with your GitHub App.
 
-* [Generating a JSON Web Token (JWT) for a GitHub App](/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app)
+* [Obtaining a JSON Web Token (JWT) for a GitHub App](/en/apps/creating-github-apps/authenticating-with-a-github-app/obtaining-a-json-web-token-jwt-for-a-github-app)
 
-  Learn how to create a JSON Web Token (JWT) to authenticate to certain REST API endpoints with your GitHub App.
+  Learn how to obtain a JSON Web Token (JWT) to authenticate to certain REST API endpoints with your GitHub App.
 
 * [Generating an installation access token for a GitHub App](/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-an-installation-access-token-for-a-github-app)
 

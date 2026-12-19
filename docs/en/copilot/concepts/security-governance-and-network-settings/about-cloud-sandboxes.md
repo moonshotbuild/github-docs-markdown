@@ -132,6 +132,18 @@ Cloud sandboxes use your existing Copilot authentication. You don't need to conf
 
 Cloud sandboxes don't have a separate access policy. If you get Copilot through an organization or enterprise, the **Copilot in the cloud** policy controls whether you can start sessions that run in a cloud sandbox. The policy is enabled by default. For information for administrators, see [Managing cloud sandboxes for your organization or enterprise](/en/copilot/how-tos/cloud-and-local-sandboxes/enabling-or-disabling-cloud-sandboxes-for-your-organization).
 
+## Sandbox sizes
+
+The size of a cloud sandbox sets how many vCPUs and how much memory a session gets. By default, cloud sandboxes use the Small size.
+
+| Size            | vCPUs | Memory |
+| --------------- | ----- | ------ |
+| Small (default) | 2     | 8 GB   |
+| Medium          | 4     | 16 GB  |
+| Large           | 8     | 32 GB  |
+
+Repository administrators can choose a different size for a repository, for example if its builds or tests need more resources. If a session works across multiple repositories, the sandbox uses the largest size that those repositories set. A new size applies to new sandboxes, and existing sandboxes keep their current size. Larger sizes cost more while a session is running, as described in [Billing](#billing). To change the size, see [Configuring settings for GitHub Copilot in the cloud](/en/copilot/how-tos/use-copilot-agents/cloud-agent/configuring-agent-settings#choosing-a-sandbox-size).
+
 ## Billing
 
 Cloud sandboxing is billed based on usage. GitHub measures cloud sandbox usage across three meters:

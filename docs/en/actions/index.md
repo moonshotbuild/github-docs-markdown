@@ -321,6 +321,10 @@ Automate, customize, and execute your software development workflows right in yo
 
   Use OpenID Connect within your workflows to authenticate with Docker without storing long-lived credentials.
 
+* [Configuring workload federation for GitHub Apps](/en/actions/how-tos/secure-your-work/security-harden-deployments/workload-federation-in-github-apps)
+
+  Authenticate as a GitHub App in your workflows without storing the app's private key as a secret.
+
 * [Configuring OpenID Connect in Google Cloud Platform](/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-google-cloud-platform)
 
   Use OpenID Connect within your workflows to authenticate with Google Cloud Platform.
