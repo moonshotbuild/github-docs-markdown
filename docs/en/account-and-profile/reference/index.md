@@ -40,3 +40,7 @@ Find information to apply to your GitHub account and profile.
 * [Username reference](/en/account-and-profile/reference/username-reference)
 
   Find information about changing your GitHub username.
+
+* [Reserved usernames and organization names](/en/account-and-profile/reference/reserved-usernames-and-organization-names)
+
+  Learn why a name can be unavailable even if no user or organization appears to be using it.

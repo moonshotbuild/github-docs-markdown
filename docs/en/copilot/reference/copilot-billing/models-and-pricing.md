@@ -125,9 +125,13 @@ Anthropic models include a cache write cost in addition to cached input.
 |                   |                |             |              |                          |        |              |             |        |
 | Claude Opus 5.5   | GA             | Powerful    | Default      | Not applicable           |  $4.00 |        $0.20 |       $5.00 | $20.00 |
 |                   |                |             |              |                          |        |              |             |        |
+| Claude Opus 5.6   | GA             | Powerful    | Default      | Not applicable           |  $4.00 |        $0.20 |       $5.00 | $20.00 |
+|                   |                |             |              |                          |        |              |             |        |
 | Claude Sonnet 5   | GA             | Versatile   | Default      | Not applicable           |  $2.00 |        $0.20 |       $2.50 | $10.00 |
 |                   |                |             |              |                          |        |              |             |        |
 | Claude Sonnet 5.5 | GA             | Versatile   | Default      | Not applicable           |  $2.00 |        $0.10 |       $2.50 | $10.00 |
+|                   |                |             |              |                          |        |              |             |        |
+| Claude Sonnet 5.6 | GA             | Versatile   | Default      | Not applicable           |  $2.00 |        $0.10 |       $2.50 | $10.00 |
 |                   |                |             |              |                          |        |              |             |        |
 | Claude Fable 5.1  | GA             | Powerful    | Default      | Not applicable           | $10.00 |        $0.25 |      $12.50 | $50.00 |
 |                   |                |             |              |                          |        |              |             |        |

@@ -26,5 +26,6 @@ When you create a new organization from scratch, it doesn't have any repositorie
 
 ## Further reading
 
+* [Reserved usernames and organization names](/en/account-and-profile/reference/reserved-usernames-and-organization-names)
 * [Managing your payment and billing information](/en/billing/how-tos/set-up-payment/manage-payment-info)
 * [About organizations](/en/organizations/collaborating-with-groups-in-organizations/about-organizations)

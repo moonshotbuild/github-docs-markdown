@@ -60,6 +60,7 @@ On Windows, you can also run agent sessions inside a Windows Subsystem for Linux
 * **Automations:** Save recurring agent tasks and run them on a schedule or on demand.
 * **Chats:** Brainstorm in a conversation mode without creating a dedicated branch or workspace.
 * **Session history:** Use `/chronicle` to get insights from previous sessions, including work you started in the app.
+* **Interactive charts:** Ask Copilot to visualize data, then switch chart types, copy or download the chart as a PNG, or open it in the side panel. See [Working with agent sessions in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/agent-sessions#creating-interactive-charts).
 * **Canvases:** Open custom, agent-driven artifacts and interfaces where people and agents can collaborate.
 * **Office files:** Create and edit Word documents, Excel workbooks, and PowerPoint presentations with an agent directly in the app. Open an Office file in a canvas to work on it alongside the agent. See [Creating and editing Office files in the GitHub Copilot app](/en/copilot/how-tos/github-copilot-app/working-with-office-files).
 * **Browser use:** Allow Copilot to interact with websites as part of a task. For more information, see [Using the GitHub Copilot app to interact with your browser](/en/copilot/how-tos/github-copilot-app/browser-use).

@@ -55,8 +55,10 @@ Used for:
 * Claude Sonnet 4.6
 * Claude Sonnet 5
 * Claude Sonnet 5.5
+* Claude Sonnet 5.6
 * Claude Opus 4.8
 * Claude Opus 5.5
+* Claude Opus 5.6
 * Claude Fable 5.1
 * Claude Fable 5.2
 
@@ -67,9 +69,12 @@ Used for:
 >
 > To learn whether your enterprise is eligible and request access, contact your GitHub account team.
 >
-> Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5.1 and Claude Fable 5.2, continue to operate under ZDR.
+> Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5.1, Claude Fable 5.2, and Claude Opus 5.6, continue to operate under ZDR.
 >
 > Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally.
+
+> [!WARNING]
+> When Claude Opus 5.6 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Certain eligible Copilot Business and Copilot Enterprise customers may be approved for zero data retention (ZDR) access. To learn whether your organization qualifies, contact your GitHub account team. GitHub Support cannot determine eligibility or enable access. Customers who use Claude Opus 5.6 with ZDR agree to use it only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally.
 
 These models are hosted by Amazon Web Services, Anthropic PBC, and Google Cloud Platform. GitHub has provider agreements in place to ensure data is not used for training. Additional details for each provider are included below:
 
@@ -77,7 +82,7 @@ These models are hosted by Amazon Web Services, Anthropic PBC, and Google Cloud 
 
 <!-- markdownlint-disable GHD046 -->
 
-* Anthropic PBC: GitHub maintains a [zero data retention agreement](https://privacy.anthropic.com/en/articles/8956058-i-have-a-zero-retention-agreement-with-anthropic-what-products-does-it-apply-to) with Anthropic for generally available Anthropic features in GitHub Copilot. Claude Fable 5.1 and Claude Fable 5.2 are not covered by this agreement by default. Enterprises that meet eligibility requirements can use Claude Fable 5.1 and Claude Fable 5.2 with zero data retention through the end of 2026 under a separate time-bound exemption; contact your account manager to learn more. Some Anthropic features in beta or public preview—including tool search via the Messages API—are also not covered by this agreement. For these features, data may be retained by Anthropic in accordance with [Anthropic's ZDR documentation](https://platform.claude.com/docs/en/build-with-claude/zero-data-retention). GitHub will update this page as ZDR coverage changes.
+* Anthropic PBC: GitHub maintains a [zero data retention agreement](https://privacy.anthropic.com/en/articles/8956058-i-have-a-zero-retention-agreement-with-anthropic-what-products-does-it-apply-to) with Anthropic for generally available Anthropic features in GitHub Copilot. Claude Fable 5.1 and Claude Fable 5.2 are not covered by this agreement by default. Enterprises that meet eligibility requirements can use Claude Fable 5.1 and Claude Fable 5.2 with zero data retention through the end of 2026 under a separate time-bound exemption; contact your account manager to learn more. Claude Opus 5.6 is also not covered by this agreement by default. Certain eligible Copilot Business and Copilot Enterprise customers may be approved for zero data retention access to Claude Opus 5.6. Some Anthropic features in beta or public preview—including tool search via the Messages API—are also not covered by this agreement. For these features, data may be retained by Anthropic in accordance with [Anthropic's ZDR documentation](https://platform.claude.com/docs/en/build-with-claude/zero-data-retention). GitHub will update this page as ZDR coverage changes.
 
 <!-- markdownlint-enable GHD046 -->
 

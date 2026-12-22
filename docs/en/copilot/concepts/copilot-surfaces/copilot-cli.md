@@ -51,7 +51,7 @@ Press <kbd>Shift</kbd>+<kbd>Tab</kbd> to cycle between modes. In plan mode, Copi
 
 You can also pass the CLI a single prompt directly on the command line. The CLI completes the task and then exits.
 
-To use the CLI programmatically, include the `-p` or `--prompt` command-line option in your command. To allow Copilot to modify and execute files you should also use one of the approval options described later in this article—see [Allowing tools to be used without manual approval](#allowing-tools-to-be-used-without-manual-approval) ). For example:
+To use the CLI programmatically, include the `-p` or `--prompt` command-line option in your command. To allow Copilot to modify and execute files you should also use one of the approval options described later in this article—see [Allowing tools to be used without manual approval](#allowing-tools-to-be-used-without-manual-approval). For example:
 
 ```bash copy
 copilot -p "Show me this week's commits and summarize them" --allow-tool='shell(git log)'
@@ -334,15 +334,6 @@ To reduce how often you're prompted for an approval decision, without granting b
 You can mitigate the risks associated with using the automatic approval options by running Copilot CLI in a sandboxed environment. GitHub provides first-party sandboxing for this, with local sandboxing to restrict access on your machine and cloud sandboxing for fully isolated execution. For more information, see [About local sandboxing for GitHub Copilot](/en/copilot/concepts/security-governance-and-network-settings/about-cloud-and-local-sandboxes) and [About cloud sandboxes for GitHub Copilot](/en/copilot/concepts/security-governance-and-network-settings/about-cloud-sandboxes).
 
 Alternatively, you can run Copilot CLI in a virtual machine, container, or dedicated system with tightly controlled permissions and network access.
-
-### Known MCP server policy limitations
-
-Copilot CLI can't currently support the following organization-level MCP server policies:
-
-* **MCP servers in Copilot**, which controls whether MCP servers can be used at all by Copilot.
-* **MCP Registry URL**, which controls which MCP registry Copilot will allow MCP servers to be used from.
-
-For more information about these policies, see [MCP server usage in your company](/en/copilot/concepts/enterprise/mcp-management#mcp-allowlists).
 
 ## Model usage
 

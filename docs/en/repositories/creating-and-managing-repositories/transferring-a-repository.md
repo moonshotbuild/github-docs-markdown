@@ -33,7 +33,12 @@ Prerequisites for repository transfers:
 
 If you transfer a private repository to a GitHub Free user or organization account, the repository will lose access to features like protected branches and GitHub Pages. See [GitHub's plans](/en/get-started/learning-about-github/githubs-plans).
 
-If the transferred repository contains an action listed on GitHub Marketplace, or had more than 100 clones or more than 100 uses of GitHub Actions in the week prior to the transfer, GitHub permanently retires the owner name and repository name combination (`OWNER/REPOSITORY-NAME`) when you transfer the repository. If you try to create a repository using a retired owner name and repository name combination, you will see the error: "The repository `REPOSITORY_NAME` has been retired and cannot be reused."
+When you transfer a repository, GitHub may permanently retire the owner name and repository name combination (`OWNER/REPOSITORY-NAME`):
+
+* A public repository is retired if it contains, or has ever contained, an action listed on GitHub Marketplace, or if it had 100 or more clones or 100 or more uses of GitHub Actions in the week prior to the transfer. A use is counted each time GitHub Actions resolves a reference to the repository as an action.
+* A private or internal repository is retired only if it contains, or has ever contained, an action listed on GitHub Marketplace.
+
+If you try to create a repository using a retired owner name and repository name combination, you will see the error: "The repository `REPOSITORY_NAME` has been retired and cannot be reused."
 
 ### What's transferred with a repository?
 

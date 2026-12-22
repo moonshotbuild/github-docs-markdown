@@ -408,7 +408,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Localstack | Localstack API Key | localstack_api_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | LogicMonitor | LogicMonitor Bearer Token | logicmonitor_bearer_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | LogicMonitor | LogicMonitor LMv1 Access Key | logicmonitor_lmv1_access_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
-| LogicMonitor | LogicMonitor SCIM Token | logicmonitor_scim_token | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
+| LogicMonitor | LogicMonitor SCIM Token | logicmonitor_scim_token | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Login with Amazon | Login with Amazon OAuth Client ID | amazon_oauth_client_id, amazon_oauth_client_secret | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Lovable Labs | Lovable API Key | lovable_api_key | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Mailchimp | Mailchimp API Key | mailchimp_api_key | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |

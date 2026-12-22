@@ -39,7 +39,9 @@ The following options are currently available:
 
 * Auto
 * Claude Opus 5.5
+* Claude Opus 5.6
 * Claude Sonnet 5.5
+* Claude Sonnet 5.6
 * Claude Haiku 5.5
 * Gemini 4 Carbon
 * Gemini 4 Hydrogen
