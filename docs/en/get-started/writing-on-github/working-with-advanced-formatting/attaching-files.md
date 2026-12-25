@@ -40,13 +40,13 @@ When you attach a file, it is uploaded immediately to GitHub and the text field 
 
 The maximum file size is:
 
-* 10MB for images and gifs
-* 10MB for videos uploaded to a repository owned by a user or organization on a free GitHub plan
-* 100MB for videos uploaded to a repository owned by a user or organization on a paid GitHub plan
-* 25MB for all other files
+* 10 MB for images and gifs
+* 10 MB for videos uploaded to a repository owned by a user or organization on a free GitHub plan
+* 100 MB for videos uploaded to a repository owned by a user or organization on a paid GitHub plan
+* 25 MB for all other files
 
 > [!NOTE]
-> To upload videos greater than 10MB to a repository owned by a user or organization on a paid GitHub plan, you must either be an organization member or outside collaborator, or be on a paid plan.
+> To upload videos greater than 10 MB to a repository owned by a user or organization on a paid GitHub plan, you must either be an organization member or outside collaborator, or be on a paid plan.
 
 ## Supported file types
 

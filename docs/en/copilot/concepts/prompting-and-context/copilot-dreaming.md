@@ -54,11 +54,11 @@ Copilot Dreaming is available for eligible paid Copilot plans. The initial previ
 
 Each capability requires these settings:
 
-| Capability                | Memory setting                     | Dreaming setting                                                                            | Session syncing | Other required settings                                                             |
-| ------------------------- | ---------------------------------- | ------------------------------------------------------------------------------------------- | --------------- | ----------------------------------------------------------------------------------- |
-| Repository customization  | Repository-level Memory is enabled | Enabled through organization policy or the personally owned repository's settings           | Required        | GPT-6.1 Sol allowed by policy                                                       |
-| Personal memory curation  | Personal Memory is enabled         | Personal Dreaming permitted by managed policies, where applicable, and enabled for the user | Required        | GPT-6.1 Sol allowed by policy                                                       |
-| Code review customization | Repository-level Memory is enabled | Enabled through organization policy or the personally owned repository's settings           | Not required    | Copilot code review and its preview features enabled. GPT-6.1 Sol allowed by policy |
+| Capability                | Memory setting                     | Dreaming setting                                                                                                                              | Session syncing | Other required settings                                                             |
+| ------------------------- | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | --------------- | ----------------------------------------------------------------------------------- |
+| Repository customization  | Repository-level Memory is enabled | Enabled in the organization policy, with **Repository access** that includes the repository, or in the personally owned repository's settings | Required        | GPT-6.1 Sol allowed by policy                                                       |
+| Personal memory curation  | Personal Memory is enabled         | Personal Dreaming permitted by managed policies, where applicable, and enabled for the user                                                   | Required        | GPT-6.1 Sol allowed by policy                                                       |
+| Code review customization | Repository-level Memory is enabled | Enabled in the organization policy, with **Repository access** that includes the repository, or in the personally owned repository's settings | Not required    | Copilot code review and its preview features enabled. GPT-6.1 Sol allowed by policy |
 
 Code review customization does not currently support self-hosted runners.
 
@@ -80,7 +80,7 @@ If you previously disabled syncing of your own Copilot CLI and GitHub Copilot ap
 
 Copilot Dreaming model usage is billed in AI credits as part of your existing Copilot usage, not as a separate item for Copilot Dreaming. Cost depends on processing and the number of enabled users and repositories, including inactive repositories. For more information about billing for GitHub Copilot, see [Usage-based billing for organizations and enterprises](/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing) and [Usage-based billing for individuals](/en/copilot/concepts/billing-and-usage/individuals/billing).
 
-Every Copilot Dreaming run uses AI credits. This includes runs that make no changes or process inactive repositories. You should review repository coverage and billing controls before enabling Copilot Dreaming.
+Every Copilot Dreaming run uses AI credits. This includes runs that make no changes or process inactive repositories. Review billing controls and repository coverage before enabling Copilot Dreaming. Without a saved **Repository access** choice, coverage starts with all eligible repositories. When enterprise policy allows, use **Selected repositories** to limit coverage without changing where repository memories are enabled. See [Managing Copilot Memory for an enterprise, organization, or repository](/en/copilot/how-tos/use-copilot-agents/copilot-memory/manage-as-administrator#enabling-copilot-dreaming-for-an-organization).
 
 Administrators can monitor AI credits usage for their enterprise or organization. Total usage includes other features, and app attribution requires a detailed usage report rather than the **AI usage** view. See [Viewing your usage of metered products and licenses](/en/billing/how-tos/products/view-productlicense-use#analyzing-ai-credits-usage).
 
@@ -95,6 +95,8 @@ Copilot Dreaming can use previously synced sessions, memories, repository conten
 Instructions and skills proposed in pull requests are visible to people with access to the repository. Copilot Dreaming does not change who can access or manage personal memories. See [About GitHub Copilot Memory](/en/copilot/concepts/prompting-and-context/copilot-memory#user-level-preferences).
 
 To stop future runs, disable Copilot Dreaming in the relevant enterprise, organization, personal, or repository settings. At enterprise level, select **Disabled everywhere**. Turning off personal Dreaming does not stop runs for organization-owned repositories. A run already in progress may continue.
+
+To stop future runs for specific organization-owned repositories without disabling their repository memories, exclude them from **Repository access**. To stop all repository runs without turning off personal Dreaming, choose **No repositories**. Existing dreams for excluded repositories retire after a grace period.
 
 Turning off Copilot Dreaming does not undo its changes, delete information it has created, close its pull requests, or restore deleted memories. You can manage existing changes separately:
 

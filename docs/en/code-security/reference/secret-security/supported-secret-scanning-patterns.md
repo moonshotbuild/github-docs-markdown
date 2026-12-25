@@ -112,6 +112,9 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Amazon AWS | Amazon AWS Session Token | aws_secret_access_key, aws_session_token, aws_temporary_access_key_id | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Anthropic | Anthropic Admin API Key | anthropic_admin_api_key | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Anthropic | Anthropic API Key | anthropic_api_key, [Token versions](#token-versions) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Anthropic | Anthropic OAuth Access Token | anthropic_oauth_access_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
+| Anthropic | Anthropic OAuth Client Secret | anthropic_oauth_client_secret | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
+| Anthropic | Anthropic OAuth Refresh Token | anthropic_oauth_refresh_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Anthropic | Anthropic Service Account API Key | anthropic_service_api_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Anthropic | Anthropic Session ID | anthropic_session_id | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Anthropic | Anthropic User API Key | anthropic_user_api_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
@@ -205,7 +208,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Azure | Microsoft Azure Entra ID Token | microsoft_azure_entra_id_token | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | Baidu | Baidu AI API Key | baiduai_api_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Baidu | Baidu Cloud API Access Key | baiducloud_api_accesskey | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
-| Baseten | Baseten API Key | baseten_api_key, [Token versions](#token-versions) | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Baseten | Baseten API Key | baseten_api_key, [Token versions](#token-versions) | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Beamer | Beamer API Key | beamer_api_key | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Bitbucket | Bitbucket Server Personal Access Token | bitbucket_server_personal_access_token | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Bitrise | Bitrise Personal Access Token | bitrise_personal_access_token | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
@@ -305,6 +308,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Elastic | Elastic Cloud API Key | elastic_cloud_api_key | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Elastic | Elastic Stack API Key | elastic_stack_api_key, [Token versions](#token-versions) | ✗ | ✓ | ✓ | ✗ | ✗ | ✓ |
 | Facebook | Facebook Access Token | facebook_access_token | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
+| fal (Features & Labels Inc.) | fal API Key | fal_api_key | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
 | Fastly | Fastly API Token | fastly_api_token, [Token versions](#token-versions) | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | Fieldguide | Fieldguide API Token | fieldguide_api_token | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Figma | Figma Personal Access Token | figma_pat | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
@@ -400,6 +404,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Lightfield | Lightfield API Key | lightfield_api_key | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Lightspeed | Lightspeed Personal Access Token | lightspeed_xs_pat | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Limbar | Limbar Token | limbar_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
+| Linear | Linear Access Key | linear_access_key | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
 | Linear | Linear API Key | linear_api_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | Linear | Linear OAuth Access Token | linear_oauth_access_token | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | LinkedIn | LinkedIn Client Secret | linkedin_client_secret | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
@@ -571,6 +576,7 @@ Use the table below to search, filter, and browse all supported patterns. You ca
 | Square | Square Sandbox Application Secret | square_sandbox_application_secret | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
 | SSLMate | SSLMate API Key | sslmate_api_key, [Token versions](#token-versions) | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | SSLMate | SSLMate Cluster Secret | sslmate_cluster_secret | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |
+| STONE PAGAMENTOS S.A. | Transactional PRD API Key | transactional_prd_api_key | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ |
 | Stripe | Stripe API Key | stripe_api_key | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
 | Stripe | Stripe Legacy API Key | stripe_legacy_api_key | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
 | Stripe | Stripe Live API Restricted Key | stripe_live_restricted_key | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ |

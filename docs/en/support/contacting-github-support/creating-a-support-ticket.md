@@ -78,7 +78,7 @@ Before you submit a ticket, you have the option of using Copilot in GitHub Suppo
    * Any special circumstances surrounding the discovery of the issue (for example, the first occurrence or occurrence after a specific event, frequency of occurrence, business impact of the problem, and suggested urgency)
    * Exact wording of error messages
 
-   You can attach files up to 50MB.
+   You can attach files up to 50 MB.
 
    > [!WARNING]
    > When you upload an image or video to a pull request or issue comment, or upload a file to a ticket in the GitHub Support portal, anyone can view the anonymized URL without authentication, even if the pull request or issue is in a private repository. To keep sensitive media files private, serve them from a private network or server that requires authentication. For more information on anonymized URLs see [About anonymized URLs](/en/authentication/keeping-your-account-and-data-secure/about-anonymized-urls).

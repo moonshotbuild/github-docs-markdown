@@ -76,7 +76,7 @@ $ npm login --scope=@NAMESPACE --auth-type=legacy --registry=https://npm.pkg.git
 > [!NOTE]
 
 > * Package names and scopes must only use lowercase letters.
-> * The tarball for an npm version must be smaller than 256MB in size.
+> * The tarball for an npm version must be smaller than 256 MB in size.
 
 The GitHub Packages registry stores npm packages within your organization or personal account, and allows you to associate a package with a repository. You can choose whether to inherit permissions from a repository, or set granular permissions independently of a repository.
 
