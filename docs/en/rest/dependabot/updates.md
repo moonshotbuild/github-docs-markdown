@@ -13,7 +13,7 @@ breadcrumbs:
     href: "/en/rest/dependabot/updates"
 ---
 
-# REST API endpoints for {% data variables.product.prodname_dependabot %} updates
+# REST API endpoints for Dependabot updates
 
 Use the REST API to trigger and monitor Dependabot version updates for a repository.
 
